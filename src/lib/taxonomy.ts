@@ -255,3 +255,117 @@ export const INDUSTRY_LABELS: Record<Industry, string> = {
   british: 'British',
   other: 'Other',
 };
+
+/**
+ * Tags grouped for the picker, so the user is never shown all 83 at once.
+ *
+ * Three groups, as the product asks for: how it feels, what it is about, what
+ * happens. Structural tags like `non-linear` and `ensemble-cast` sit under
+ * `plot`, because they describe how the plot is told; `slow-burn` sits under
+ * `mood`, because what it describes is the feel of the pacing.
+ *
+ * Every tag belongs to exactly one group. `npm run validate` fails if a tag is
+ * missing from here or listed twice, so a new tag cannot quietly vanish from
+ * the picker.
+ */
+export const TAG_GROUPS = {
+  mood: [
+    'bleak',
+    'darkly-funny',
+    'dreamlike',
+    'feel-good',
+    'gritty',
+    'hopeful',
+    'melancholy',
+    'quiet',
+    'satirical',
+    'slow-burn',
+    'tender',
+    'tense',
+    'violent',
+    'whimsical',
+  ],
+  theme: [
+    'class-divide',
+    'coming-of-age',
+    'corruption',
+    'faith-and-doubt',
+    'family-secrets',
+    'female-friendship',
+    'fish-out-of-water',
+    'forbidden-love',
+    'found-family',
+    'generational-conflict',
+    'grief',
+    'identity',
+    'immigrant-experience',
+    'isolation',
+    'justice-system',
+    'loneliness',
+    'loyalty-tested',
+    'marriage-under-strain',
+    'mental-health',
+    'motherhood',
+    'obsession',
+    'parent-child',
+    'poverty',
+    'power-and-greed',
+    'redemption',
+    'revenge',
+    'sacrifice',
+    'second-chances',
+    'self-discovery',
+    'sibling-bond',
+    'small-town-life',
+    'survival',
+    'tradition-vs-modernity',
+    'war-and-its-cost',
+    'workplace',
+  ],
+  plot: [
+    'ambiguous-ending',
+    'based-on-true-story',
+    'con-artists',
+    'courtroom',
+    'detective-investigation',
+    'dystopia',
+    'ensemble-cast',
+    'epic-scale',
+    'escape-plan',
+    'first-love',
+    'gang-life',
+    'ghost-story',
+    'heist',
+    'kidnapping',
+    'love-triangle',
+    'missing-person',
+    'murder-mystery',
+    'non-linear',
+    'political-intrigue',
+    'prison',
+    'rags-to-riches',
+    'rivalry',
+    'road-trip',
+    'secret-identity',
+    'serial-killer',
+    'single-location',
+    'sports-underdog',
+    'supernatural-threat',
+    'time-loop',
+    'twist-ending',
+    'undercover',
+    'village-vs-city',
+    'wedding-chaos',
+    'witchcraft-and-juju',
+  ],
+} as const satisfies Record<string, readonly Tag[]>;
+
+export type TagGroup = keyof typeof TAG_GROUPS;
+
+export const TAG_GROUP_ORDER: readonly TagGroup[] = ['mood', 'theme', 'plot'];
+
+export const TAG_GROUP_LABELS: Record<TagGroup, string> = {
+  mood: 'Mood',
+  theme: 'Theme',
+  plot: 'Plot',
+};

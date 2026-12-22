@@ -9,7 +9,9 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "validate": "tsx scripts/validate-movies.ts",
-    "contrast": "tsx scripts/check-contrast.ts"
+    "contrast": "tsx scripts/check-contrast.ts",
+    "test": "node --import tsx --test src/**/*.test.ts",
+    "matches": "tsx scripts/preview-matches.ts"
   },
   "dependencies": {
     "next": "^16.5.3",

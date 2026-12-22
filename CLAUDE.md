@@ -24,10 +24,20 @@ they like, and get suggestions back.
 - `src/lib/design.ts` — design tokens: the shell palette and the per-genre
   surface colour and grain.
 - `src/lib/contrast.ts` — WCAG contrast maths, shared by the check and /preview.
+- `src/lib/match.ts` — the matching engine. A pure function: no data imports,
+  no storage, no DOM.
+- `src/lib/search.ts` — title search for the autocomplete. Also pure.
+- `src/lib/storage.ts` — localStorage, with the parsing split out so it can be
+  tested without a browser.
+- `src/lib/movies.ts` — the typed core corpus.
 - `src/components/TitleCard.tsx` — the poster stand-in, in three sizes.
+- `src/components/Home.tsx`, `MovieSearch.tsx`, `TastePicker.tsx` — the home
+  page.
 - `data/movies.json` — the 150 core movies.
 - `scripts/validate-movies.ts` — data validation; run with `npm run validate`.
 - `scripts/check-contrast.ts` — contrast check; run with `npm run contrast`.
+- `scripts/preview-matches.ts` — prints rankings for fixed selections so they
+  can be judged by eye; run with `npm run matches`.
 - `src/app/preview/page.tsx` — the design system on one page.
 
 ## Data conventions
@@ -77,6 +87,25 @@ they like, and get suggestions back.
   tight, and without that padding `overflow: hidden` shaves the accents off
   ÒLÒTŪRÉ, ANÍKÚLÁPÓ and AMÉLIE.
 
+## Matching
+
+- `suggest()` in `src/lib/match.ts` is pure and stays pure. It takes a corpus
+  and a selection and returns suggestions. Keep data loading, storage and React
+  out of it — that is what makes it testable and what lets it move to a worker
+  later if the corpus grows.
+- Scoring, in order: an idf weight per tag and genre so rare features count for
+  more; tags weighted above genres, because genre is a shelf label and over two
+  thirds of the corpus is drama; one equal vote per selected thing, with a
+  picked movie spreading its vote across its features and a directly chosen tag
+  spending its whole vote on itself; then cosine similarity, which divides by
+  the movie's own magnitude so a heavily tagged movie cannot win on volume.
+- A movie the user picked is never suggested back, and only `approved` movies
+  are ever suggested.
+- Every suggestion carries its reasons: which tags matched, which picked movie
+  each came from, and what share of the score it was. If a change makes the
+  reasons unable to explain the ranking, the change is wrong.
+- Ties break on title, so output is stable and reviewable.
+
 ## Checks
 
 - `npm run validate` after any change to `data/movies.json`, the taxonomy or
@@ -90,5 +119,7 @@ they like, and get suggestions back.
 - Grain is composited with `multiply` so it can only darken. That is load-
   bearing: a texture that only darkens can never drag text below the contrast it
   was checked at. Do not change it to `overlay` or `screen`.
+- `npm test` runs the unit tests on matching, search and storage. It uses
+  Node's built-in test runner, so there is no test framework to install.
 - `npm run typecheck` and `npm run build` should both pass before a stage is
   called done.

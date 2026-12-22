@@ -12,6 +12,8 @@ import {
   INDUSTRIES,
   LANGUAGES,
   TAGS,
+  TAG_GROUPS,
+  TAG_SET,
   isCountryCode,
   isGenre,
   isIndustry,
@@ -77,6 +79,32 @@ function checkString(where: string, field: string, value: unknown): void {
   }
   if (!value.trim()) fail(where, `${field} must not be empty`);
   if (value !== value.trim()) fail(where, `${field} has leading or trailing whitespace`);
+}
+
+/**
+ * Every tag must sit in exactly one picker group. Without this, adding a tag to
+ * TAGS and forgetting TAG_GROUPS would drop it from the UI silently.
+ */
+function checkTagGroups(): void {
+  const seen = new Map<string, string>();
+  for (const [group, tags] of Object.entries(TAG_GROUPS)) {
+    for (const tag of tags) {
+      const first = seen.get(tag);
+      if (first) {
+        fail('TAG_GROUPS', `"${tag}" is in both ${first} and ${group}`);
+      } else {
+        seen.set(tag, group);
+      }
+    }
+  }
+  for (const tag of TAGS) {
+    if (!seen.has(tag)) fail('TAG_GROUPS', `"${tag}" is in no group`);
+  }
+  for (const tag of seen.keys()) {
+    if (!TAG_SET.has(tag)) {
+      fail('TAG_GROUPS', `"${tag}" is grouped but is not a tag`);
+    }
+  }
 }
 
 function main(): void {
@@ -188,6 +216,8 @@ function main(): void {
       fail(where, 'core movies must have status "approved"');
     }
   });
+
+  checkTagGroups();
 
   // Unused taxonomy values are not errors, but worth knowing about.
   const used = {
