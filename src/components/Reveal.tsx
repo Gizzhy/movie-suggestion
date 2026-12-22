@@ -47,10 +47,15 @@ export interface RevealProps {
 export default function Reveal({ onDone }: RevealProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   const skipRef = useRef<HTMLButtonElement>(null);
-  // onDone may be a fresh closure on every render; the effect must not restart
-  // the timer because of that, so it is read through a ref.
+  // onDone may be a fresh closure on every render; the timer effect must not
+  // restart because of that, so it is read through a ref. The ref is synced in
+  // its own effect rather than during render — a render may be thrown away,
+  // and writing to a ref in one that is discarded is how you end up calling a
+  // stale callback.
   const done = useRef(onDone);
-  done.current = onDone;
+  useEffect(() => {
+    done.current = onDone;
+  }, [onDone]);
 
   useEffect(() => {
     let finished = false;

@@ -31,7 +31,7 @@ export default function MovieSearch({
 }: MovieSearchProps) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
-  const [active, setActive] = useState(0);
+  const [activeRaw, setActive] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -50,10 +50,15 @@ export default function MovieSearch({
       .slice(0, MAX_RESULTS);
   }, [index, query, picked]);
 
-  // Keep the highlight inside the list as it shrinks under the user.
-  useEffect(() => {
-    setActive((i) => (results.length === 0 ? 0 : Math.min(i, results.length - 1)));
-  }, [results.length]);
+  /**
+   * Keep the highlight inside the list as it shrinks under the user.
+   *
+   * Derived during render rather than corrected in an effect: an effect would
+   * leave one frame in which `aria-activedescendant` names an option that is
+   * no longer there, which is exactly the moment a screen reader reads it.
+   */
+  const active =
+    results.length === 0 ? 0 : Math.min(activeRaw, results.length - 1);
 
   // A click anywhere else closes the list.
   useEffect(() => {
@@ -138,7 +143,6 @@ export default function MovieSearch({
       </p>
 
       <div className="mt-5">
-        {/* eslint-disable-next-line jsx-a11y/role-has-required-aria-props */}
         <input
           ref={inputRef}
           id={`${listboxId}-input`}

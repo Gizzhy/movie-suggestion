@@ -61,13 +61,18 @@ type Phase = 'idle' | 'revealing' | 'shown';
 export default function Home() {
   const [selection, setSelection] = useState<Selection>(EMPTY_SELECTION);
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
-  const [phase, setPhase] = useState<Phase>('idle');
+  const [requestedPhase, setRequestedPhase] = useState<Phase>('idle');
   const [reducedMotion, setReducedMotion] = useState(false);
   /** Saved picks are only read in the browser, so the first paint matches the
    * server's and hydration stays quiet. */
   const [restored, setRestored] = useState(false);
 
   useEffect(() => {
+    // Reading localStorage during render would make the first client paint
+    // disagree with the server's HTML, so the restore has to happen after
+    // mount. This is the one place a cascading render is the correct trade,
+    // and the only rule suppression in the project.
+    /* eslint-disable-next-line react-hooks/set-state-in-effect */
     setSelection(loadSelection(KNOWN));
     setRestored(true);
   }, []);
@@ -87,10 +92,13 @@ export default function Home() {
 
   const empty = isSelectionEmpty(selection);
 
-  // Nothing selected means nothing to reveal; drop back so the button returns.
-  useEffect(() => {
-    if (empty) setPhase('idle');
-  }, [empty]);
+  /**
+   * Nothing selected means nothing to reveal, so the page is back at its
+   * prompt. Derived rather than reset in an effect: as state it could be
+   * briefly out of step with the selection it describes, and the button and
+   * the results would disagree for a frame.
+   */
+  const phase: Phase = empty ? 'idle' : requestedPhase;
 
   const pickedMovies = useMemo(
     () =>
@@ -130,10 +138,13 @@ export default function Home() {
     );
   }, []);
 
+  /** Stable, so mounting Reveal does not restart its timer on a re-render. */
+  const finishReveal = useCallback(() => setRequestedPhase('shown'), []);
+
   const startOver = () => {
     setSelection(EMPTY_SELECTION);
     setFilters(EMPTY_FILTERS);
-    setPhase('idle');
+    setRequestedPhase('idle');
   };
 
   /**
@@ -143,10 +154,10 @@ export default function Home() {
    */
   const askForSuggestions = () => {
     if (reducedMotion || results.all.length === 0) {
-      setPhase('shown');
+      setRequestedPhase('shown');
       return;
     }
-    setPhase('revealing');
+    setRequestedPhase('revealing');
   };
 
   const filtersOn = activeFilterCount(filters) > 0;
@@ -154,7 +165,7 @@ export default function Home() {
 
   return (
     <main className="mx-auto max-w-5xl px-5 pb-28 pt-14 sm:px-8 sm:pt-20">
-      {phase === 'revealing' && <Reveal onDone={() => setPhase('shown')} />}
+      {phase === 'revealing' && <Reveal onDone={finishReveal} />}
 
       <header className="mb-12">
         {/* The page's h1. It reads small because the search question below is

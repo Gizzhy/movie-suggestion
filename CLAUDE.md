@@ -198,5 +198,15 @@ they like, and get suggestions back.
   `line-height` is below 1, so that is true of every title and the test passes
   nothing. Clone the element with the line clamp lifted and compare line
   counts.
-- `npm run lint` has never worked: there is no eslint config, and Next 16
-  removed `next lint`. `npm run typecheck` is the real check.
+- `npm run lint` runs ESLint with `eslint-config-next`, in flat config
+  (`eslint.config.mjs`). It must be clean before a stage is called done.
+- TypeScript is pinned to 6.0.3, not 7. typescript-eslint throws outright on
+  TypeScript 7 rather than warning, so the whole Next lint config fails to
+  load. Nothing else needs the pin — typecheck and build pass on either — so
+  lift it once typescript-eslint supports 7:
+  https://github.com/typescript-eslint/typescript-eslint/issues/10940
+- There is exactly one rule suppression in the project, on the localStorage
+  restore in `Home.tsx`, and it carries its reason. Prefer deriving a value
+  during render to correcting it in an effect: three of the four errors ESLint
+  first reported were state that should have been derived, and one of them was
+  leaving `aria-activedescendant` pointing at an option that no longer existed.
