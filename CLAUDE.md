@@ -11,6 +11,8 @@ they like, and get suggestions back.
   Firestore, using the same `Movie` type.
 - Genres, tags, industries, countries and languages come from fixed lists in one
   file (`src/lib/taxonomy.ts`). Never use free text for them.
+- Matching uses genres and tags only. Language, country and industry are
+  filters: they narrow which movies are eligible and never affect the score.
 - No poster images anywhere.
 - We build in stages. Only build the stage the user asks for.
 
@@ -24,11 +26,15 @@ they like, and get suggestions back.
 ## Data conventions
 
 - `id` is a kebab-case slug, usually `title-year`.
+- Ids are permanent once the site launches. If a title or year is corrected
+  later, the id stays as it is — it will no longer match the title, and that is
+  fine. Never renumber or re-slug an existing id.
 - `countries` are ISO 3166-1 alpha-2 codes.
 - `languages` are ISO 639-1 where a code exists, otherwise ISO 639-3. Nigerian
   Pidgin has no 639-1 code, so it is `pcm`.
 - `languages` lists a film's main languages only, not every language heard in
   it. A single character speaking another language is not a main language.
+- Keep both `hi` and `ur` where a film is genuinely both.
 - `year` is the year of the film's first public screening, festival premieres
   included — not the wider cinema or streaming release. A private or invite-only
   screening does not count.
