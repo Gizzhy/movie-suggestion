@@ -65,6 +65,10 @@ they like, and get suggestions back.
   about), plot (what happens) and setting and premise (where it happens and
   what the situation is). A tag lives in exactly one group, and every tag must
   be in a group — `npm run validate` fails otherwise.
+- `big-city` goes only where the city is a presence the story is about — its
+  geography, crowds, anonymity or underworld shape what happens. Not on every
+  film that happens to be set in one, or it stops meaning anything: it reached
+  73 of 154 movies that way and had to be cut back to 27.
 - A new tag must fit at least three movies. A tag that fits one or two films
   earns nothing: idf gives it a huge weight and it then pairs those films off
   with each other and no one else.
