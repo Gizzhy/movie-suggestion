@@ -38,6 +38,9 @@ they like, and get suggestions back.
 - `scripts/check-contrast.ts` — contrast check; run with `npm run contrast`.
 - `scripts/preview-matches.ts` — prints rankings for fixed selections so they
   can be judged by eye; run with `npm run matches`.
+- `scripts/benchmark-match.ts` — ten selections with expected results written
+  down in advance, scored against a sweep of genre weights; run with
+  `npm run benchmark`.
 - `src/app/preview/page.tsx` — the design system on one page.
 
 ## Data conventions
@@ -57,7 +60,14 @@ they like, and get suggestions back.
   screening does not count.
 - For a co-directed film, `director` credits all directors, comma-separated, in
   the order the film credits them.
-- Each movie gets 1-3 genres and 4-7 tags.
+- Each movie gets 1-3 genres and 4-9 tags.
+- Tags belong to one of four groups: mood (how it feels), theme (what it is
+  about), plot (what happens) and setting and premise (where it happens and
+  what the situation is). A tag lives in exactly one group, and every tag must
+  be in a group — `npm run validate` fails otherwise.
+- A new tag must fit at least three movies. A tag that fits one or two films
+  earns nothing: idf gives it a huge weight and it then pairs those films off
+  with each other and no one else.
 - Core movies are always `source: "core"` and `status: "approved"`.
 - Only include movies that are confident, real releases.
 
@@ -105,6 +115,15 @@ they like, and get suggestions back.
   each came from, and what share of the score it was. If a change makes the
   reasons unable to explain the ranking, the change is wrong.
 - Ties break on title, so output is stable and reviewable.
+- `GENRE_WEIGHT` is 0.6, chosen by sweeping 0.4 / 0.6 / 0.8 / 1.0 over the
+  benchmark. It stays below `TAG_WEIGHT`: genre is a shelf label, and idf alone
+  is not allowed to be the only thing holding genres down.
+- There is no bonus for sharing a main genre. `genres[0]` picks the card
+  colour; it is not a stronger signal than the other genres.
+- Tags have to say what a film is about, not only how it feels. Mood and theme
+  tags alone could not tell a physics film from a sentimental drama that
+  happened to share `grief` and `hopeful` — that is why the setting and premise
+  group exists.
 
 ## Checks
 
@@ -119,6 +138,10 @@ they like, and get suggestions back.
 - Grain is composited with `multiply` so it can only darken. That is load-
   bearing: a texture that only darkens can never drag text below the contrast it
   was checked at. Do not change it to `overlay` or `screen`.
+- `npm run benchmark` after any change to scoring or to the weights. Its
+  expected results were written before the first run and are not to be edited
+  to match the output — a benchmark tuned to its own answers measures nothing.
+  A change that drops a case to zero expected hits is wrong.
 - `npm test` runs the unit tests on matching, search and storage. It uses
   Node's built-in test runner, so there is no test framework to install.
 - `npm run typecheck` and `npm run build` should both pass before a stage is

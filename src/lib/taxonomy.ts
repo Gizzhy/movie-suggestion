@@ -117,6 +117,22 @@ export const TAGS = [
   'village-vs-city',
   'wedding-chaos',
   'witchcraft-and-juju',
+  // Setting and premise: where it happens and what the situation is. Added
+  // because mood and theme alone could not tell a space-and-physics film from
+  // a sentimental drama that happens to share "grief" and "hopeful".
+  'artificial-intelligence',
+  'at-sea',
+  'big-city',
+  'hospital',
+  'outbreak',
+  'royal-court',
+  'school-life',
+  'science-and-discovery',
+  'show-business',
+  'supernatural-world',
+  'time-bending',
+  'village-life',
+  'war-zone',
 ] as const;
 
 export const INDUSTRIES = [
@@ -259,10 +275,13 @@ export const INDUSTRY_LABELS: Record<Industry, string> = {
 /**
  * Tags grouped for the picker, so the user is never shown all 83 at once.
  *
- * Three groups, as the product asks for: how it feels, what it is about, what
- * happens. Structural tags like `non-linear` and `ensemble-cast` sit under
- * `plot`, because they describe how the plot is told; `slow-burn` sits under
- * `mood`, because what it describes is the feel of the pacing.
+ * Four groups: how it feels, what it is about, what happens, and where and
+ * under what premise. Structural tags like `non-linear` and `ensemble-cast`
+ * sit under `plot`, because they describe how the plot is told; `slow-burn`
+ * sits under `mood`, because what it describes is the feel of the pacing.
+ * `courtroom`, `prison`, `road-trip`, `single-location`, `dystopia` and
+ * `time-loop` moved into `setting` — they always described a place or a
+ * premise rather than an event.
  *
  * Every tag belongs to exactly one group. `npm run validate` fails if a tag is
  * missing from here or listed twice, so a new tag cannot quietly vanish from
@@ -326,9 +345,7 @@ export const TAG_GROUPS = {
     'ambiguous-ending',
     'based-on-true-story',
     'con-artists',
-    'courtroom',
     'detective-investigation',
-    'dystopia',
     'ensemble-cast',
     'epic-scale',
     'escape-plan',
@@ -342,30 +359,53 @@ export const TAG_GROUPS = {
     'murder-mystery',
     'non-linear',
     'political-intrigue',
-    'prison',
     'rags-to-riches',
     'rivalry',
-    'road-trip',
     'secret-identity',
     'serial-killer',
-    'single-location',
     'sports-underdog',
     'supernatural-threat',
-    'time-loop',
     'twist-ending',
     'undercover',
     'village-vs-city',
     'wedding-chaos',
     'witchcraft-and-juju',
   ],
+  setting: [
+    'artificial-intelligence',
+    'at-sea',
+    'big-city',
+    'courtroom',
+    'dystopia',
+    'hospital',
+    'outbreak',
+    'prison',
+    'road-trip',
+    'royal-court',
+    'school-life',
+    'science-and-discovery',
+    'show-business',
+    'single-location',
+    'supernatural-world',
+    'time-bending',
+    'time-loop',
+    'village-life',
+    'war-zone',
+  ],
 } as const satisfies Record<string, readonly Tag[]>;
 
 export type TagGroup = keyof typeof TAG_GROUPS;
 
-export const TAG_GROUP_ORDER: readonly TagGroup[] = ['mood', 'theme', 'plot'];
+export const TAG_GROUP_ORDER: readonly TagGroup[] = [
+  'mood',
+  'theme',
+  'plot',
+  'setting',
+];
 
 export const TAG_GROUP_LABELS: Record<TagGroup, string> = {
   mood: 'Mood',
   theme: 'Theme',
   plot: 'Plot',
+  setting: 'Setting and premise',
 };

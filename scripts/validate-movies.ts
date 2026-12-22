@@ -204,7 +204,7 @@ function main(): void {
     checkCodeList(where, 'countries', m.countries, isCountryCode, COUNTRIES);
     checkCodeList(where, 'languages', m.languages, isLanguageCode, LANGUAGES);
     checkCodeList(where, 'genres', m.genres, isGenre, GENRES, { min: 1, max: 3 });
-    checkCodeList(where, 'tags', m.tags, isTag, TAGS, { min: 4, max: 7 });
+    checkCodeList(where, 'tags', m.tags, isTag, TAGS, { min: 4, max: 9 });
 
     if (m.source !== 'core' && m.source !== 'community') {
       fail(where, `source ${JSON.stringify(m.source)} must be "core" or "community"`);

@@ -412,4 +412,45 @@ describe('suggest', () => {
   it('weights tags above genres by the documented ratio', () => {
     assert.ok(TAG_WEIGHT > GENRE_WEIGHT);
   });
+
+  it('lets the genre weight be overridden, and defaults to the constant', () => {
+    // `seed` shares its genre with `same-genre` and its tag with `same-tag`.
+    // Nothing else is shared, so each candidate's score moves with exactly one
+    // of the two weights.
+    const corpus: Movie[] = [
+      movie('seed', ['thriller'], ['heist', 'tense']),
+      movie('same-genre', ['thriller'], ['motherhood', 'poverty']),
+      movie('same-tag', ['comedy'], ['heist', 'poverty']),
+    ];
+    const selection = select({ movieIds: ['seed'] });
+
+    const scoreOf = (id: string, genreWeight?: number) => {
+      const found = suggest({ corpus, selection, genreWeight }).find(
+        (s) => s.movie.id === id,
+      );
+      assert.ok(found, `${id} should be suggested`);
+      return found.score;
+    };
+
+    // Raising the genre weight can only help the movie that shares a genre.
+    assert.ok(scoreOf('same-genre', 1) > scoreOf('same-genre', 0.4));
+
+    // Omitting it is the same as passing the documented default.
+    assert.equal(scoreOf('same-genre'), scoreOf('same-genre', GENRE_WEIGHT));
+    assert.equal(scoreOf('same-tag'), scoreOf('same-tag', GENRE_WEIGHT));
+  });
+
+  it('ranks a genre-only match below a tag-only match at the default weight', () => {
+    // The whole reason the weight is below 1: genre is a shelf label.
+    const corpus: Movie[] = [
+      movie('seed', ['thriller'], ['heist']),
+      movie('same-genre', ['thriller'], ['motherhood']),
+      movie('same-tag', ['comedy'], ['heist']),
+    ];
+    const out = suggest({ corpus, selection: select({ movieIds: ['seed'] }) });
+    assert.deepEqual(
+      out.map((s) => s.movie.id),
+      ['same-tag', 'same-genre'],
+    );
+  });
 });

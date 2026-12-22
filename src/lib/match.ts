@@ -28,7 +28,15 @@ import type { Movie } from '@/types/movie';
 
 /** Tags carry this much more weight than genres. */
 export const TAG_WEIGHT = 1;
-export const GENRE_WEIGHT = 0.4;
+
+/**
+ * How much a shared genre counts against a shared tag.
+ *
+ * Chosen by sweeping 0.4 / 0.6 / 0.8 / 1.0 over `scripts/benchmark-match.ts`,
+ * ten selections with expected results written down before the run. Overridable
+ * per call so that sweep stays reproducible.
+ */
+export const GENRE_WEIGHT = 0.6;
 
 export interface Selection {
   /** Ids of movies the user has watched and picked. */
@@ -88,8 +96,8 @@ const readFeature = (key: FeatureKey): Feature => {
   };
 };
 
-const kindWeight = (kind: 'tag' | 'genre'): number =>
-  kind === 'tag' ? TAG_WEIGHT : GENRE_WEIGHT;
+const kindWeight = (kind: 'tag' | 'genre', genreWeight: number): number =>
+  kind === 'tag' ? TAG_WEIGHT : genreWeight;
 
 /**
  * Inverse document frequency over the corpus. `log(1 + N / df)` rather than
@@ -116,15 +124,16 @@ export function buildIdf(corpus: readonly Movie[]): Map<FeatureKey, number> {
 function movieVector(
   movie: Movie,
   idf: Map<FeatureKey, number>,
+  genreWeight: number,
 ): Map<FeatureKey, number> {
   const v = new Map<FeatureKey, number>();
   for (const t of new Set(movie.tags)) {
     const key = tagKey(t);
-    v.set(key, TAG_WEIGHT * (idf.get(key) ?? 0));
+    v.set(key, kindWeight('tag', genreWeight) * (idf.get(key) ?? 0));
   }
   for (const g of new Set(movie.genres)) {
     const key = genreKey(g);
-    v.set(key, GENRE_WEIGHT * (idf.get(key) ?? 0));
+    v.set(key, kindWeight('genre', genreWeight) * (idf.get(key) ?? 0));
   }
   return v;
 }
@@ -149,6 +158,7 @@ export function buildProfile(
   selection: Selection,
   corpus: readonly Movie[],
   idf: Map<FeatureKey, number>,
+  genreWeight: number = GENRE_WEIGHT,
 ): TasteProfile {
   const weights = new Map<FeatureKey, number>();
   const sources = new Map<FeatureKey, ReasonSource[]>();
@@ -170,7 +180,7 @@ export function buildProfile(
   for (const id of new Set(selection.movieIds)) {
     const movie = byId.get(id);
     if (!movie) continue;
-    const vector = movieVector(movie, idf);
+    const vector = movieVector(movie, idf, genreWeight);
     const total = [...vector.values()].reduce((a, b) => a + b, 0);
     if (total <= 0) continue;
     const from: ReasonSource = { id: movie.id, title: movie.title };
@@ -199,6 +209,8 @@ export interface SuggestOptions {
   limit?: number;
   /** Reasons to keep per suggestion, strongest first. Default 4. */
   maxReasons?: number;
+  /** Override the genre weight. Only the benchmark should need this. */
+  genreWeight?: number;
 }
 
 /**
@@ -212,11 +224,12 @@ export function suggest({
   selection,
   limit = 20,
   maxReasons = 4,
+  genreWeight = GENRE_WEIGHT,
 }: SuggestOptions): Suggestion[] {
   if (isSelectionEmpty(selection)) return [];
 
   const idf = buildIdf(corpus);
-  const profile = buildProfile(selection, corpus, idf);
+  const profile = buildProfile(selection, corpus, idf, genreWeight);
   if (profile.magnitude === 0) return [];
 
   const picked = new Set(selection.movieIds);
@@ -226,7 +239,7 @@ export function suggest({
     if (picked.has(movie.id)) continue;
     if (movie.status !== 'approved') continue;
 
-    const vector = movieVector(movie, idf);
+    const vector = movieVector(movie, idf, genreWeight);
     const norm = magnitude(vector);
     if (norm === 0) continue;
 

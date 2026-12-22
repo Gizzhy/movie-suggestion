@@ -24,7 +24,7 @@ export interface Movie {
   languages: LanguageCode[];
   /** 1-3 genres. */
   genres: Genre[];
-  /** 4-7 tags. */
+  /** 4-9 tags. */
   tags: Tag[];
   source: 'core' | 'community';
   /** Core movies are always `approved`. Community ones start `pending`. */

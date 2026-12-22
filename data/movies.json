@@ -22,7 +22,9 @@
       "war-and-its-cost",
       "love-triangle",
       "melancholy",
-      "political-intrigue"
+      "political-intrigue",
+      "war-zone",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -47,7 +49,8 @@
       "parent-child",
       "bleak",
       "workplace",
-      "class-divide"
+      "class-divide",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -74,7 +77,8 @@
       "corruption",
       "melancholy",
       "loyalty-tested",
-      "missing-person"
+      "missing-person",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -128,7 +132,8 @@
       "epic-scale",
       "sacrifice",
       "loyalty-tested",
-      "ensemble-cast"
+      "ensemble-cast",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -182,7 +187,8 @@
       "village-vs-city",
       "epic-scale",
       "tradition-vs-modernity",
-      "bleak"
+      "bleak",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -211,7 +217,8 @@
       "parent-child",
       "sacrifice",
       "tradition-vs-modernity",
-      "political-intrigue"
+      "political-intrigue",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -240,7 +247,8 @@
       "motherhood",
       "justice-system",
       "loyalty-tested",
-      "poverty"
+      "poverty",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -265,7 +273,8 @@
       "small-town-life",
       "survival",
       "tense",
-      "power-and-greed"
+      "power-and-greed",
+      "at-sea"
     ],
     "source": "core",
     "status": "approved"
@@ -294,7 +303,8 @@
       "loyalty-tested",
       "epic-scale",
       "found-family",
-      "violent"
+      "violent",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -320,7 +330,8 @@
       "first-love",
       "hopeful",
       "poverty",
-      "self-discovery"
+      "self-discovery",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -348,7 +359,8 @@
       "violent",
       "obsession",
       "isolation",
-      "bleak"
+      "bleak",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -404,7 +416,9 @@
       "melancholy",
       "ambiguous-ending",
       "loneliness",
-      "obsession"
+      "obsession",
+      "artificial-intelligence",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -431,7 +445,8 @@
       "feel-good",
       "fish-out-of-water",
       "first-love",
-      "whimsical"
+      "whimsical",
+      "time-bending"
     ],
     "source": "core",
     "status": "approved"
@@ -459,7 +474,8 @@
       "power-and-greed",
       "epic-scale",
       "revenge",
-      "violent"
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -486,7 +502,9 @@
       "first-love",
       "small-town-life",
       "melancholy",
-      "found-family"
+      "found-family",
+      "show-business",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -515,7 +533,8 @@
       "violent",
       "loyalty-tested",
       "corruption",
-      "power-and-greed"
+      "power-and-greed",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -544,7 +563,8 @@
       "tense",
       "obsession",
       "workplace",
-      "missing-person"
+      "missing-person",
+      "prison"
     ],
     "source": "core",
     "status": "approved"
@@ -573,7 +593,9 @@
       "supernatural-threat",
       "redemption",
       "grief",
-      "tense"
+      "tense",
+      "big-city",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -601,7 +623,8 @@
       "power-and-greed",
       "epic-scale",
       "parent-child",
-      "isolation"
+      "isolation",
+      "science-and-discovery"
     ],
     "source": "core",
     "status": "approved"
@@ -630,7 +653,8 @@
       "bleak",
       "redemption",
       "power-and-greed",
-      "survival"
+      "survival",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -658,7 +682,8 @@
       "war-and-its-cost",
       "parent-child",
       "grief",
-      "hopeful"
+      "hopeful",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -686,7 +711,8 @@
       "class-divide",
       "bleak",
       "power-and-greed",
-      "tradition-vs-modernity"
+      "tradition-vs-modernity",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -714,7 +740,9 @@
       "class-divide",
       "coming-of-age",
       "based-on-true-story",
-      "rivalry"
+      "rivalry",
+      "big-city",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -742,7 +770,8 @@
       "violent",
       "ensemble-cast",
       "redemption",
-      "corruption"
+      "corruption",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -796,7 +825,9 @@
       "tradition-vs-modernity",
       "first-love",
       "feel-good",
-      "generational-conflict"
+      "generational-conflict",
+      "road-trip",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -825,7 +856,8 @@
       "violent",
       "detective-investigation",
       "loyalty-tested",
-      "loneliness"
+      "loneliness",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -852,7 +884,8 @@
       "poverty",
       "violent",
       "justice-system",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -881,7 +914,8 @@
       "twist-ending",
       "grief",
       "obsession",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -938,7 +972,8 @@
       "darkly-funny",
       "mental-health",
       "found-family",
-      "loneliness"
+      "loneliness",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -965,7 +1000,8 @@
       "tender",
       "sports-underdog",
       "hopeful",
-      "parent-child"
+      "parent-child",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -993,7 +1029,8 @@
       "sacrifice",
       "survival",
       "tender",
-      "tense"
+      "tense",
+      "at-sea"
     ],
     "source": "core",
     "status": "approved"
@@ -1022,7 +1059,8 @@
       "violent",
       "immigrant-experience",
       "poverty",
-      "corruption"
+      "corruption",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1050,7 +1088,8 @@
       "violent",
       "survival",
       "bleak",
-      "ensemble-cast"
+      "ensemble-cast",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -1078,7 +1117,8 @@
       "satirical",
       "loneliness",
       "violent",
-      "obsession"
+      "obsession",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1106,7 +1146,8 @@
       "satirical",
       "political-intrigue",
       "village-vs-city",
-      "bleak"
+      "bleak",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -1134,7 +1175,8 @@
       "violent",
       "escape-plan",
       "found-family",
-      "tense"
+      "tense",
+      "artificial-intelligence"
     ],
     "source": "core",
     "status": "approved"
@@ -1192,7 +1234,8 @@
       "violent",
       "power-and-greed",
       "loyalty-tested",
-      "grief"
+      "grief",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -1220,7 +1263,8 @@
       "marriage-under-strain",
       "loneliness",
       "tender",
-      "slow-burn"
+      "slow-burn",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1248,7 +1292,8 @@
       "feel-good",
       "first-love",
       "self-discovery",
-      "tender"
+      "tender",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1277,7 +1322,8 @@
       "ensemble-cast",
       "generational-conflict",
       "self-discovery",
-      "feel-good"
+      "feel-good",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1306,7 +1352,8 @@
       "class-divide",
       "hopeful",
       "rivalry",
-      "tradition-vs-modernity"
+      "tradition-vs-modernity",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1335,7 +1382,8 @@
       "parent-child",
       "self-discovery",
       "found-family",
-      "survival"
+      "survival",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -1363,7 +1411,8 @@
       "faith-and-doubt",
       "tense",
       "village-vs-city",
-      "supernatural-threat"
+      "supernatural-threat",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1391,7 +1440,8 @@
       "violent",
       "non-linear",
       "bleak",
-      "rivalry"
+      "rivalry",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1420,7 +1470,8 @@
       "tense",
       "loyalty-tested",
       "identity",
-      "violent"
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1449,7 +1500,8 @@
       "bleak",
       "ambiguous-ending",
       "corruption",
-      "obsession"
+      "obsession",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1477,7 +1529,9 @@
       "redemption",
       "workplace",
       "rivalry",
-      "darkly-funny"
+      "darkly-funny",
+      "hospital",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1506,7 +1560,8 @@
       "violent",
       "obsession",
       "identity",
-      "family-secrets"
+      "family-secrets",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1534,7 +1589,8 @@
       "con-artists",
       "rags-to-riches",
       "darkly-funny",
-      "class-divide"
+      "class-divide",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1590,7 +1646,9 @@
       "found-family",
       "second-chances",
       "whimsical",
-      "small-town-life"
+      "small-town-life",
+      "outbreak",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1620,7 +1678,8 @@
       "motherhood",
       "gritty",
       "violent",
-      "coming-of-age"
+      "coming-of-age",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1649,7 +1708,8 @@
       "violent",
       "marriage-under-strain",
       "revenge",
-      "power-and-greed"
+      "power-and-greed",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1679,7 +1739,9 @@
       "bleak",
       "supernatural-threat",
       "violent",
-      "parent-child"
+      "parent-child",
+      "supernatural-world",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -1708,7 +1770,8 @@
       "loyalty-tested",
       "violent",
       "corruption",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1736,7 +1799,8 @@
       "slow-burn",
       "loneliness",
       "bleak",
-      "identity"
+      "identity",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1792,7 +1856,8 @@
       "coming-of-age",
       "tender",
       "self-discovery",
-      "loneliness"
+      "loneliness",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1849,7 +1914,8 @@
       "slow-burn",
       "ambiguous-ending",
       "workplace",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1878,7 +1944,8 @@
       "heist",
       "epic-scale",
       "loyalty-tested",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1907,7 +1974,8 @@
       "non-linear",
       "first-love",
       "sibling-bond",
-      "gang-life"
+      "gang-life",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1937,7 +2005,8 @@
       "violent",
       "tense",
       "power-and-greed",
-      "grief"
+      "grief",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -1965,7 +2034,8 @@
       "self-discovery",
       "rivalry",
       "workplace",
-      "darkly-funny"
+      "darkly-funny",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -1995,7 +2065,8 @@
       "slow-burn",
       "supernatural-threat",
       "obsession",
-      "tense"
+      "tense",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -2053,7 +2124,8 @@
       "justice-system",
       "immigrant-experience",
       "sacrifice",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2083,7 +2155,8 @@
       "ambiguous-ending",
       "ensemble-cast",
       "tense",
-      "obsession"
+      "obsession",
+      "time-bending"
     ],
     "source": "core",
     "status": "approved"
@@ -2112,7 +2185,8 @@
       "war-and-its-cost",
       "workplace",
       "hopeful",
-      "tender"
+      "tender",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -2139,7 +2213,8 @@
       "workplace",
       "power-and-greed",
       "loneliness",
-      "identity"
+      "identity",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -2193,7 +2268,8 @@
       "courtroom",
       "faith-and-doubt",
       "family-secrets",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2220,7 +2296,8 @@
       "tender",
       "non-linear",
       "grief",
-      "bleak"
+      "bleak",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2306,7 +2383,8 @@
       "detective-investigation",
       "tense",
       "corruption",
-      "grief"
+      "grief",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2335,7 +2413,8 @@
       "rags-to-riches",
       "identity",
       "detective-investigation",
-      "melancholy"
+      "melancholy",
+      "show-business"
     ],
     "source": "core",
     "status": "approved"
@@ -2364,7 +2443,8 @@
       "non-linear",
       "small-town-life",
       "poverty",
-      "class-divide"
+      "class-divide",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2395,7 +2475,8 @@
       "epic-scale",
       "class-divide",
       "bleak",
-      "survival"
+      "survival",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -2451,7 +2532,9 @@
       "wedding-chaos",
       "feel-good",
       "identity",
-      "female-friendship"
+      "female-friendship",
+      "road-trip",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2482,7 +2565,8 @@
       "second-chances",
       "tender",
       "workplace",
-      "melancholy"
+      "melancholy",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2511,7 +2595,9 @@
       "twist-ending",
       "obsession",
       "tense",
-      "power-and-greed"
+      "power-and-greed",
+      "artificial-intelligence",
+      "science-and-discovery"
     ],
     "source": "core",
     "status": "approved"
@@ -2540,7 +2626,8 @@
       "bleak",
       "political-intrigue",
       "grief",
-      "violent"
+      "violent",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -2570,7 +2657,9 @@
       "sacrifice",
       "dystopia",
       "grief",
-      "hopeful"
+      "hopeful",
+      "time-bending",
+      "science-and-discovery"
     ],
     "source": "core",
     "status": "approved"
@@ -2600,7 +2689,8 @@
       "murder-mystery",
       "slow-burn",
       "corruption",
-      "tense"
+      "tense",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -2628,7 +2718,9 @@
       "tense",
       "self-discovery",
       "workplace",
-      "violent"
+      "violent",
+      "school-life",
+      "show-business"
     ],
     "source": "core",
     "status": "approved"
@@ -2657,7 +2749,8 @@
       "sacrifice",
       "violent",
       "secret-identity",
-      "parent-child"
+      "parent-child",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -2685,7 +2778,9 @@
       "bleak",
       "sacrifice",
       "poverty",
-      "grief"
+      "grief",
+      "hospital",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -2712,7 +2807,8 @@
       "identity",
       "second-chances",
       "class-divide",
-      "grief"
+      "grief",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2770,7 +2866,8 @@
       "quiet",
       "melancholy",
       "poverty",
-      "tender"
+      "tender",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2797,7 +2894,8 @@
       "poverty",
       "gang-life",
       "loyalty-tested",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2826,7 +2924,8 @@
       "bleak",
       "based-on-true-story",
       "violent",
-      "poverty"
+      "poverty",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -2909,7 +3008,9 @@
       "tense",
       "workplace",
       "bleak",
-      "grief"
+      "grief",
+      "hospital",
+      "outbreak"
     ],
     "source": "core",
     "status": "approved"
@@ -2939,7 +3040,9 @@
       "melancholy",
       "quiet",
       "hopeful",
-      "isolation"
+      "isolation",
+      "time-bending",
+      "science-and-discovery"
     ],
     "source": "core",
     "status": "approved"
@@ -2967,7 +3070,8 @@
       "tradition-vs-modernity",
       "sibling-bond",
       "rivalry",
-      "workplace"
+      "workplace",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -2995,7 +3099,8 @@
       "workplace",
       "found-family",
       "tender",
-      "loneliness"
+      "loneliness",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3022,7 +3127,9 @@
       "loneliness",
       "poverty",
       "tender",
-      "parent-child"
+      "parent-child",
+      "big-city",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -3049,7 +3156,8 @@
       "female-friendship",
       "tense",
       "class-divide",
-      "identity"
+      "identity",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3108,7 +3216,9 @@
       "bleak",
       "ambiguous-ending",
       "isolation",
-      "violent"
+      "violent",
+      "village-life",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -3136,7 +3246,8 @@
       "family-secrets",
       "feel-good",
       "class-divide",
-      "tradition-vs-modernity"
+      "tradition-vs-modernity",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3165,7 +3276,8 @@
       "sacrifice",
       "class-divide",
       "found-family",
-      "violent"
+      "violent",
+      "outbreak"
     ],
     "source": "core",
     "status": "approved"
@@ -3194,7 +3306,8 @@
       "sacrifice",
       "power-and-greed",
       "motherhood",
-      "violent"
+      "violent",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -3251,7 +3364,8 @@
       "feel-good",
       "female-friendship",
       "class-divide",
-      "self-discovery"
+      "self-discovery",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3278,7 +3392,8 @@
       "feel-good",
       "class-divide",
       "fish-out-of-water",
-      "marriage-under-strain"
+      "marriage-under-strain",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3307,7 +3422,8 @@
       "loyalty-tested",
       "twist-ending",
       "revenge",
-      "violent"
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3336,7 +3452,8 @@
       "ambiguous-ending",
       "secret-identity",
       "tense",
-      "con-artists"
+      "con-artists",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3365,7 +3482,8 @@
       "ambiguous-ending",
       "loneliness",
       "obsession",
-      "bleak"
+      "bleak",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3420,7 +3538,8 @@
       "power-and-greed",
       "darkly-funny",
       "class-divide",
-      "grief"
+      "grief",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3450,7 +3569,8 @@
       "gang-life",
       "motherhood",
       "revenge",
-      "violent"
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3479,7 +3599,8 @@
       "feel-good",
       "tradition-vs-modernity",
       "class-divide",
-      "hopeful"
+      "hopeful",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3508,7 +3629,8 @@
       "generational-conflict",
       "identity",
       "tender",
-      "class-divide"
+      "class-divide",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3535,7 +3657,8 @@
       "grief",
       "poverty",
       "tender",
-      "loneliness"
+      "loneliness",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3563,7 +3686,8 @@
       "tender",
       "class-divide",
       "motherhood",
-      "bleak"
+      "bleak",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3592,7 +3716,8 @@
       "missing-person",
       "justice-system",
       "bleak",
-      "village-vs-city"
+      "village-vs-city",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -3623,7 +3748,9 @@
       "grief",
       "dreamlike",
       "poverty",
-      "melancholy"
+      "melancholy",
+      "at-sea",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -3651,7 +3778,9 @@
       "class-divide",
       "self-discovery",
       "parent-child",
-      "hopeful"
+      "hopeful",
+      "big-city",
+      "show-business"
     ],
     "source": "core",
     "status": "approved"
@@ -3705,7 +3834,9 @@
       "parent-child",
       "rags-to-riches",
       "corruption",
-      "tense"
+      "tense",
+      "big-city",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -3734,7 +3865,8 @@
       "darkly-funny",
       "poverty",
       "family-secrets",
-      "violent"
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3792,7 +3924,8 @@
       "bleak",
       "poverty",
       "tense",
-      "kidnapping"
+      "kidnapping",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3820,7 +3953,8 @@
       "tense",
       "courtroom",
       "power-and-greed",
-      "self-discovery"
+      "self-discovery",
+      "school-life"
     ],
     "source": "core",
     "status": "approved"
@@ -3848,7 +3982,8 @@
       "slow-burn",
       "grief",
       "class-divide",
-      "workplace"
+      "workplace",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3877,7 +4012,8 @@
       "poverty",
       "darkly-funny",
       "found-family",
-      "violent"
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3904,7 +4040,8 @@
       "hopeful",
       "workplace",
       "rivalry",
-      "marriage-under-strain"
+      "marriage-under-strain",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -3933,7 +4070,9 @@
       "faith-and-doubt",
       "bleak",
       "motherhood",
-      "violent"
+      "violent",
+      "war-zone",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -3962,7 +4101,8 @@
       "tradition-vs-modernity",
       "bleak",
       "grief",
-      "violent"
+      "violent",
+      "show-business"
     ],
     "source": "core",
     "status": "approved"
@@ -3993,7 +4133,8 @@
       "small-town-life",
       "ambiguous-ending",
       "tense",
-      "class-divide"
+      "class-divide",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -4022,7 +4163,8 @@
       "tense",
       "class-divide",
       "bleak",
-      "marriage-under-strain"
+      "marriage-under-strain",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -4051,7 +4193,9 @@
       "tradition-vs-modernity",
       "power-and-greed",
       "revenge",
-      "bleak"
+      "bleak",
+      "royal-court",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -4081,7 +4225,8 @@
       "violent",
       "poverty",
       "revenge",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -4110,7 +4255,8 @@
       "slow-burn",
       "melancholy",
       "marriage-under-strain",
-      "ambiguous-ending"
+      "ambiguous-ending",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -4138,7 +4284,8 @@
       "parent-child",
       "bleak",
       "melancholy",
-      "political-intrigue"
+      "political-intrigue",
+      "royal-court"
     ],
     "source": "core",
     "status": "approved"
@@ -4167,7 +4314,9 @@
       "power-and-greed",
       "violent",
       "tense",
-      "supernatural-threat"
+      "supernatural-threat",
+      "royal-court",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -4226,7 +4375,8 @@
       "poverty",
       "ensemble-cast",
       "darkly-funny",
-      "class-divide"
+      "class-divide",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -4256,7 +4406,8 @@
       "found-family",
       "violent",
       "coming-of-age",
-      "bleak"
+      "bleak",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -4285,7 +4436,9 @@
       "revenge",
       "violent",
       "loyalty-tested",
-      "tradition-vs-modernity"
+      "tradition-vs-modernity",
+      "royal-court",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -4314,7 +4467,9 @@
       "dreamlike",
       "village-vs-city",
       "violent",
-      "supernatural-threat"
+      "supernatural-threat",
+      "at-sea",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"
@@ -4344,7 +4499,8 @@
       "political-intrigue",
       "obsession",
       "rivalry",
-      "bleak"
+      "bleak",
+      "science-and-discovery"
     ],
     "source": "core",
     "status": "approved"
@@ -4374,7 +4530,8 @@
       "violent",
       "political-intrigue",
       "grief",
-      "tense"
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
