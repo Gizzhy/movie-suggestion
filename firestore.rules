@@ -1,0 +1,148 @@
+rules_version = '2';
+
+// GENERATED FILE — do not edit by hand.
+// Written by scripts/generate-rules.ts from src/lib/taxonomy.ts.
+// Regenerate with `npm run rules`; `npm run rules:check` fails if this is
+// out of date. The allowed values below are the taxonomy, so the rules and
+// the app cannot disagree about what a valid genre or tag is.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function genres() { return [
+      'action', 'adventure', 'animation', 'biography', 'comedy', 'crime',
+      'documentary', 'drama', 'family', 'fantasy', 'historical', 'horror',
+      'musical', 'mystery', 'romance', 'sci-fi', 'thriller', 'war'
+    ]; }
+
+    function industries() { return [
+      'nollywood', 'hollywood', 'bollywood', 'kollywood', 'tollywood',
+      'korean', 'british', 'other'
+    ]; }
+
+    function tags() { return [
+      'bleak', 'darkly-funny', 'dreamlike', 'feel-good', 'gritty', 'hopeful',
+      'melancholy', 'quiet', 'satirical', 'tender', 'tense', 'violent',
+      'whimsical', 'slow-burn', 'twist-ending', 'ambiguous-ending',
+      'non-linear', 'single-location', 'ensemble-cast', 'road-trip',
+      'class-divide', 'coming-of-age', 'corruption', 'faith-and-doubt',
+      'family-secrets', 'female-friendship', 'fish-out-of-water',
+      'forbidden-love', 'found-family', 'generational-conflict', 'grief',
+      'identity', 'immigrant-experience', 'isolation', 'justice-system',
+      'loneliness', 'loyalty-tested', 'marriage-under-strain',
+      'mental-health', 'motherhood', 'obsession', 'parent-child', 'poverty',
+      'power-and-greed', 'redemption', 'revenge', 'sacrifice',
+      'second-chances', 'self-discovery', 'sibling-bond', 'small-town-life',
+      'survival', 'tradition-vs-modernity', 'war-and-its-cost', 'workplace',
+      'based-on-true-story', 'con-artists', 'courtroom',
+      'detective-investigation', 'dystopia', 'epic-scale', 'escape-plan',
+      'first-love', 'gang-life', 'ghost-story', 'heist', 'kidnapping',
+      'love-triangle', 'missing-person', 'murder-mystery',
+      'political-intrigue', 'prison', 'rags-to-riches', 'rivalry',
+      'secret-identity', 'serial-killer', 'sports-underdog',
+      'supernatural-threat', 'time-loop', 'undercover', 'village-vs-city',
+      'wedding-chaos', 'witchcraft-and-juju', 'artificial-intelligence',
+      'at-sea', 'big-city', 'hospital', 'infiltration', 'outbreak',
+      'royal-court', 'school-life', 'science-and-discovery', 'show-business',
+      'supernatural-world', 'time-bending', 'village-life', 'war-zone'
+    ]; }
+
+    function countries() { return [
+      'AR', 'AU', 'BR', 'CA', 'CN', 'DE', 'DK', 'ES', 'FR', 'GB', 'GH', 'HK',
+      'IE', 'IN', 'IR', 'IT', 'JP', 'KE', 'KR', 'MX', 'NG', 'NZ', 'PL', 'RU',
+      'SE', 'SN', 'TH', 'TR', 'TW', 'US', 'ZA'
+    ]; }
+
+    function languages() { return [
+      'ar', 'bn', 'da', 'de', 'en', 'es', 'fa', 'fr', 'ha', 'hi', 'ig', 'it',
+      'ja', 'kn', 'ko', 'ml', 'mr', 'pcm', 'pl', 'pt', 'ru', 'sv', 'sw',
+      'ta', 'te', 'th', 'tr', 'ur', 'wo', 'yo', 'zh', 'zu'
+    ]; }
+
+    // Every key a community document may ever have. Anything else is a
+    // rejection: an attacker does not get to add fields of their own, and a
+    // typo'd field name fails loudly instead of being stored and ignored.
+    function allowedKeys() {
+      return ['title', 'year', 'director', 'countries', 'industry',
+              'languages', 'genres', 'tags', 'source', 'status', 'createdAt'];
+    }
+
+    function requiredKeys() {
+      return ['title', 'year', 'genres', 'tags', 'source', 'status',
+              'createdAt'];
+    }
+
+    // A list of known values, of a sane length, with no duplicates.
+    function validList(value, allowed, minSize, maxSize) {
+      return value is list
+        && value.size() >= minSize
+        && value.size() <= maxSize
+        && value.hasOnly(allowed)
+        && value.toSet().size() == value.size();
+    }
+
+    // Optional fields: absent is fine, present means it must be valid. "Not
+    // sure" on the form is stored as an absence, never as null or ''.
+    function validOptionalList(data, field, allowed, minSize, maxSize) {
+      return !(field in data)
+        || validList(data[field], allowed, minSize, maxSize);
+    }
+
+    function validSubmission(d) {
+      return d.keys().hasOnly(allowedKeys())
+        && d.keys().hasAll(requiredKeys())
+
+        // Only ever pending, only ever community. A submission cannot
+        // publish itself; approval happens in the Firebase console.
+        && d.source == 'community'
+        && d.status == 'pending'
+
+        && d.title is string
+        && d.title.size() >= 1
+        && d.title.size() <= 120
+        && d.title.trim() == d.title
+        && d.title.trim().size() >= 1
+
+        // Years are read from request.time rather than written in at build
+        // time, so a generated file does not go stale on New Year's Day.
+        && d.year is int
+        && d.year >= 1888
+        && d.year <= request.time.year() + 1
+
+        && (!('director' in d)
+            || (d.director is string && d.director.size() <= 120))
+
+        && validList(d.genres, genres(), 1, 3)
+        && validList(d.tags, tags(), 3, 7)
+
+        && validOptionalList(d, 'countries', countries(), 1, 4)
+        && validOptionalList(d, 'languages', languages(), 1, 4)
+        && (!('industry' in d) || d.industry in industries())
+
+        // Stamped by the server, so a submission cannot backdate itself to
+        // the top of a reviewer's list.
+        && d.createdAt == request.time;
+    }
+
+    match /communityMovies/{movieId} {
+      // Approved documents only. This is a per-document rule, so a query that
+      // does not filter on status is rejected outright rather than returning
+      // a partial result — see the `where` in src/lib/community.ts.
+      allow read: if resource.data.status == 'approved';
+
+      allow create: if validSubmission(request.resource.data);
+
+      // Nothing is editable or removable from a browser. Approving a movie,
+      // correcting one, and deleting one are all console or Admin SDK jobs,
+      // which bypass these rules.
+      allow update, delete: if false;
+    }
+
+    // Any collection not named above is closed. Without this a future
+    // collection would inherit no rule at all, which in Firestore means
+    // denied — but saying so is cheaper than finding out.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

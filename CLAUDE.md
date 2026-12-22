@@ -7,7 +7,7 @@ they like, and get suggestions back.
 
 - Matching runs entirely in the browser. No movie APIs, no AI calls, ever.
 - Stack: Next.js (App Router, static export), TypeScript, Tailwind.
-- Core movies live in `/data/movies.json`. Community movies come later from
+- Core movies live in `/data/movies.json`. Community movies come from
   Firestore, using the same `Movie` type.
 - Genres, tags, industries, countries and languages come from fixed lists in one
   file (`src/lib/taxonomy.ts`). Never use free text for them.
@@ -34,11 +34,21 @@ they like, and get suggestions back.
 - `src/lib/storage.ts` — localStorage, with the parsing split out so it can be
   tested without a browser.
 - `src/lib/movies.ts` — the typed core corpus.
+- `src/lib/firebase.ts` — lazy Firestore handle. Returns null rather than
+  throwing when unconfigured.
+- `src/lib/community.ts` — loading, validating and caching community movies,
+  and writing a submission. The parsing half is pure.
+- `src/lib/submission.ts` — the add-a-movie form's shape, validation and
+  duplicate detection. Pure.
+- `firestore.rules` — generated. `scripts/generate-rules.ts` writes it.
+- `scripts/rules.test.ts` — the rules, tested against the emulator.
+- `FIREBASE.md` — setting up the project, deploying rules, approving films.
 - `src/components/TitleCard.tsx` — the poster stand-in, in three sizes.
 - `src/components/Home.tsx`, `MovieSearch.tsx`, `TastePicker.tsx` — the home
   page.
 - `src/components/Results.tsx`, `FilterBar.tsx`, `Reveal.tsx` — the results
   page.
+- `src/components/AddMovieForm.tsx` — the add-a-movie dialog.
 - `data/movies.json` — the 150 core movies.
 - `scripts/validate-movies.ts` — data validation; run with `npm run validate`.
 - `scripts/check-contrast.ts` — contrast check; run with `npm run contrast`.
@@ -106,6 +116,38 @@ they like, and get suggestions back.
 - Titles carry a little top padding. Bebas Neue is all caps and the line box is
   tight, and without that padding `overflow: hidden` shaves the accents off
   ÒLÒTŪRÉ, ANÍKÚLÁPÓ and AMÉLIE.
+
+## Community movies
+
+- Firestore is talked to straight from the browser; there is no server. The
+  config in `.env.local` is public by design — it ships in the bundle — so
+  `firestore.rules` is the only thing protecting the data. Never put a
+  service-account key or Admin SDK credential in this project.
+- The site must work with Firestore unconfigured, slow, down or over quota.
+  Every failure path returns the core corpus and says nothing. Nothing in
+  `src/lib/community.ts` is allowed to throw into a render.
+- A community id is `community-` plus the Firestore document id, permanently.
+  The usual id rule applies: it never changes, whatever is corrected later.
+- Every document is re-validated on load, and on every cache read. Getting
+  past the rules once is not a promise about what is there now — a reviewer
+  approving in the console can type anything into a field. One bad document is
+  skipped; it never costs the others.
+- `director`, `countries`, `industry` and `languages` are optional on `Movie`
+  because a submitter may answer "Not sure", which is stored as an absent key
+  — never null, never an empty list. Core movies must still have all four, and
+  `npm run validate` is what enforces that now the type does not. `CoreMovie`
+  is the type for `data/movies.json`.
+- A film that does not state its industry, country or language cannot satisfy
+  a filter on one. Letting unknowns through would mean a Nollywood filter
+  returning films nobody has said are Nigerian.
+- Filters are applied through `suggest`'s `eligible` predicate, never by
+  shrinking the corpus — see the results page rules below.
+- `firestore.rules` is generated from `src/lib/taxonomy.ts` and checked in.
+  Never edit it by hand. Run `npm run rules` after any taxonomy change;
+  `npm run rules:check` fails if it is stale.
+- Approval happens in the Firebase console. `allow update` and `allow delete`
+  are `false` for everyone, so there is no admin page and no path from a
+  browser to an approved document.
 
 ## Results page
 
@@ -187,6 +229,10 @@ they like, and get suggestions back.
   A change that drops a case to zero expected hits is wrong.
 - `npm test` runs the unit tests on matching, search and storage. It uses
   Node's built-in test runner, so there is no test framework to install.
+- `npm run rules:check` after any change to the taxonomy or to the submission
+  limits, and `npm run rules:test` after any change to `firestore.rules` or to
+  what the form sends. The rules tests are mostly attempts to break the rules;
+  a rules file is only as good as the attacks tried against it.
 - `npm run typecheck` and `npm run build` should both pass before a stage is
   called done.
 - Check any layout change at 390px and 1440px in a real browser, not by

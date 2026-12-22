@@ -35,20 +35,31 @@ export const isFilterEmpty = (f: Filters): boolean =>
 export const activeFilterCount = (f: Filters): number =>
   f.industries.length + f.countries.length + f.languages.length;
 
-/** Whether a movie survives the filters. An empty facet filters nothing. */
+/**
+ * Whether a movie survives the filters. An empty facet filters nothing.
+ *
+ * A community submission may not state its industry, country or language —
+ * "Not sure" is stored as an absence. A film that does not say where it is
+ * from cannot satisfy a filter on where films are from, so it drops out. The
+ * alternative, letting unknowns through, would mean a Nollywood filter
+ * quietly returning films nobody has said are Nigerian.
+ */
 export function matchesFilters(movie: Movie, f: Filters): boolean {
-  if (f.industries.length > 0 && !f.industries.includes(movie.industry)) {
+  if (
+    f.industries.length > 0 &&
+    !(movie.industry && f.industries.includes(movie.industry))
+  ) {
     return false;
   }
   if (
     f.countries.length > 0 &&
-    !movie.countries.some((c) => f.countries.includes(c))
+    !movie.countries?.some((c) => f.countries.includes(c))
   ) {
     return false;
   }
   if (
     f.languages.length > 0 &&
-    !movie.languages.some((l) => f.languages.includes(l))
+    !movie.languages?.some((l) => f.languages.includes(l))
   ) {
     return false;
   }
@@ -69,11 +80,11 @@ export interface FilterOptions {
 
 function tally<T extends string>(
   corpus: readonly Movie[],
-  read: (m: Movie) => readonly T[],
+  read: (m: Movie) => readonly T[] | undefined,
 ): FilterOption<T>[] {
   const counts = new Map<T, number>();
   for (const movie of corpus) {
-    for (const value of new Set(read(movie))) {
+    for (const value of new Set(read(movie) ?? [])) {
       counts.set(value, (counts.get(value) ?? 0) + 1);
     }
   }
@@ -93,7 +104,7 @@ export function filterOptions(corpus: readonly Movie[]): FilterOptions {
       (a, b) => b.count - a.count || a.value.localeCompare(b.value),
     );
   return {
-    industries: order(tally(corpus, (m) => [m.industry])),
+    industries: order(tally(corpus, (m) => (m.industry ? [m.industry] : []))),
     countries: order(tally(corpus, (m) => m.countries)),
     languages: order(tally(corpus, (m) => m.languages)),
   };

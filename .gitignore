@@ -5,3 +5,8 @@ out/
 next-env.d.ts
 .DS_Store
 .env*.local
+
+# Firebase: local project pointer and emulator logs
+.firebaserc
+*-debug.log
+firebase-export-*

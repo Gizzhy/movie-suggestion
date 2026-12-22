@@ -1,0 +1,87 @@
+/**
+ * Firebase, initialised lazily and never fatally.
+ *
+ * The site is a static export with no server of its own, so Firestore is
+ * talked to straight from the browser. That makes two things load-bearing:
+ *
+ *  - The config is public. These values identify the project; they are not
+ *    secrets, and shipping them in the bundle is how the Firebase web SDK is
+ *    meant to work. What actually protects the data is `firestore.rules`.
+ *  - Firestore is optional. If it is unconfigured, slow, down, or over quota,
+ *    the site runs on the core corpus and the only thing missing is community
+ *    films. Nothing here is allowed to throw into a render.
+ *
+ * Every `process.env.NEXT_PUBLIC_*` below is written out in full rather than
+ * looked up dynamically, because Next inlines these at build time by literal
+ * text substitution — `process.env[name]` would be `undefined` in the bundle.
+ */
+
+import { initializeApp, getApps, type FirebaseApp } from 'firebase/app';
+import {
+  connectFirestoreEmulator,
+  getFirestore,
+  initializeFirestore,
+  type Firestore,
+} from 'firebase/firestore';
+
+const config = {
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
+};
+
+/**
+ * Point at the Firestore emulator instead of the real thing. Set only in
+ * development and in the end-to-end test; absent in any real build, where it
+ * compiles away to `undefined`.
+ */
+const emulatorHost = process.env.NEXT_PUBLIC_FIRESTORE_EMULATOR_HOST;
+
+/** The collection holding community submissions. */
+export const COMMUNITY_COLLECTION = 'communityMovies';
+
+/**
+ * Whether Firebase has been configured. False in a checkout with no
+ * `.env.local`, which has to stay a working state: the site is useful without
+ * community films and a contributor should not need project credentials to
+ * run it.
+ */
+export const isFirebaseConfigured = (): boolean =>
+  Boolean(config.apiKey && config.projectId && config.appId);
+
+let app: FirebaseApp | null = null;
+let db: Firestore | null = null;
+let failed = false;
+
+/**
+ * The Firestore handle, or null if it cannot be had. Never throws.
+ *
+ * Once initialisation has failed it is not retried: a failure here means the
+ * config is wrong or the SDK could not start, neither of which improves by
+ * being asked again on every keystroke.
+ */
+export function getDb(): Firestore | null {
+  if (db) return db;
+  if (failed || !isFirebaseConfigured()) return null;
+  try {
+    app = getApps()[0] ?? initializeApp(config);
+    // Long polling is auto-detected rather than forced: some networks and
+    // corporate proxies break the streaming transport, and without this the
+    // first read hangs until it times out instead of falling back.
+    db =
+      getApps().length > 1
+        ? getFirestore(app)
+        : initializeFirestore(app, {
+            experimentalAutoDetectLongPolling: true,
+          });
+    if (emulatorHost) {
+      const [host, port] = emulatorHost.split(':');
+      connectFirestoreEmulator(db, host, Number(port) || 8080);
+    }
+    return db;
+  } catch {
+    failed = true;
+    return null;
+  }
+}

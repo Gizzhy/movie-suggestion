@@ -4,7 +4,7 @@
  */
 import { suggest, type Selection, type Suggestion } from '../src/lib/match';
 import { MOVIES } from '../src/lib/movies';
-import { GENRE_LABELS, INDUSTRY_LABELS, type Genre } from '../src/lib/taxonomy';
+import { GENRE_LABELS, industryLabel, type Genre } from '../src/lib/taxonomy';
 
 const TOP = 10;
 
@@ -19,7 +19,7 @@ const label = (tag: string) => tag.replace(/-/g, ' ');
 
 function describe(id: string): string {
   const m = need(id);
-  return `${m.title} (${m.year}, ${INDUSTRY_LABELS[m.industry]} — ${m.genres
+  return `${m.title} (${m.year}, ${industryLabel(m.industry)} — ${m.genres
     .map((g) => GENRE_LABELS[g])
     .join('/')})`;
 }
@@ -43,7 +43,7 @@ function show(title: string, selection: Selection): void {
     const m = s.movie;
     console.log(
       `\n${String(i + 1).padStart(2)}. ${s.score.toFixed(3)}  ${m.title} (${m.year})` +
-        `  [${INDUSTRY_LABELS[m.industry]} · ${m.genres.map((g) => GENRE_LABELS[g as Genre]).join('/')}]`,
+        `  [${industryLabel(m.industry)} · ${m.genres.map((g) => GENRE_LABELS[g as Genre]).join('/')}]`,
     );
     for (const r of s.reasons) {
       const where = r.chosenDirectly

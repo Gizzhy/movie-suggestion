@@ -521,6 +521,14 @@ export const TAG_LABELS: Record<Tag, string> = {
   'war-zone': 'a war zone',
 };
 
+/**
+ * An industry's label, for a movie that may not have one. A community
+ * submitter is allowed to say "Not sure", and an absence is shown as an
+ * absence rather than guessed at or filled with a placeholder.
+ */
+export const industryLabel = (industry?: Industry): string =>
+  industry ? INDUSTRY_LABELS[industry] : 'Unknown';
+
 /** Countries, for the results filter. */
 export const COUNTRY_LABELS: Record<CountryCode, string> = {
   AR: 'Argentina',

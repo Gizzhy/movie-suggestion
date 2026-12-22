@@ -3,7 +3,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 
 import { buildSearchIndex, searchTitles } from '@/lib/search';
-import { INDUSTRY_LABELS } from '@/lib/taxonomy';
+import { industryLabel } from '@/lib/taxonomy';
 import type { Movie } from '@/types/movie';
 
 /**
@@ -20,6 +20,8 @@ export interface MovieSearchProps {
   /** Ids already picked. They stay out of the suggestions. */
   pickedIds: readonly string[];
   onPick: (movie: Movie) => void;
+  /** Offered when a search finds nothing. Omit to hide the invitation. */
+  onAdd?: (title: string) => void;
 }
 
 const MAX_RESULTS = 7;
@@ -28,6 +30,7 @@ export default function MovieSearch({
   movies,
   pickedIds,
   onPick,
+  onAdd,
 }: MovieSearchProps) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
@@ -176,10 +179,24 @@ export default function MovieSearch({
       </p>
 
       {query.trim() && results.length === 0 && (
-        <p className="mt-3 font-body text-sm text-cream-muted">
-          Nothing matched &ldquo;{query}&rdquo;. Try fewer letters, or pick what
-          you like below instead.
-        </p>
+        <div className="mt-3 rounded-lg border border-cream/15 bg-shell-raised/60 px-4 py-3.5">
+          <p className="font-body text-sm text-cream">
+            We don&rsquo;t have this one. Want to add it?
+          </p>
+          <p className="mt-1 font-body text-sm text-cream-muted">
+            Check the spelling first — accents and small typos are handled, so
+            &ldquo;{query.trim()}&rdquo; really is not in the collection.
+          </p>
+          {onAdd && (
+            <button
+              type="button"
+              onClick={() => onAdd(query.trim())}
+              className="mt-3 rounded-md border border-amber-marquee/70 px-4 py-2 font-body text-sm font-medium text-amber-marquee transition hover:bg-amber-marquee/15 hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-marquee"
+            >
+              Add &ldquo;{query.trim()}&rdquo;
+            </button>
+          )}
+        </div>
       )}
 
       {showList && (
@@ -210,7 +227,7 @@ export default function MovieSearch({
                     {movie.title}
                   </span>
                   <span className="shrink-0 font-body text-xs text-cream-muted">
-                    {movie.year} · {INDUSTRY_LABELS[movie.industry]}
+                    {movie.year} · {industryLabel(movie.industry)}
                   </span>
                 </div>
               </li>

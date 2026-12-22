@@ -12,7 +12,7 @@
  */
 import { suggest, type Selection } from '../src/lib/match';
 import { MOVIES } from '../src/lib/movies';
-import { INDUSTRY_LABELS } from '../src/lib/taxonomy';
+import { industryLabel } from '../src/lib/taxonomy';
 
 const WEIGHTS = [0.4, 0.6, 0.8, 1.0];
 const TOP = 5;
@@ -127,7 +127,7 @@ for (const c of CASES) {
       const mark = c.expect.includes(m.id) ? '*' : ' ';
       return (
         `   ${mark}${i + 1}. ${s.score.toFixed(3)}  ${m.title} (${m.year})` +
-        `  [${INDUSTRY_LABELS[m.industry]}]`
+        `  [${industryLabel(m.industry)}]`
       );
     });
     perWeight.set(w, { ids, hits, lines });

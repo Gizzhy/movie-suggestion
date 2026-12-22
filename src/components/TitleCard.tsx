@@ -5,7 +5,7 @@ import {
   surfaceFor,
   type TitleCardSize,
 } from '@/lib/design';
-import { GENRE_LABELS, INDUSTRY_LABELS } from '@/lib/taxonomy';
+import { GENRE_LABELS, industryLabel } from '@/lib/taxonomy';
 import type { Movie } from '@/types/movie';
 
 /**
@@ -155,7 +155,7 @@ export default function TitleCard({
 
   const mainGenre = movie.genres[0];
   const genreLabel = mainGenre ? GENRE_LABELS[mainGenre] : 'Uncategorised';
-  const industryLabel = INDUSTRY_LABELS[movie.industry];
+  const industry = industryLabel(movie.industry);
 
   const title = (
     <Heading className="titlecard-title font-display text-cream">
@@ -172,7 +172,7 @@ export default function TitleCard({
       <span
         className={`on-surface-muted font-body font-medium uppercase ${classes.industry}`}
       >
-        {industryLabel}
+        {industry}
       </span>
     </>
   );

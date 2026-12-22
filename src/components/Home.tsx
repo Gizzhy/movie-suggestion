@@ -2,12 +2,18 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
+import AddMovieForm from '@/components/AddMovieForm';
 import FilterBar from '@/components/FilterBar';
 import MovieSearch from '@/components/MovieSearch';
 import Results from '@/components/Results';
 import Reveal from '@/components/Reveal';
 import TastePicker from '@/components/TastePicker';
 import TitleCard from '@/components/TitleCard';
+import {
+  loadCommunityMovies,
+  mergeCorpus,
+  readCachedCommunityMovies,
+} from '@/lib/community';
 import {
   EMPTY_FILTERS,
   activeFilterCount,
@@ -30,17 +36,15 @@ import {
 } from '@/lib/taxonomy';
 import type { Movie } from '@/types/movie';
 
-const KNOWN: KnownValues = {
-  movieIds: new Set(MOVIES.map((m) => m.id)),
+/**
+ * The core corpus is enough to run on. Community movies are merged in when
+ * and if Firestore answers — the site must never be waiting on it.
+ */
+const knownValues = (corpus: readonly Movie[]): KnownValues => ({
+  movieIds: new Set(corpus.map((m) => m.id)),
   genres: new Set<string>(GENRES),
   tags: new Set<string>(TAGS),
-};
-
-const byId = new Map(MOVIES.map((m) => [m.id, m]));
-
-/** Corpus-wide, so it is computed once rather than per render. */
-const FILTER_OPTIONS = filterOptions(MOVIES);
-const TAG_FREQUENCY = buildTagFrequency(MOVIES);
+});
 
 const toggle = <T,>(list: readonly T[], value: T): T[] =>
   list.includes(value) ? list.filter((v) => v !== value) : [...list, value];
@@ -60,6 +64,8 @@ type Phase = 'idle' | 'revealing' | 'shown';
 
 export default function Home() {
   const [selection, setSelection] = useState<Selection>(EMPTY_SELECTION);
+  const [community, setCommunity] = useState<Movie[]>([]);
+  const [addingTitle, setAddingTitle] = useState<string | null>(null);
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   const [requestedPhase, setRequestedPhase] = useState<Phase>('idle');
   const [reducedMotion, setReducedMotion] = useState(false);
@@ -72,8 +78,13 @@ export default function Home() {
     // disagree with the server's HTML, so the restore has to happen after
     // mount. This is the one place a cascading render is the correct trade,
     // and the only rule suppression in the project.
+    // The community cache is read here too, synchronously, so a saved pick
+    // naming a community film is recognised on the first pass rather than
+    // dropped as unknown and then saved back over.
+    const cached = readCachedCommunityMovies();
     /* eslint-disable-next-line react-hooks/set-state-in-effect */
-    setSelection(loadSelection(KNOWN));
+    setCommunity(cached);
+    setSelection(loadSelection(knownValues(mergeCorpus(MOVIES, cached))));
     setRestored(true);
   }, []);
 
@@ -81,6 +92,35 @@ export default function Home() {
     if (!restored) return;
     saveSelection(selection);
   }, [selection, restored]);
+
+  /**
+   * Community movies, if they arrive. A failure here is silent by design:
+   * the user came for suggestions, not for a report on our database, and the
+   * core corpus answers them either way.
+   */
+  useEffect(() => {
+    let live = true;
+    loadCommunityMovies().then((result) => {
+      if (live && result.movies.length > 0) setCommunity(result.movies);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  const corpus = useMemo(
+    () => mergeCorpus(MOVIES, community),
+    [community],
+  );
+
+  const byId = useMemo(
+    () => new Map(corpus.map((m) => [m.id, m])),
+    [corpus],
+  );
+
+  const filterOpts = useMemo(() => filterOptions(corpus), [corpus]);
+  const tagFrequency = useMemo(() => buildTagFrequency(corpus), [corpus]);
+
 
   useEffect(() => {
     const query = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -105,12 +145,12 @@ export default function Home() {
       selection.movieIds
         .map((id) => byId.get(id))
         .filter((m): m is Movie => Boolean(m)),
-    [selection.movieIds],
+    [selection.movieIds, byId],
   );
 
   const results = useMemo(
-    () => chooseResults({ corpus: MOVIES, selection, filters }),
-    [selection, filters],
+    () => chooseResults({ corpus, selection, filters }),
+    [corpus, selection, filters],
   );
 
   const addMovie = (movie: Movie) =>
@@ -181,10 +221,19 @@ export default function Home() {
       </header>
 
       <MovieSearch
-        movies={MOVIES}
+        movies={corpus}
         pickedIds={selection.movieIds}
         onPick={addMovie}
+        onAdd={setAddingTitle}
       />
+
+      {addingTitle !== null && (
+        <AddMovieForm
+          initialTitle={addingTitle}
+          corpus={corpus}
+          onClose={() => setAddingTitle(null)}
+        />
+      )}
 
       {pickedMovies.length > 0 && (
         <section aria-labelledby="picked-heading" className="mt-10">
@@ -215,7 +264,7 @@ export default function Home() {
       )}
 
       <TastePicker
-        movies={MOVIES}
+        movies={corpus}
         selectedGenres={selection.genres}
         selectedTags={selection.tags}
         onToggleGenre={(g: Genre) =>
@@ -307,7 +356,7 @@ export default function Home() {
           <div className="mt-8">
             <Results
               results={results}
-              tagFrequency={TAG_FREQUENCY}
+              tagFrequency={tagFrequency}
               onSeen={markSeen}
               animate={!reducedMotion}
             />
@@ -317,7 +366,7 @@ export default function Home() {
         {showResults && !empty && (
           <div className="mt-14">
             <FilterBar
-              options={FILTER_OPTIONS}
+              options={filterOpts}
               filters={filters}
               onToggleIndustry={(v: Industry) =>
                 setFilters((f) => ({ ...f, industries: toggle(f.industries, v) }))
