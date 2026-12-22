@@ -8,9 +8,25 @@ import {
   searchTitles,
   tolerance,
 } from './search';
+import { MOVIES } from './movies';
 
+/**
+ * A fixture rather than the real corpus, so these tests describe the search
+ * rules rather than the data. The titles are real ones, chosen for what they
+ * exercise: accents, punctuation, a one-word title, a sequel sharing a
+ * prefix, and the near-misses that the four-character rule has to refuse.
+ */
 const items = [
   { id: 'oloture-2019', title: 'Òlòtūré' },
+  { id: 'the-dark-knight-2008', title: 'The Dark Knight' },
+  { id: 'jurassic-park-1993', title: 'Jurassic Park' },
+  { id: 'interstellar-2014', title: 'Interstellar' },
+  {
+    id: 'the-wedding-party-2-destination-dubai-2017',
+    title: 'The Wedding Party 2: Destination Dubai',
+  },
+  { id: 'jaws-1975', title: 'Jaws' },
+  { id: 'heat-1995', title: 'Heat' },
   { id: 'anikulapo-2022', title: 'Aníkúlápó' },
   { id: 'amelie-2001', title: 'Amélie' },
   { id: 'ije-the-journey-2010', title: 'Ijé: The Journey' },
@@ -65,13 +81,16 @@ describe('editDistance', () => {
 });
 
 describe('tolerance', () => {
-  it('forgives nothing in a very short query', () => {
-    assert.equal(tolerance(3), 0);
+  it('forgives nothing up to four characters', () => {
+    for (const n of [1, 2, 3, 4]) assert.equal(tolerance(n), 0, `at ${n}`);
   });
 
-  it('forgives more as the query gets longer', () => {
-    assert.ok(tolerance(9) > tolerance(5));
-    assert.ok(tolerance(12) > tolerance(9));
+  it('forgives one slip from five to seven', () => {
+    for (const n of [5, 6, 7]) assert.equal(tolerance(n), 1, `at ${n}`);
+  });
+
+  it('forgives two from eight, and never more', () => {
+    for (const n of [8, 12, 40]) assert.equal(tolerance(n), 2, `at ${n}`);
   });
 });
 
@@ -91,11 +110,55 @@ describe('searchTitles', () => {
     assert.ok(ids('wedding').includes('the-wedding-party-2016'));
   });
 
-  it('tolerates a small typo', () => {
-    assert.ok(ids('parasit').includes('parasite-2019'), 'dropped letter');
+  it('tolerates a small typo once the query is long enough', () => {
     assert.ok(ids('paraiste').includes('parasite-2019'), 'transposition');
-    assert.ok(ids('olotrue').includes('oloture-2019'), 'typo on an accented title');
     assert.ok(ids('samurrai').includes('seven-samurai-1954'), 'typo in one word');
+    assert.ok(ids('interstellr').includes('interstellar-2014'), 'dropped letter');
+  });
+
+  it('finds Òlòtūré from "oloture", which is an exact match once folded', () => {
+    const hits = searchTitles(index, 'oloture');
+    assert.equal(hits[0].item.id, 'oloture-2019');
+    assert.equal(hits[0].how, 'exact');
+  });
+
+  it('finds "dark" in The Dark Knight but not in Jurassic Park', () => {
+    // Four characters, so no typos are forgiven at all: "park" is one edit
+    // from "dark" and must not come back.
+    const hits = ids('dark');
+    assert.ok(hits.includes('the-dark-knight-2008'), 'The Dark Knight');
+    assert.ok(!hits.includes('jurassic-park-1993'), 'Jurassic Park');
+  });
+
+  it('forgives nothing at four characters, however close', () => {
+    assert.ok(!ids('jaxs').includes('jaws-1975'));
+    assert.ok(!ids('hait').includes('heat-1995'));
+  });
+
+  it('needs the first letter to be right', () => {
+    // "sarasite" is one edit from "parasite" and would match on distance
+    // alone; mistyping the first letter is not a typo people make.
+    assert.ok(!ids('sarasite').includes('parasite-2019'));
+    assert.ok(ids('parasiet').includes('parasite-2019'), 'a later slip is fine');
+  });
+
+  it('withholds typo matches when anything matched literally', () => {
+    // "parasit" is a prefix of Parasite, so the whole result set is literal
+    // and no guesses are mixed in.
+    const hits = searchTitles(index, 'parasit');
+    assert.ok(hits.length > 0);
+    assert.ok(
+      hits.every((h) => h.how !== 'fuzzy'),
+      `expected no guesses, got ${hits.map((h) => `${h.item.title}:${h.how}`).join(', ')}`,
+    );
+    assert.equal(hits[0].item.id, 'parasite-2019');
+  });
+
+  it('falls back to typo matches only when nothing matched literally', () => {
+    const hits = searchTitles(index, 'paraiste');
+    assert.ok(hits.length > 0);
+    assert.equal(hits[0].item.id, 'parasite-2019');
+    assert.equal(hits[0].how, 'fuzzy');
   });
 
   it('puts an exact match first', () => {
@@ -107,6 +170,24 @@ describe('searchTitles', () => {
     const hits = searchTitles(index, 'paras');
     assert.equal(hits[0].item.id, 'parasite-2019');
     assert.equal(hits[0].how, 'prefix');
+  });
+
+  it('ranks exact, then starts-with, then contains', () => {
+    // "the wedding party" is exact for one film and a prefix of its sequel.
+    const hits = searchTitles(index, 'the wedding party');
+    assert.equal(hits[0].how, 'exact');
+    assert.equal(hits[0].item.id, 'the-wedding-party-2016');
+    assert.equal(hits[1].how, 'prefix');
+
+    const ranks = { exact: 0, prefix: 1, 'word-prefix': 2, contains: 3, fuzzy: 4 };
+    for (const key of ['wedding', 'journey', 'party'] as const) {
+      const ordered = searchTitles(index, key).map((h) => ranks[h.how]);
+      assert.deepEqual(
+        ordered,
+        [...ordered].sort((a, b) => a - b),
+        `"${key}" came back out of order`,
+      );
+    }
   });
 
   it('ignores punctuation the user did not type', () => {
@@ -138,5 +219,51 @@ describe('searchTitles', () => {
 
   it('is stable for equal scores', () => {
     assert.deepEqual(ids('the'), ids('the'));
+  });
+});
+
+/**
+ * The same rules against the real corpus. The fixture above says what the
+ * search does; this says what a person actually typing into the real site
+ * gets, and it fails if a future title quietly reintroduces a near-miss.
+ */
+describe('searchTitles against the real corpus', () => {
+  const real = buildSearchIndex(MOVIES);
+  const hits = (q: string) => searchTitles(real, q, 20);
+  const realIds = (q: string) => hits(q).map((h) => h.item.id);
+
+  it('"dark" finds The Dark Knight and not Jurassic Park', () => {
+    const found = realIds('dark');
+    assert.ok(found.includes('the-dark-knight-2008'));
+    assert.ok(
+      !found.includes('jurassic-park-1993'),
+      `"dark" returned ${found.join(', ')}`,
+    );
+  });
+
+  it('"oloture" finds Òlòtūré', () => {
+    assert.equal(hits('oloture')[0].item.id, 'oloture-2019');
+  });
+
+  it('"paraiste" still finds Parasite', () => {
+    assert.equal(hits('paraiste')[0].item.id, 'parasite-2019');
+  });
+
+  it('no four-letter query reaches a title it does not literally appear in', () => {
+    // The whole point of the four-character rule. Any short query that still
+    // returns something must have returned it for a reason you can see.
+    for (const q of ['dark', 'park', 'heat', 'jaws', 'king', 'love', 'city']) {
+      for (const hit of hits(q)) {
+        assert.notEqual(
+          hit.how,
+          'fuzzy',
+          `"${q}" guessed at ${hit.item.title}`,
+        );
+        assert.ok(
+          normalise(hit.item.title).includes(normalise(q)),
+          `"${q}" returned ${hit.item.title}, which does not contain it`,
+        );
+      }
+    }
   });
 });

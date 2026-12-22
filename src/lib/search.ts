@@ -8,10 +8,19 @@
  *    corpus is Nigerian and Indian cinema, so this is the common case, not an
  *    edge case, and nobody is going to reach for a macron.
  *
- *  - Small typos still find the film. The tolerance grows with the length of
- *    what was typed: one slip in a short word, more in a long one. A fixed
- *    tolerance would either make short queries match everything or make long
- *    titles unforgiving.
+ *  - Small typos still find the film, but grudgingly. Short queries get no
+ *    forgiveness at all, because at four letters a single edit reaches most
+ *    of the corpus: "dark" is one slip from "park", "bark", "dart" and "dare".
+ *    Tolerance is earned by length.
+ *
+ * Two rules keep typo matches out of the way of real ones:
+ *
+ *  - A typo match must share its first letter with the query. People mistype
+ *    the middle and the end of words; they rarely mistype the first letter,
+ *    and allowing it is what turns a search into a lucky dip.
+ *
+ *  - Typo matches are only shown when nothing matched literally. If the query
+ *    appears in a title as typed, guesses are noise.
  */
 
 /**
@@ -77,12 +86,24 @@ export function editDistance(a: string, b: string, max: number): number {
   return previous[b.length];
 }
 
-/** How many single-character slips to forgive in a query of this length. */
+/**
+ * How many single-character slips to forgive in a query of this length.
+ *
+ * Four or fewer: none. Five to seven: one. Eight or more: two, and no more
+ * however long the query gets — past two edits the thing found is not what
+ * was meant, it is something else that happens to be nearby.
+ *
+ * Measured against what was typed, not against the title: the question is
+ * how many mistakes this person is likely to have made, and a long title is
+ * no reason to assume more of them.
+ *
+ * Note that Levenshtein counts a transposition as two edits, so swapping two
+ * letters — "paraiste" for "parasite" — needs the eight-character tier.
+ */
 export function tolerance(queryLength: number): number {
-  if (queryLength <= 3) return 0;
-  if (queryLength <= 5) return 1;
-  if (queryLength <= 9) return 2;
-  return 3;
+  if (queryLength <= 4) return 0;
+  if (queryLength <= 7) return 1;
+  return 2;
 }
 
 export interface Searchable {
@@ -114,8 +135,12 @@ export function buildSearchIndex<T extends Searchable>(
 }
 
 /**
- * Rank titles against a query. Exact and prefix matches always beat fuzzy ones,
- * so a typo never pushes a real match down the list.
+ * Rank titles against a query.
+ *
+ * Order: an exact title, then titles starting with the query, then titles
+ * with a word starting with it, then titles containing it anywhere. Typo
+ * matches are a separate tier that is only reached when none of those found
+ * anything — not merely ranked below them, but withheld entirely.
  */
 export function searchTitles<T extends Searchable>(
   index: readonly SearchIndexEntry<T>[],
@@ -126,7 +151,13 @@ export function searchTitles<T extends Searchable>(
   if (!query) return [];
 
   const max = tolerance(query.length);
-  const hits: SearchHit<T>[] = [];
+  const first = query[0];
+
+  // Kept apart rather than scored into one list: a typo match is not a weak
+  // literal match, it is a guess, and a guess is only worth offering when
+  // there is nothing else to offer.
+  const literal: SearchHit<T>[] = [];
+  const guesses: SearchHit<T>[] = [];
 
   for (const entry of index) {
     const { normalised, words } = entry;
@@ -147,12 +178,16 @@ export function searchTitles<T extends Searchable>(
       score = 700 - Math.min(normalised.length - query.length, 99);
       how = 'contains';
     } else if (max > 0) {
-      // Fuzzy, against the whole title and against each word, so a typo in one
-      // word of a long title still matches.
+      // Against the whole title and against each word, so a typo in one word
+      // of a long title still matches — but only where the first letter is
+      // already right.
       let best = max + 1;
-      const whole = editDistance(query, normalised, max);
-      if (whole < best) best = whole;
+      if (normalised[0] === first) {
+        const whole = editDistance(query, normalised, max);
+        if (whole < best) best = whole;
+      }
       for (const word of words) {
+        if (word[0] !== first) continue;
         if (Math.abs(word.length - query.length) > max) continue;
         const d = editDistance(query, word, max);
         if (d < best) best = d;
@@ -163,9 +198,15 @@ export function searchTitles<T extends Searchable>(
       }
     }
 
-    if (score >= 0) hits.push({ item: entry.item, score, how });
+    if (score < 0) continue;
+    (how === 'fuzzy' ? guesses : literal).push({
+      item: entry.item,
+      score,
+      how,
+    });
   }
 
+  const hits = literal.length > 0 ? literal : guesses;
   hits.sort(
     (a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title),
   );

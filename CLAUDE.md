@@ -182,6 +182,31 @@ they like, and get suggestions back.
   good and tells the matcher something true at the same time, so the next
   suggestion moves up into the gap. It never replays the reveal.
 
+## Search
+
+- Typo tolerance is earned by length: nothing up to four characters, one slip
+  from five to seven, two from eight and never more. Four characters is the
+  line because at that length one edit reaches most of the corpus — "dark" is
+  one edit from "park", "bark", "dart" and "dare".
+- A typo match must share its first letter with the query. People mistype the
+  middle and end of words, not the start.
+- Typo matches are withheld entirely when anything matched literally, not
+  merely ranked below. A guess is only worth offering when there is nothing
+  else to offer.
+- Ranking: exact title, then titles starting with the query, then titles with
+  a word starting with it, then titles containing it anywhere.
+- Levenshtein counts a transposition as two edits, so "paraiste" for
+  "parasite" needs the eight-character tier. That is why the tiers are where
+  they are rather than one step lower.
+- The last row of the autocomplete is always an invitation to add the film,
+  from two characters up. It is a real ARIA option — arrowed to, announced,
+  chosen with Enter — because an escape hatch only a mouse can reach is not
+  one. It is never the option highlighted first while there are matches.
+- That row is `position: sticky` at the bottom of the scroll area, and the
+  list has no padding-bottom. A sticky child stops at the padding box, so a
+  padding-bottom would leave a strip under it with scrolled titles showing
+  through.
+
 ## Matching
 
 - `suggest()` in `src/lib/match.ts` is pure and stays pure. It takes a corpus

@@ -293,7 +293,8 @@ export default function AddMovieForm({
               </button>
             </div>
             <p className="mt-3 max-w-prose font-body text-sm leading-relaxed text-cream-muted">
-              It goes into a queue and appears once somebody has checked it.
+              <span className="text-cream">Movies only, no TV series.</span> It
+              goes into a queue and appears once somebody has checked it.
               If you are not sure about where a film is from, what industry
               made it or what language it is in, say so — a blank is easy to
               fill in later, a wrong answer has to be spotted first.

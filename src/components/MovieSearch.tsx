@@ -13,6 +13,12 @@ import type { Movie } from '@/types/movie';
  * through the list, Enter picks, Escape closes, and `aria-activedescendant`
  * keeps focus in the input the whole time, which is what lets a screen reader
  * announce the highlighted option without the caret ever leaving the field.
+ *
+ * The last row of the list is always an invitation to add the film. It is a
+ * real option — arrowed to, announced, chosen with Enter — because an escape
+ * hatch that only a mouse can reach is not an escape hatch. It is never the
+ * option highlighted first while there are matches: someone typing a title
+ * and hitting Enter wants the film, not a form.
  */
 
 export interface MovieSearchProps {
@@ -20,11 +26,17 @@ export interface MovieSearchProps {
   /** Ids already picked. They stay out of the suggestions. */
   pickedIds: readonly string[];
   onPick: (movie: Movie) => void;
-  /** Offered when a search finds nothing. Omit to hide the invitation. */
+  /** Opens the add-a-film form. Omit to hide the invitation entirely. */
   onAdd?: (title: string) => void;
 }
 
 const MAX_RESULTS = 7;
+
+/**
+ * Below this, the invitation stays hidden. One or two letters is someone
+ * still typing, and "Add \"th\"" is never what they want.
+ */
+const MIN_ADD_LENGTH = 2;
 
 export default function MovieSearch({
   movies,
@@ -53,6 +65,13 @@ export default function MovieSearch({
       .slice(0, MAX_RESULTS);
   }, [index, query, picked]);
 
+  const typed = query.trim();
+  const canAdd = Boolean(onAdd) && typed.length >= MIN_ADD_LENGTH;
+
+  /** Index of the add row, or -1. Always last, so it never displaces a film. */
+  const addIndex = canAdd ? results.length : -1;
+  const optionCount = results.length + (canAdd ? 1 : 0);
+
   /**
    * Keep the highlight inside the list as it shrinks under the user.
    *
@@ -61,7 +80,7 @@ export default function MovieSearch({
    * no longer there, which is exactly the moment a screen reader reads it.
    */
   const active =
-    results.length === 0 ? 0 : Math.min(activeRaw, results.length - 1);
+    optionCount === 0 ? 0 : Math.min(activeRaw, optionCount - 1);
 
   // A click anywhere else closes the list.
   useEffect(() => {
@@ -91,7 +110,18 @@ export default function MovieSearch({
     inputRef.current?.focus();
   };
 
-  const showList = open && results.length > 0;
+  const showList = open && optionCount > 0;
+
+  const startAdding = () => {
+    onAdd?.(typed);
+    setOpen(false);
+  };
+
+  /** Act on whatever is highlighted, film or invitation. */
+  const chooseActive = () => {
+    if (active === addIndex) startAdding();
+    else if (results[active]) choose(results[active].item);
+  };
 
   const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -100,9 +130,9 @@ export default function MovieSearch({
         setOpen(true);
         return;
       }
-      if (results.length === 0) return;
+      if (optionCount === 0) return;
       const step = e.key === 'ArrowDown' ? 1 : -1;
-      setActive((i) => (i + step + results.length) % results.length);
+      setActive((i) => (i + step + optionCount) % optionCount);
       return;
     }
     if (e.key === 'Home' && showList) {
@@ -112,13 +142,13 @@ export default function MovieSearch({
     }
     if (e.key === 'End' && showList) {
       e.preventDefault();
-      setActive(results.length - 1);
+      setActive(optionCount - 1);
       return;
     }
     if (e.key === 'Enter') {
-      if (showList && results[active]) {
+      if (showList) {
         e.preventDefault();
-        choose(results[active].item);
+        chooseActive();
       }
       return;
     }
@@ -141,8 +171,8 @@ export default function MovieSearch({
         What have you watched lately?
       </label>
       <p className="mt-2 font-body text-sm text-cream-muted">
-        Start typing a title. Accents are optional and small typos are fine —
-        &ldquo;oloture&rdquo; finds &ldquo;Òlòtūré&rdquo;.
+        Start typing a title. Accents are optional — &ldquo;oloture&rdquo;
+        finds &ldquo;Òlòtūré&rdquo; — and a longer title forgives a slip.
       </p>
 
       <div className="mt-5">
@@ -173,27 +203,29 @@ export default function MovieSearch({
 
       {/* Announced to screen readers; silent for everyone else. */}
       <p id={`${listboxId}-status`} role="status" aria-live="polite" className="sr-only">
-        {query.trim()
-          ? `${results.length} ${results.length === 1 ? 'result' : 'results'} for ${query}`
+        {typed
+          ? `${results.length} ${results.length === 1 ? 'result' : 'results'} for ${typed}` +
+            (canAdd ? ', and a last option to add it as a new film' : '')
           : 'Type to search films'}
       </p>
 
-      {query.trim() && results.length === 0 && (
+      {typed && results.length === 0 && (
         <div className="mt-3 rounded-lg border border-cream/15 bg-shell-raised/60 px-4 py-3.5">
           <p className="font-body text-sm text-cream">
             We don&rsquo;t have this one. Want to add it?
           </p>
           <p className="mt-1 font-body text-sm text-cream-muted">
-            Check the spelling first — accents and small typos are handled, so
-            &ldquo;{query.trim()}&rdquo; really is not in the collection.
+            Check the spelling first — accents are handled and a longer title
+            forgives a slip, so &ldquo;{typed}&rdquo; really is not in the
+            collection.
           </p>
-          {onAdd && (
+          {onAdd && !showList && (
             <button
               type="button"
-              onClick={() => onAdd(query.trim())}
+              onClick={startAdding}
               className="mt-3 rounded-md border border-amber-marquee/70 px-4 py-2 font-body text-sm font-medium text-amber-marquee transition hover:bg-amber-marquee/15 hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-marquee"
             >
-              Add &ldquo;{query.trim()}&rdquo;
+              Add &ldquo;{typed}&rdquo;
             </button>
           )}
         </div>
@@ -205,7 +237,13 @@ export default function MovieSearch({
           id={listboxId}
           role="listbox"
           aria-label="Matching films"
-          className="absolute left-0 right-0 z-20 mt-2 max-h-80 overflow-y-auto rounded-md border border-cream/20 bg-shell-raised py-1 shadow-2xl shadow-black/60"
+          /*
+           * pt-1 and no bottom padding: a sticky child stops at the
+           * padding box, so any padding-bottom here would be a strip
+           * below the invitation with scrolled titles showing through
+           * it. The invitation carries its own padding instead.
+           */
+          className="absolute left-0 right-0 z-20 mt-2 max-h-80 overflow-y-auto rounded-md border border-cream/20 bg-shell-raised pt-1 shadow-2xl shadow-black/60"
         >
           {results.map((hit, i) => {
             const movie = hit.item;
@@ -233,6 +271,36 @@ export default function MovieSearch({
               </li>
             );
           })}
+
+          {canAdd && (
+            /*
+             * Sticky to the bottom of the scroll area, so it is on screen
+             * whether the list holds one film or seven. Results scroll
+             * underneath it; the opaque background and the rule are what stop
+             * them showing through.
+             */
+            <li role="none" className="sticky bottom-0 bg-shell-raised">
+              <div
+                id={optionId(addIndex)}
+                role="option"
+                aria-selected={active === addIndex}
+                tabIndex={-1}
+                onMouseEnter={() => setActive(addIndex)}
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={startAdding}
+                className={`flex cursor-pointer items-baseline gap-2 border-t border-cream/15 px-4 py-3 ${
+                  active === addIndex ? 'bg-amber-marquee/20' : ''
+                }`}
+              >
+                <span className="font-body text-sm text-cream-muted">
+                  Can&rsquo;t find it?
+                </span>
+                <span className="min-w-0 truncate font-body text-sm font-medium text-amber-marquee">
+                  Add &ldquo;{typed}&rdquo;
+                </span>
+              </div>
+            </li>
+          )}
         </ul>
       )}
     </div>
