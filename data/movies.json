@@ -1,0 +1,4269 @@
+[
+  {
+    "id": "casablanca-1942",
+    "title": "Casablanca",
+    "year": 1942,
+    "director": "Michael Curtiz",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "war"
+    ],
+    "tags": [
+      "forbidden-love",
+      "sacrifice",
+      "war-and-its-cost",
+      "love-triangle",
+      "melancholy",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "bicycle-thieves-1948",
+    "title": "Bicycle Thieves",
+    "year": 1948,
+    "director": "Vittorio De Sica",
+    "countries": [
+      "IT"
+    ],
+    "industry": "other",
+    "languages": [
+      "it"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "poverty",
+      "parent-child",
+      "bleak",
+      "workplace",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-third-man-1949",
+    "title": "The Third Man",
+    "year": 1949,
+    "director": "Carol Reed",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "mystery",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "detective-investigation",
+      "corruption",
+      "melancholy",
+      "loyalty-tested",
+      "missing-person"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rashomon-1950",
+    "title": "Rashomon",
+    "year": 1950,
+    "director": "Akira Kurosawa",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "mystery"
+    ],
+    "tags": [
+      "murder-mystery",
+      "non-linear",
+      "ambiguous-ending",
+      "faith-and-doubt",
+      "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "seven-samurai-1954",
+    "title": "Seven Samurai",
+    "year": 1954,
+    "director": "Akira Kurosawa",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "action",
+      "drama",
+      "adventure"
+    ],
+    "tags": [
+      "village-vs-city",
+      "epic-scale",
+      "sacrifice",
+      "loyalty-tested",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "12-angry-men-1957",
+    "title": "12 Angry Men",
+    "year": 1957,
+    "director": "Sidney Lumet",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "courtroom",
+      "single-location",
+      "justice-system",
+      "ensemble-cast",
+      "tense",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mother-india-1957",
+    "title": "Mother India",
+    "year": 1957,
+    "director": "Mehboob Khan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "poverty",
+      "sacrifice",
+      "village-vs-city",
+      "epic-scale",
+      "tradition-vs-modernity",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mughal-e-azam-1960",
+    "title": "Mughal-e-Azam",
+    "year": 1960,
+    "director": "K. Asif",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "historical"
+    ],
+    "tags": [
+      "forbidden-love",
+      "epic-scale",
+      "parent-child",
+      "sacrifice",
+      "tradition-vs-modernity",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "deewaar-1975",
+    "title": "Deewaar",
+    "year": 1975,
+    "director": "Yash Chopra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "sibling-bond",
+      "gang-life",
+      "rags-to-riches",
+      "motherhood",
+      "justice-system",
+      "loyalty-tested",
+      "poverty"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jaws-1975",
+    "title": "Jaws",
+    "year": 1975,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "adventure"
+    ],
+    "tags": [
+      "small-town-life",
+      "survival",
+      "tense",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "sholay-1975",
+    "title": "Sholay",
+    "year": 1975,
+    "director": "Ramesh Sippy",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "village-vs-city",
+      "ensemble-cast",
+      "loyalty-tested",
+      "epic-scale",
+      "found-family",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rocky-1976",
+    "title": "Rocky",
+    "year": 1976,
+    "director": "John G. Avildsen",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "sports-underdog",
+      "rags-to-riches",
+      "first-love",
+      "hopeful",
+      "poverty",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "taxi-driver-1976",
+    "title": "Taxi Driver",
+    "year": 1976,
+    "director": "Martin Scorsese",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "loneliness",
+      "mental-health",
+      "gritty",
+      "violent",
+      "obsession",
+      "isolation",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "alien-1979",
+    "title": "Alien",
+    "year": 1979,
+    "director": "Ridley Scott",
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "horror"
+    ],
+    "tags": [
+      "survival",
+      "isolation",
+      "tense",
+      "single-location",
+      "power-and-greed",
+      "escape-plan"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "blade-runner-1982",
+    "title": "Blade Runner",
+    "year": 1982,
+    "director": "Ridley Scott",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "thriller"
+    ],
+    "tags": [
+      "identity",
+      "dystopia",
+      "detective-investigation",
+      "melancholy",
+      "ambiguous-ending",
+      "loneliness",
+      "obsession"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "back-to-the-future-1985",
+    "title": "Back to the Future",
+    "year": 1985,
+    "director": "Robert Zemeckis",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "adventure",
+      "comedy"
+    ],
+    "tags": [
+      "parent-child",
+      "feel-good",
+      "fish-out-of-water",
+      "first-love",
+      "whimsical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "nayakan-1987",
+    "title": "Nayakan",
+    "year": 1987,
+    "director": "Mani Ratnam",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "rags-to-riches",
+      "parent-child",
+      "power-and-greed",
+      "epic-scale",
+      "revenge",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "cinema-paradiso-1988",
+    "title": "Cinema Paradiso",
+    "year": 1988,
+    "director": "Giuseppe Tornatore",
+    "countries": [
+      "IT",
+      "FR"
+    ],
+    "industry": "other",
+    "languages": [
+      "it"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "coming-of-age",
+      "first-love",
+      "small-town-life",
+      "melancholy",
+      "found-family"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "goodfellas-1990",
+    "title": "Goodfellas",
+    "year": 1990,
+    "director": "Martin Scorsese",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "based-on-true-story",
+      "rags-to-riches",
+      "violent",
+      "loyalty-tested",
+      "corruption",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-silence-of-the-lambs-1991",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "director": "Jonathan Demme",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "horror"
+    ],
+    "tags": [
+      "serial-killer",
+      "detective-investigation",
+      "kidnapping",
+      "tense",
+      "obsession",
+      "workplace",
+      "missing-person"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "living-in-bondage-1992",
+    "title": "Living in Bondage",
+    "year": 1992,
+    "director": "Chris Obi Rapu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "ig",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "horror"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "rags-to-riches",
+      "power-and-greed",
+      "supernatural-threat",
+      "redemption",
+      "grief",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jurassic-park-1993",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "adventure",
+      "thriller"
+    ],
+    "tags": [
+      "survival",
+      "tense",
+      "power-and-greed",
+      "epic-scale",
+      "parent-child",
+      "isolation"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "schindlers-list-1993",
+    "title": "Schindler's List",
+    "year": 1993,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama",
+      "war"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "war-and-its-cost",
+      "sacrifice",
+      "bleak",
+      "redemption",
+      "power-and-greed",
+      "survival"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "forrest-gump-1994",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "director": "Robert Zemeckis",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "epic-scale",
+      "feel-good",
+      "first-love",
+      "war-and-its-cost",
+      "parent-child",
+      "grief",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "glamour-girls-1994",
+    "title": "Glamour Girls",
+    "year": 1994,
+    "director": "Chika Onukwufor",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ig"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "poverty",
+      "rags-to-riches",
+      "female-friendship",
+      "class-divide",
+      "bleak",
+      "power-and-greed",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pulp-fiction-1994",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "director": "Quentin Tarantino",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "non-linear",
+      "darkly-funny",
+      "gang-life",
+      "violent",
+      "ensemble-cast",
+      "redemption",
+      "corruption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-shawshank-redemption-1994",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "director": "Frank Darabont",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "prison",
+      "redemption",
+      "escape-plan",
+      "hopeful",
+      "loyalty-tested",
+      "found-family",
+      "corruption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dilwale-dulhania-le-jayenge-1995",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "director": "Aditya Chopra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "forbidden-love",
+      "tradition-vs-modernity",
+      "first-love",
+      "feel-good",
+      "generational-conflict"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "heat-1995",
+    "title": "Heat",
+    "year": 1995,
+    "director": "Michael Mann",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "action"
+    ],
+    "tags": [
+      "heist",
+      "rivalry",
+      "obsession",
+      "violent",
+      "detective-investigation",
+      "loyalty-tested",
+      "loneliness"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "la-haine-1995",
+    "title": "La Haine",
+    "year": 1995,
+    "director": "Mathieu Kassovitz",
+    "countries": [
+      "FR"
+    ],
+    "industry": "other",
+    "languages": [
+      "fr"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gritty",
+      "class-divide",
+      "poverty",
+      "violent",
+      "justice-system",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "se7en-1995",
+    "title": "Se7en",
+    "year": 1995,
+    "director": "David Fincher",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "serial-killer",
+      "detective-investigation",
+      "bleak",
+      "twist-ending",
+      "grief",
+      "obsession",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "fargo-1996",
+    "title": "Fargo",
+    "year": 1996,
+    "director": "Joel Coen, Ethan Coen",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "comedy"
+    ],
+    "tags": [
+      "darkly-funny",
+      "kidnapping",
+      "detective-investigation",
+      "small-town-life",
+      "violent",
+      "power-and-greed",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "trainspotting-1996",
+    "title": "Trainspotting",
+    "year": 1996,
+    "director": "Danny Boyle",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "gritty",
+      "poverty",
+      "coming-of-age",
+      "darkly-funny",
+      "mental-health",
+      "found-family",
+      "loneliness"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "children-of-heaven-1997",
+    "title": "Children of Heaven",
+    "year": 1997,
+    "director": "Majid Majidi",
+    "countries": [
+      "IR"
+    ],
+    "industry": "other",
+    "languages": [
+      "fa"
+    ],
+    "genres": [
+      "drama",
+      "family"
+    ],
+    "tags": [
+      "sibling-bond",
+      "poverty",
+      "tender",
+      "sports-underdog",
+      "hopeful",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "titanic-1997",
+    "title": "Titanic",
+    "year": 1997,
+    "director": "James Cameron",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "forbidden-love",
+      "class-divide",
+      "epic-scale",
+      "sacrifice",
+      "survival",
+      "tender",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "satya-1998",
+    "title": "Satya",
+    "year": 1998,
+    "director": "Ram Gopal Varma",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "gang-life",
+      "gritty",
+      "loyalty-tested",
+      "violent",
+      "immigrant-experience",
+      "poverty",
+      "corruption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "saving-private-ryan-1998",
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "war",
+      "drama"
+    ],
+    "tags": [
+      "war-and-its-cost",
+      "sacrifice",
+      "loyalty-tested",
+      "violent",
+      "survival",
+      "bleak",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "fight-club-1999",
+    "title": "Fight Club",
+    "year": 1999,
+    "director": "David Fincher",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "identity",
+      "twist-ending",
+      "mental-health",
+      "satirical",
+      "loneliness",
+      "violent",
+      "obsession"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "saworoide-1999",
+    "title": "Saworoide",
+    "year": 1999,
+    "director": "Tunde Kelani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "corruption",
+      "power-and-greed",
+      "tradition-vs-modernity",
+      "satirical",
+      "political-intrigue",
+      "village-vs-city",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-matrix-1999",
+    "title": "The Matrix",
+    "year": 1999,
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "action"
+    ],
+    "tags": [
+      "dystopia",
+      "identity",
+      "self-discovery",
+      "violent",
+      "escape-plan",
+      "found-family",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "billy-elliot-2000",
+    "title": "Billy Elliot",
+    "year": 2000,
+    "director": "Stephen Daldry",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "coming-of-age",
+      "parent-child",
+      "class-divide",
+      "self-discovery",
+      "generational-conflict",
+      "tender",
+      "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "gladiator-2000",
+    "title": "Gladiator",
+    "year": 2000,
+    "director": "Ridley Scott",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "revenge",
+      "epic-scale",
+      "sacrifice",
+      "violent",
+      "power-and-greed",
+      "loyalty-tested",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "in-the-mood-for-love-2000",
+    "title": "In the Mood for Love",
+    "year": 2000,
+    "director": "Wong Kar-wai",
+    "countries": [
+      "HK"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "forbidden-love",
+      "melancholy",
+      "quiet",
+      "marriage-under-strain",
+      "loneliness",
+      "tender",
+      "slow-burn"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "amelie-2001",
+    "title": "Amélie",
+    "year": 2001,
+    "director": "Jean-Pierre Jeunet",
+    "countries": [
+      "FR",
+      "DE"
+    ],
+    "industry": "other",
+    "languages": [
+      "fr"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "whimsical",
+      "loneliness",
+      "feel-good",
+      "first-love",
+      "self-discovery",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dil-chahta-hai-2001",
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "director": "Farhan Akhtar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "coming-of-age",
+      "road-trip",
+      "first-love",
+      "ensemble-cast",
+      "generational-conflict",
+      "self-discovery",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "lagaan-2001",
+    "title": "Lagaan",
+    "year": 2001,
+    "director": "Ashutosh Gowariker",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "musical",
+      "historical"
+    ],
+    "tags": [
+      "sports-underdog",
+      "village-vs-city",
+      "epic-scale",
+      "class-divide",
+      "hopeful",
+      "rivalry",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "spirited-away-2001",
+    "title": "Spirited Away",
+    "year": 2001,
+    "director": "Hayao Miyazaki",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "animation",
+      "fantasy",
+      "adventure"
+    ],
+    "tags": [
+      "coming-of-age",
+      "dreamlike",
+      "whimsical",
+      "parent-child",
+      "self-discovery",
+      "found-family",
+      "survival"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "thunderbolt-magun-2001",
+    "title": "Thunderbolt: Magun",
+    "year": 2001,
+    "director": "Tunde Kelani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo",
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "marriage-under-strain",
+      "tradition-vs-modernity",
+      "faith-and-doubt",
+      "tense",
+      "village-vs-city",
+      "supernatural-threat"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "city-of-god-2002",
+    "title": "City of God",
+    "year": 2002,
+    "director": "Fernando Meirelles, Kátia Lund",
+    "countries": [
+      "BR"
+    ],
+    "industry": "other",
+    "languages": [
+      "pt"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "poverty",
+      "coming-of-age",
+      "violent",
+      "non-linear",
+      "bleak",
+      "rivalry"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "infernal-affairs-2002",
+    "title": "Infernal Affairs",
+    "year": 2002,
+    "director": "Andrew Lau, Alan Mak",
+    "countries": [
+      "HK"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "undercover",
+      "secret-identity",
+      "gang-life",
+      "tense",
+      "loyalty-tested",
+      "identity",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "memories-of-murder-2003",
+    "title": "Memories of Murder",
+    "year": 2003,
+    "director": "Bong Joon-ho",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "mystery"
+    ],
+    "tags": [
+      "serial-killer",
+      "detective-investigation",
+      "based-on-true-story",
+      "bleak",
+      "ambiguous-ending",
+      "corruption",
+      "obsession"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "munna-bhai-m-b-b-s-2003",
+    "title": "Munna Bhai M.B.B.S.",
+    "year": 2003,
+    "director": "Rajkumar Hirani",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "feel-good",
+      "parent-child",
+      "redemption",
+      "workplace",
+      "rivalry",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "oldboy-2003",
+    "title": "Oldboy",
+    "year": 2003,
+    "director": "Park Chan-wook",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "thriller",
+      "mystery",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "twist-ending",
+      "prison",
+      "violent",
+      "obsession",
+      "identity",
+      "family-secrets"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "osuofia-in-london-2003",
+    "title": "Osuofia in London",
+    "year": 2003,
+    "director": "Kingsley Ogoro",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "ig",
+      "en"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "immigrant-experience",
+      "satirical",
+      "con-artists",
+      "rags-to-riches",
+      "darkly-funny",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "eternal-sunshine-of-the-spotless-mind-2004",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "director": "Michel Gondry",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "sci-fi"
+    ],
+    "tags": [
+      "grief",
+      "non-linear",
+      "dreamlike",
+      "second-chances",
+      "melancholy",
+      "loneliness",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "shaun-of-the-dead-2004",
+    "title": "Shaun of the Dead",
+    "year": 2004,
+    "director": "Edgar Wright",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "horror"
+    ],
+    "tags": [
+      "darkly-funny",
+      "survival",
+      "found-family",
+      "second-chances",
+      "whimsical",
+      "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "tsotsi-2005",
+    "title": "Tsotsi",
+    "year": 2005,
+    "director": "Gavin Hood",
+    "countries": [
+      "ZA",
+      "GB"
+    ],
+    "industry": "other",
+    "languages": [
+      "zu",
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "redemption",
+      "poverty",
+      "gang-life",
+      "motherhood",
+      "gritty",
+      "violent",
+      "coming-of-age"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "omkara-2006",
+    "title": "Omkara",
+    "year": 2006,
+    "director": "Vishal Bhardwaj",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "obsession",
+      "loyalty-tested",
+      "gang-life",
+      "violent",
+      "marriage-under-strain",
+      "revenge",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pans-labyrinth-2006",
+    "title": "Pan's Labyrinth",
+    "year": 2006,
+    "director": "Guillermo del Toro",
+    "countries": [
+      "ES",
+      "MX"
+    ],
+    "industry": "other",
+    "languages": [
+      "es"
+    ],
+    "genres": [
+      "fantasy",
+      "drama",
+      "war"
+    ],
+    "tags": [
+      "war-and-its-cost",
+      "dreamlike",
+      "coming-of-age",
+      "bleak",
+      "supernatural-threat",
+      "violent",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-departed-2006",
+    "title": "The Departed",
+    "year": 2006,
+    "director": "Martin Scorsese",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "undercover",
+      "secret-identity",
+      "gang-life",
+      "loyalty-tested",
+      "violent",
+      "corruption",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-lives-of-others-2006",
+    "title": "The Lives of Others",
+    "year": 2006,
+    "director": "Florian Henckel von Donnersmarck",
+    "countries": [
+      "DE"
+    ],
+    "industry": "other",
+    "languages": [
+      "de"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "political-intrigue",
+      "corruption",
+      "redemption",
+      "slow-burn",
+      "loneliness",
+      "bleak",
+      "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "no-country-for-old-men-2007",
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "director": "Joel Coen, Ethan Coen",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "serial-killer",
+      "bleak",
+      "ambiguous-ending",
+      "violent",
+      "revenge",
+      "survival",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "taare-zameen-par-2007",
+    "title": "Taare Zameen Par",
+    "year": 2007,
+    "director": "Aamir Khan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "family"
+    ],
+    "tags": [
+      "parent-child",
+      "mental-health",
+      "coming-of-age",
+      "tender",
+      "self-discovery",
+      "loneliness"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "there-will-be-blood-2007",
+    "title": "There Will Be Blood",
+    "year": 2007,
+    "director": "Paul Thomas Anderson",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "power-and-greed",
+      "obsession",
+      "faith-and-doubt",
+      "parent-child",
+      "bleak",
+      "loneliness",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "zodiac-2007",
+    "title": "Zodiac",
+    "year": 2007,
+    "director": "David Fincher",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "serial-killer",
+      "obsession",
+      "based-on-true-story",
+      "slow-burn",
+      "ambiguous-ending",
+      "workplace",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "slumdog-millionaire-2008",
+    "title": "Slumdog Millionaire",
+    "year": 2008,
+    "director": "Danny Boyle, Loveleen Tandan",
+    "countries": [
+      "GB",
+      "IN"
+    ],
+    "industry": "british",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "rags-to-riches",
+      "poverty",
+      "non-linear",
+      "first-love",
+      "sibling-bond",
+      "gang-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-dark-knight-2008",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "secret-identity",
+      "corruption",
+      "sacrifice",
+      "violent",
+      "tense",
+      "power-and-greed",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "3-idiots-2009",
+    "title": "3 Idiots",
+    "year": 2009,
+    "director": "Rajkumar Hirani",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "coming-of-age",
+      "generational-conflict",
+      "feel-good",
+      "self-discovery",
+      "rivalry",
+      "workplace",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-figurine-2009",
+    "title": "The Figurine",
+    "year": 2009,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "love-triangle",
+      "family-secrets",
+      "slow-burn",
+      "supernatural-threat",
+      "obsession",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "up-2009",
+    "title": "Up",
+    "year": 2009,
+    "director": "Pete Docter, Bob Peterson",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "adventure",
+      "family"
+    ],
+    "tags": [
+      "grief",
+      "found-family",
+      "road-trip",
+      "tender",
+      "parent-child",
+      "whimsical",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ije-the-journey-2010",
+    "title": "Ijé: The Journey",
+    "year": 2010,
+    "director": "Chineze Anyaene",
+    "countries": [
+      "NG",
+      "US"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "ig",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "courtroom",
+      "sibling-bond",
+      "justice-system",
+      "immigrant-experience",
+      "sacrifice",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "inception-2010",
+    "title": "Inception",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "heist",
+      "dreamlike",
+      "grief",
+      "ambiguous-ending",
+      "ensemble-cast",
+      "tense",
+      "obsession"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-kings-speech-2010",
+    "title": "The King's Speech",
+    "year": 2010,
+    "director": "Tom Hooper",
+    "countries": [
+      "GB",
+      "AU"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "self-discovery",
+      "war-and-its-cost",
+      "workplace",
+      "hopeful",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-social-network-2010",
+    "title": "The Social Network",
+    "year": 2010,
+    "director": "David Fincher",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "rivalry",
+      "workplace",
+      "power-and-greed",
+      "loneliness",
+      "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "udaan-2010",
+    "title": "Udaan",
+    "year": 2010,
+    "director": "Vikramaditya Motwane",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "coming-of-age",
+      "parent-child",
+      "generational-conflict",
+      "self-discovery",
+      "sibling-bond",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "a-separation-2011",
+    "title": "A Separation",
+    "year": 2011,
+    "director": "Asghar Farhadi",
+    "countries": [
+      "IR"
+    ],
+    "industry": "other",
+    "languages": [
+      "fa"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "tags": [
+      "marriage-under-strain",
+      "justice-system",
+      "class-divide",
+      "courtroom",
+      "faith-and-doubt",
+      "family-secrets",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "maami-2011",
+    "title": "Maami",
+    "year": 2011,
+    "director": "Tunde Kelani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "poverty",
+      "coming-of-age",
+      "tender",
+      "non-linear",
+      "grief",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "zindagi-na-milegi-dobara-2011",
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "director": "Zoya Akhtar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "adventure"
+    ],
+    "tags": [
+      "road-trip",
+      "self-discovery",
+      "ensemble-cast",
+      "feel-good",
+      "second-chances",
+      "parent-child",
+      "first-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "gangs-of-wasseypur-2012",
+    "title": "Gangs of Wasseypur",
+    "year": 2012,
+    "director": "Anurag Kashyap",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "action"
+    ],
+    "tags": [
+      "revenge",
+      "gang-life",
+      "epic-scale",
+      "violent",
+      "power-and-greed",
+      "corruption",
+      "rags-to-riches"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kahaani-2012",
+    "title": "Kahaani",
+    "year": 2012,
+    "director": "Sujoy Ghosh",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "missing-person",
+      "twist-ending",
+      "motherhood",
+      "detective-investigation",
+      "tense",
+      "corruption",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "confusion-na-wa-2013",
+    "title": "Confusion Na Wa",
+    "year": 2013,
+    "director": "Kenneth Gyang",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "darkly-funny",
+      "ensemble-cast",
+      "corruption",
+      "non-linear",
+      "small-town-life",
+      "poverty",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "half-of-a-yellow-sun-2013",
+    "title": "Half of a Yellow Sun",
+    "year": 2013,
+    "director": "Biyi Bandele",
+    "countries": [
+      "NG",
+      "GB"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ig"
+    ],
+    "genres": [
+      "drama",
+      "war",
+      "romance"
+    ],
+    "tags": [
+      "war-and-its-cost",
+      "sibling-bond",
+      "forbidden-love",
+      "epic-scale",
+      "class-divide",
+      "bleak",
+      "survival"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "prisoners-2013",
+    "title": "Prisoners",
+    "year": 2013,
+    "director": "Denis Villeneuve",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "kidnapping",
+      "missing-person",
+      "detective-investigation",
+      "bleak",
+      "faith-and-doubt",
+      "obsession",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "queen-2013",
+    "title": "Queen",
+    "year": 2013,
+    "director": "Vikas Bahl",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "self-discovery",
+      "fish-out-of-water",
+      "wedding-chaos",
+      "feel-good",
+      "identity",
+      "female-friendship"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-lunchbox-2013",
+    "title": "The Lunchbox",
+    "year": 2013,
+    "director": "Ritesh Batra",
+    "countries": [
+      "IN",
+      "FR",
+      "DE"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "loneliness",
+      "marriage-under-strain",
+      "quiet",
+      "second-chances",
+      "tender",
+      "workplace",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ex-machina-2014",
+    "title": "Ex Machina",
+    "year": 2014,
+    "director": "Alex Garland",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "isolation",
+      "single-location",
+      "identity",
+      "twist-ending",
+      "obsession",
+      "tense",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "haider-2014",
+    "title": "Haider",
+    "year": 2014,
+    "director": "Vishal Bhardwaj",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "revenge",
+      "war-and-its-cost",
+      "family-secrets",
+      "bleak",
+      "political-intrigue",
+      "grief",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "interstellar-2014",
+    "title": "Interstellar",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "adventure",
+      "drama"
+    ],
+    "tags": [
+      "parent-child",
+      "survival",
+      "epic-scale",
+      "sacrifice",
+      "dystopia",
+      "grief",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "october-1-2014",
+    "title": "October 1",
+    "year": 2014,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo",
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "mystery",
+      "historical"
+    ],
+    "tags": [
+      "serial-killer",
+      "detective-investigation",
+      "small-town-life",
+      "murder-mystery",
+      "slow-burn",
+      "corruption",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "whiplash-2014",
+    "title": "Whiplash",
+    "year": 2014,
+    "director": "Damien Chazelle",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "obsession",
+      "rivalry",
+      "mental-health",
+      "tense",
+      "self-discovery",
+      "workplace",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "baahubali-the-beginning-2015",
+    "title": "Baahubali: The Beginning",
+    "year": 2015,
+    "director": "S. S. Rajamouli",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "revenge",
+      "power-and-greed",
+      "sacrifice",
+      "violent",
+      "secret-identity",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dry-2015",
+    "title": "Dry",
+    "year": 2015,
+    "director": "Stephanie Linus",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ha"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "justice-system",
+      "tradition-vs-modernity",
+      "bleak",
+      "sacrifice",
+      "poverty",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "fifty-2015",
+    "title": "Fifty",
+    "year": 2015,
+    "director": "Biyi Bandele",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "female-friendship",
+      "marriage-under-strain",
+      "ensemble-cast",
+      "identity",
+      "second-chances",
+      "class-divide",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mad-max-fury-road-2015",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "director": "George Miller",
+    "countries": [
+      "AU",
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "tags": [
+      "dystopia",
+      "escape-plan",
+      "survival",
+      "violent",
+      "road-trip",
+      "found-family",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "masaan-2015",
+    "title": "Masaan",
+    "year": 2015,
+    "director": "Neeraj Ghaywan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "grief",
+      "class-divide",
+      "forbidden-love",
+      "quiet",
+      "melancholy",
+      "poverty",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "taxi-driver-oko-ashewo-2015",
+    "title": "Taxi Driver: Oko Ashewo",
+    "year": 2015,
+    "director": "Daniel Oriahi",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "gritty",
+      "poverty",
+      "gang-life",
+      "loyalty-tested",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "visaranai-2015",
+    "title": "Visaranai",
+    "year": 2015,
+    "director": "Vetrimaaran",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "corruption",
+      "justice-system",
+      "prison",
+      "bleak",
+      "based-on-true-story",
+      "violent",
+      "poverty"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "76-2016",
+    "title": "'76",
+    "year": 2016,
+    "director": "Izu Ojukwu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ig"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "political-intrigue",
+      "marriage-under-strain",
+      "war-and-its-cost",
+      "tense",
+      "bleak",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "93-days-2016",
+    "title": "93 Days",
+    "year": 2016,
+    "director": "Steve Gukas",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "survival",
+      "sacrifice",
+      "tense",
+      "workplace",
+      "bleak",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "arrival-2016",
+    "title": "Arrival",
+    "year": 2016,
+    "director": "Denis Villeneuve",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "drama",
+      "mystery"
+    ],
+    "tags": [
+      "grief",
+      "non-linear",
+      "parent-child",
+      "melancholy",
+      "quiet",
+      "hopeful",
+      "isolation"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dangal-2016",
+    "title": "Dangal",
+    "year": 2016,
+    "director": "Nitesh Tiwari",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "sports-underdog",
+      "based-on-true-story",
+      "parent-child",
+      "tradition-vs-modernity",
+      "sibling-bond",
+      "rivalry",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "i-daniel-blake-2016",
+    "title": "I, Daniel Blake",
+    "year": 2016,
+    "director": "Ken Loach",
+    "countries": [
+      "GB",
+      "FR"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "poverty",
+      "justice-system",
+      "bleak",
+      "workplace",
+      "found-family",
+      "tender",
+      "loneliness"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "moonlight-2016",
+    "title": "Moonlight",
+    "year": 2016,
+    "director": "Barry Jenkins",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "coming-of-age",
+      "identity",
+      "first-love",
+      "loneliness",
+      "poverty",
+      "tender",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pink-2016",
+    "title": "Pink",
+    "year": 2016,
+    "director": "Aniruddha Roy Chowdhury",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "courtroom",
+      "justice-system",
+      "female-friendship",
+      "tense",
+      "class-divide",
+      "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-handmaiden-2016",
+    "title": "The Handmaiden",
+    "year": 2016,
+    "director": "Park Chan-wook",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko",
+      "ja"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "thriller"
+    ],
+    "tags": [
+      "con-artists",
+      "forbidden-love",
+      "twist-ending",
+      "non-linear",
+      "obsession",
+      "class-divide",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-wailing-2016",
+    "title": "The Wailing",
+    "year": 2016,
+    "director": "Na Hong-jin",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "faith-and-doubt",
+      "detective-investigation",
+      "bleak",
+      "ambiguous-ending",
+      "isolation",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-wedding-party-2016",
+    "title": "The Wedding Party",
+    "year": 2016,
+    "director": "Kemi Adetiba",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "wedding-chaos",
+      "ensemble-cast",
+      "family-secrets",
+      "feel-good",
+      "class-divide",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "train-to-busan-2016",
+    "title": "Train to Busan",
+    "year": 2016,
+    "director": "Yeon Sang-ho",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "horror",
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "survival",
+      "parent-child",
+      "tense",
+      "sacrifice",
+      "class-divide",
+      "found-family",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "baahubali-2-the-conclusion-2017",
+    "title": "Baahubali 2: The Conclusion",
+    "year": 2017,
+    "director": "S. S. Rajamouli",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "revenge",
+      "family-secrets",
+      "sacrifice",
+      "power-and-greed",
+      "motherhood",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "get-out-2017",
+    "title": "Get Out",
+    "year": 2017,
+    "director": "Jordan Peele",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "twist-ending",
+      "identity",
+      "class-divide",
+      "tense",
+      "satirical",
+      "violent",
+      "isolation"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "isoken-2017",
+    "title": "Isoken",
+    "year": 2017,
+    "director": "Jadesola Osiberu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "forbidden-love",
+      "generational-conflict",
+      "tradition-vs-modernity",
+      "feel-good",
+      "female-friendship",
+      "class-divide",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-wedding-party-2-destination-dubai-2017",
+    "title": "The Wedding Party 2: Destination Dubai",
+    "year": 2017,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "wedding-chaos",
+      "ensemble-cast",
+      "feel-good",
+      "class-divide",
+      "fish-out-of-water",
+      "marriage-under-strain"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "vikram-vedha-2017",
+    "title": "Vikram Vedha",
+    "year": 2017,
+    "director": "Pushkar, Gayathri",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "non-linear",
+      "gang-life",
+      "detective-investigation",
+      "loyalty-tested",
+      "twist-ending",
+      "revenge",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "andhadhun-2018",
+    "title": "Andhadhun",
+    "year": 2018,
+    "director": "Sriram Raghavan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "comedy"
+    ],
+    "tags": [
+      "murder-mystery",
+      "darkly-funny",
+      "twist-ending",
+      "ambiguous-ending",
+      "secret-identity",
+      "tense",
+      "con-artists"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "burning-2018",
+    "title": "Burning",
+    "year": 2018,
+    "director": "Lee Chang-dong",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "drama",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "missing-person",
+      "class-divide",
+      "slow-burn",
+      "ambiguous-ending",
+      "loneliness",
+      "obsession",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "c-o-kancharapalem-2018",
+    "title": "C/o Kancharapalem",
+    "year": 2018,
+    "director": "Venkatesh Maha",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "ensemble-cast",
+      "forbidden-love",
+      "small-town-life",
+      "class-divide",
+      "tender",
+      "generational-conflict",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "chief-daddy-2018",
+    "title": "Chief Daddy",
+    "year": 2018,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "family-secrets",
+      "ensemble-cast",
+      "power-and-greed",
+      "darkly-funny",
+      "class-divide",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "king-of-boys-2018",
+    "title": "King of Boys",
+    "year": 2018,
+    "director": "Kemi Adetiba",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "power-and-greed",
+      "political-intrigue",
+      "corruption",
+      "gang-life",
+      "motherhood",
+      "revenge",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "lionheart-2018",
+    "title": "Lionheart",
+    "year": 2018,
+    "director": "Genevieve Nnaji",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ig"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "workplace",
+      "parent-child",
+      "sibling-bond",
+      "feel-good",
+      "tradition-vs-modernity",
+      "class-divide",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rafiki-2018",
+    "title": "Rafiki",
+    "year": 2018,
+    "director": "Wanuri Kahiu",
+    "countries": [
+      "KE"
+    ],
+    "industry": "other",
+    "languages": [
+      "sw",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "forbidden-love",
+      "first-love",
+      "small-town-life",
+      "generational-conflict",
+      "identity",
+      "tender",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "roma-2018",
+    "title": "Roma",
+    "year": 2018,
+    "director": "Alfonso Cuarón",
+    "countries": [
+      "MX"
+    ],
+    "industry": "other",
+    "languages": [
+      "es"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "class-divide",
+      "quiet",
+      "grief",
+      "poverty",
+      "tender",
+      "loneliness"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "shoplifters-2018",
+    "title": "Shoplifters",
+    "year": 2018,
+    "director": "Hirokazu Kore-eda",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "found-family",
+      "poverty",
+      "family-secrets",
+      "tender",
+      "class-divide",
+      "motherhood",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "article-15-2019",
+    "title": "Article 15",
+    "year": 2019,
+    "director": "Anubhav Sinha",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "corruption",
+      "class-divide",
+      "detective-investigation",
+      "missing-person",
+      "justice-system",
+      "bleak",
+      "village-vs-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "atlantics-2019",
+    "title": "Atlantics",
+    "year": 2019,
+    "director": "Mati Diop",
+    "countries": [
+      "FR",
+      "SN"
+    ],
+    "industry": "other",
+    "languages": [
+      "wo",
+      "fr"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "fantasy"
+    ],
+    "tags": [
+      "ghost-story",
+      "immigrant-experience",
+      "forbidden-love",
+      "grief",
+      "dreamlike",
+      "poverty",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "gully-boy-2019",
+    "title": "Gully Boy",
+    "year": 2019,
+    "director": "Zoya Akhtar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "rags-to-riches",
+      "poverty",
+      "first-love",
+      "class-divide",
+      "self-discovery",
+      "parent-child",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jersey-2019",
+    "title": "Jersey",
+    "year": 2019,
+    "director": "Gowtam Tinnanuri",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "sports-underdog",
+      "parent-child",
+      "second-chances",
+      "marriage-under-strain",
+      "hopeful",
+      "rags-to-riches"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "living-in-bondage-breaking-free-2019",
+    "title": "Living in Bondage: Breaking Free",
+    "year": 2019,
+    "director": "Ramsey Nouah",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "ig",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "power-and-greed",
+      "parent-child",
+      "rags-to-riches",
+      "corruption",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "parasite-2019",
+    "title": "Parasite",
+    "year": 2019,
+    "director": "Bong Joon-ho",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "drama",
+      "thriller",
+      "comedy"
+    ],
+    "tags": [
+      "class-divide",
+      "con-artists",
+      "twist-ending",
+      "darkly-funny",
+      "poverty",
+      "family-secrets",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "super-deluxe-2019",
+    "title": "Super Deluxe",
+    "year": 2019,
+    "director": "Thiagarajan Kumararaja",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "drama",
+      "comedy",
+      "thriller"
+    ],
+    "tags": [
+      "ensemble-cast",
+      "identity",
+      "darkly-funny",
+      "non-linear",
+      "ambiguous-ending",
+      "tender",
+      "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "oloture-2019",
+    "title": "Òlòtūré",
+    "year": 2019,
+    "director": "Kenneth Gyang",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "undercover",
+      "justice-system",
+      "gritty",
+      "bleak",
+      "poverty",
+      "tense",
+      "kidnapping"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "citation-2020",
+    "title": "Citation",
+    "year": 2020,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "justice-system",
+      "workplace",
+      "identity",
+      "tense",
+      "courtroom",
+      "power-and-greed",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "eyimofe-2020",
+    "title": "Eyimofe",
+    "year": 2020,
+    "director": "Arie Esiri, Chuko Esiri",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "poverty",
+      "immigrant-experience",
+      "quiet",
+      "slow-burn",
+      "grief",
+      "class-divide",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "omo-ghetto-the-saga-2020",
+    "title": "Omo Ghetto: The Saga",
+    "year": 2020,
+    "director": "Funke Akindele, JJC Skillz",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "crime"
+    ],
+    "tags": [
+      "gang-life",
+      "sibling-bond",
+      "secret-identity",
+      "poverty",
+      "darkly-funny",
+      "found-family",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "soorarai-pottru-2020",
+    "title": "Soorarai Pottru",
+    "year": 2020,
+    "director": "Sudha Kongara",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "rags-to-riches",
+      "based-on-true-story",
+      "class-divide",
+      "hopeful",
+      "workplace",
+      "rivalry",
+      "marriage-under-strain"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-milkmaid-2020",
+    "title": "The Milkmaid",
+    "year": 2020,
+    "director": "Desmond Ovbiagele",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "ha",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "war"
+    ],
+    "tags": [
+      "sibling-bond",
+      "war-and-its-cost",
+      "survival",
+      "faith-and-doubt",
+      "bleak",
+      "motherhood",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ayinla-2021",
+    "title": "Ayinla",
+    "year": 2021,
+    "director": "Tunde Kelani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "biography",
+      "musical",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "rags-to-riches",
+      "rivalry",
+      "tradition-vs-modernity",
+      "bleak",
+      "grief",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "juju-stories-2021",
+    "title": "Juju Stories",
+    "year": 2021,
+    "director": "Michael Omonua, Abba Makama, C.J. Obasi",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm",
+      "yo"
+    ],
+    "genres": [
+      "horror",
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "supernatural-threat",
+      "dreamlike",
+      "small-town-life",
+      "ambiguous-ending",
+      "tense",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "swallow-2021",
+    "title": "Swallow",
+    "year": 2021,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "poverty",
+      "survival",
+      "workplace",
+      "tense",
+      "class-divide",
+      "bleak",
+      "marriage-under-strain"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "anikulapo-2022",
+    "title": "Aníkúlápó",
+    "year": 2022,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "drama",
+      "fantasy",
+      "historical"
+    ],
+    "tags": [
+      "forbidden-love",
+      "witchcraft-and-juju",
+      "epic-scale",
+      "tradition-vs-modernity",
+      "power-and-greed",
+      "revenge",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "brotherhood-2022",
+    "title": "Brotherhood",
+    "year": 2022,
+    "director": "Loukman Ali",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "sibling-bond",
+      "gang-life",
+      "loyalty-tested",
+      "violent",
+      "poverty",
+      "revenge",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "decision-to-leave-2022",
+    "title": "Decision to Leave",
+    "year": 2022,
+    "director": "Park Chan-wook",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "mystery",
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "detective-investigation",
+      "obsession",
+      "murder-mystery",
+      "slow-burn",
+      "melancholy",
+      "marriage-under-strain",
+      "ambiguous-ending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "elesin-oba-the-kings-horseman-2022",
+    "title": "Elesin Oba: The King's Horseman",
+    "year": 2022,
+    "director": "Biyi Bandele",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "tradition-vs-modernity",
+      "sacrifice",
+      "faith-and-doubt",
+      "parent-child",
+      "bleak",
+      "melancholy",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "king-of-thieves-2022",
+    "title": "King of Thieves",
+    "year": 2022,
+    "director": "Adebayo Tijani, Tope Adebayo",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "action",
+      "fantasy",
+      "historical"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "village-vs-city",
+      "epic-scale",
+      "power-and-greed",
+      "violent",
+      "tense",
+      "supernatural-threat"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rrr-2022",
+    "title": "RRR",
+    "year": 2022,
+    "director": "S. S. Rajamouli",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "epic-scale",
+      "loyalty-tested",
+      "secret-identity",
+      "violent",
+      "war-and-its-cost",
+      "found-family",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "a-tribe-called-judah-2023",
+    "title": "A Tribe Called Judah",
+    "year": 2023,
+    "director": "Funke Akindele, Adeoluwa Owu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "heist",
+      "sibling-bond",
+      "motherhood",
+      "poverty",
+      "ensemble-cast",
+      "darkly-funny",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "gangs-of-lagos-2023",
+    "title": "Gangs of Lagos",
+    "year": 2023,
+    "director": "Jadesola Osiberu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "crime",
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "revenge",
+      "poverty",
+      "found-family",
+      "violent",
+      "coming-of-age",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jagun-jagun-2023",
+    "title": "Jagun Jagun",
+    "year": 2023,
+    "director": "Adebayo Tijani, Tope Adebayo",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "action",
+      "fantasy",
+      "historical"
+    ],
+    "tags": [
+      "epic-scale",
+      "witchcraft-and-juju",
+      "power-and-greed",
+      "revenge",
+      "violent",
+      "loyalty-tested",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mami-wata-2023",
+    "title": "Mami Wata",
+    "year": 2023,
+    "director": "C.J. Obasi",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "pcm",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "fantasy"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "tradition-vs-modernity",
+      "sibling-bond",
+      "dreamlike",
+      "village-vs-city",
+      "violent",
+      "supernatural-threat"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "oppenheimer-2023",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "war-and-its-cost",
+      "faith-and-doubt",
+      "political-intrigue",
+      "obsession",
+      "rivalry",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-black-book-2023",
+    "title": "The Black Book",
+    "year": 2023,
+    "director": "Editi Effiong",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "revenge",
+      "corruption",
+      "parent-child",
+      "violent",
+      "political-intrigue",
+      "grief",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  }
+]

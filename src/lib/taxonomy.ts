@@ -1,0 +1,221 @@
+/**
+ * The fixed lists. Genres, tags, industries, countries and languages are only
+ * ever drawn from here — never free text, in core data or community
+ * submissions.
+ */
+
+export const GENRES = [
+  'action',
+  'adventure',
+  'animation',
+  'biography',
+  'comedy',
+  'crime',
+  'documentary',
+  'drama',
+  'family',
+  'fantasy',
+  'historical',
+  'horror',
+  'musical',
+  'mystery',
+  'romance',
+  'sci-fi',
+  'thriller',
+  'war',
+] as const;
+
+/**
+ * Tags are specific: mood, theme and plot shape. They are what the matcher
+ * actually leans on, so they are deliberately narrower than genres.
+ */
+export const TAGS = [
+  // Mood
+  'bleak',
+  'darkly-funny',
+  'dreamlike',
+  'feel-good',
+  'gritty',
+  'hopeful',
+  'melancholy',
+  'quiet',
+  'satirical',
+  'tender',
+  'tense',
+  'violent',
+  'whimsical',
+  // Pace and shape
+  'slow-burn',
+  'twist-ending',
+  'ambiguous-ending',
+  'non-linear',
+  'single-location',
+  'ensemble-cast',
+  'road-trip',
+  // Theme
+  'class-divide',
+  'coming-of-age',
+  'corruption',
+  'faith-and-doubt',
+  'family-secrets',
+  'female-friendship',
+  'fish-out-of-water',
+  'forbidden-love',
+  'found-family',
+  'generational-conflict',
+  'grief',
+  'identity',
+  'immigrant-experience',
+  'isolation',
+  'justice-system',
+  'loneliness',
+  'loyalty-tested',
+  'marriage-under-strain',
+  'mental-health',
+  'motherhood',
+  'obsession',
+  'parent-child',
+  'poverty',
+  'power-and-greed',
+  'redemption',
+  'revenge',
+  'sacrifice',
+  'second-chances',
+  'self-discovery',
+  'sibling-bond',
+  'small-town-life',
+  'survival',
+  'tradition-vs-modernity',
+  'war-and-its-cost',
+  'workplace',
+  // Plot
+  'based-on-true-story',
+  'con-artists',
+  'courtroom',
+  'detective-investigation',
+  'dystopia',
+  'epic-scale',
+  'escape-plan',
+  'first-love',
+  'gang-life',
+  'ghost-story',
+  'heist',
+  'kidnapping',
+  'love-triangle',
+  'missing-person',
+  'murder-mystery',
+  'political-intrigue',
+  'prison',
+  'rags-to-riches',
+  'rivalry',
+  'secret-identity',
+  'serial-killer',
+  'sports-underdog',
+  'supernatural-threat',
+  'time-loop',
+  'undercover',
+  'village-vs-city',
+  'wedding-chaos',
+  'witchcraft-and-juju',
+] as const;
+
+export const INDUSTRIES = [
+  'nollywood',
+  'hollywood',
+  'bollywood',
+  'kollywood',
+  'tollywood',
+  'korean',
+  'british',
+  'other',
+] as const;
+
+/** ISO 3166-1 alpha-2. */
+export const COUNTRIES = [
+  'AR',
+  'AU',
+  'BR',
+  'CA',
+  'CN',
+  'DE',
+  'DK',
+  'ES',
+  'FR',
+  'GB',
+  'GH',
+  'HK',
+  'IE',
+  'IN',
+  'IR',
+  'IT',
+  'JP',
+  'KE',
+  'KR',
+  'MX',
+  'NG',
+  'NZ',
+  'PL',
+  'RU',
+  'SE',
+  'SN',
+  'TH',
+  'TR',
+  'TW',
+  'US',
+  'ZA',
+] as const;
+
+/** ISO 639-1 where a code exists, otherwise ISO 639-3 (`pcm` = Nigerian Pidgin). */
+export const LANGUAGES = [
+  'ar',
+  'bn',
+  'da',
+  'de',
+  'en',
+  'es',
+  'fa',
+  'fr',
+  'ha',
+  'hi',
+  'ig',
+  'it',
+  'ja',
+  'kn',
+  'ko',
+  'ml',
+  'mr',
+  'pcm',
+  'pl',
+  'pt',
+  'ru',
+  'sv',
+  'sw',
+  'ta',
+  'te',
+  'th',
+  'tr',
+  'ur',
+  'wo',
+  'yo',
+  'zh',
+  'zu',
+] as const;
+
+export type Genre = (typeof GENRES)[number];
+export type Tag = (typeof TAGS)[number];
+export type Industry = (typeof INDUSTRIES)[number];
+export type CountryCode = (typeof COUNTRIES)[number];
+export type LanguageCode = (typeof LANGUAGES)[number];
+
+export const GENRE_SET: ReadonlySet<string> = new Set(GENRES);
+export const TAG_SET: ReadonlySet<string> = new Set(TAGS);
+export const INDUSTRY_SET: ReadonlySet<string> = new Set(INDUSTRIES);
+export const COUNTRY_SET: ReadonlySet<string> = new Set(COUNTRIES);
+export const LANGUAGE_SET: ReadonlySet<string> = new Set(LANGUAGES);
+
+export const isGenre = (v: string): v is Genre => GENRE_SET.has(v);
+export const isTag = (v: string): v is Tag => TAG_SET.has(v);
+export const isIndustry = (v: string): v is Industry => INDUSTRY_SET.has(v);
+export const isCountryCode = (v: string): v is CountryCode => COUNTRY_SET.has(v);
+export const isLanguageCode = (v: string): v is LanguageCode =>
+  LANGUAGE_SET.has(v);
