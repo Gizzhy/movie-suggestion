@@ -54,9 +54,16 @@ interface SizeRules {
 }
 
 const SIZE_RULES: Record<TitleCardSize, SizeRules> = {
-  // The stub's title shares its row with the year/industry column, so a large
-  // share of the width is spoken for — most of it at narrow viewports.
-  stub: { lines: 2, reserved: 0.38, maxCqw: 12, min: '13px', max: '26px' },
+  // The stub's title shares its row with the year/industry column, and that
+  // column is close to a fixed width — it holds a year and an industry label
+  // at a fixed small size — so the share it takes is largest on the narrowest
+  // card. Measured at 390px, where the stub is about 250px wide: the meta
+  // column and the padding between them take 56%. An earlier 0.38 was the
+  // figure at some wider width, and at 390px it sized "INTERSTELLAR" for 149px
+  // of room it did not have, breaking it as INTERSTELLA / R. The number has to
+  // be the worst case, not the typical one. It costs nothing on a wide stub,
+  // where the 26px ceiling is what binds anyway.
+  stub: { lines: 2, reserved: 0.56, maxCqw: 12, min: '13px', max: '26px' },
   card: { lines: 3, reserved: 0.2, maxCqw: 48, min: '18px', max: '150px' },
   feature: { lines: 2, reserved: 0.16, maxCqw: 26, min: '28px', max: '150px' },
 };

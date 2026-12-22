@@ -211,13 +211,24 @@ export interface SuggestOptions {
   maxReasons?: number;
   /** Override the genre weight. Only the benchmark should need this. */
   genreWeight?: number;
+  /**
+   * Narrows which movies may be returned, without touching what they score.
+   *
+   * This is how language, country and industry filters are applied. They are
+   * deliberately not applied by shrinking `corpus`: idf comes from the corpus,
+   * so filtering it first would make a tag's rarity depend on the filters and
+   * the same pair of films would score differently under a Nigeria filter than
+   * without one. Filters decide who is eligible; the corpus decides the score.
+   */
+  eligible?: (movie: Movie) => boolean;
 }
 
 /**
  * Score every eligible movie against the selection and return the best.
  *
  * Movies the user picked are never suggested back, and only approved movies are
- * eligible — a pending community submission is not shown to anyone yet.
+ * eligible — a pending community submission is not shown to anyone yet. An
+ * `eligible` predicate narrows the field further without changing any score.
  */
 export function suggest({
   corpus,
@@ -225,6 +236,7 @@ export function suggest({
   limit = 20,
   maxReasons = 4,
   genreWeight = GENRE_WEIGHT,
+  eligible,
 }: SuggestOptions): Suggestion[] {
   if (isSelectionEmpty(selection)) return [];
 
@@ -238,6 +250,7 @@ export function suggest({
   for (const movie of corpus) {
     if (picked.has(movie.id)) continue;
     if (movie.status !== 'approved') continue;
+    if (eligible && !eligible(movie)) continue;
 
     const vector = movieVector(movie, idf, genreWeight);
     const norm = magnitude(vector);

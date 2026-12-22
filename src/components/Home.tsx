@@ -1,33 +1,34 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 
+import FilterBar from '@/components/FilterBar';
 import MovieSearch from '@/components/MovieSearch';
+import Results from '@/components/Results';
+import Reveal from '@/components/Reveal';
 import TastePicker from '@/components/TastePicker';
 import TitleCard from '@/components/TitleCard';
 import {
-  EMPTY_SELECTION,
-  isSelectionEmpty,
-  suggest,
-  type MatchReason,
-  type Selection,
-} from '@/lib/match';
+  EMPTY_FILTERS,
+  activeFilterCount,
+  filterOptions,
+  type Filters,
+} from '@/lib/filters';
+import { EMPTY_SELECTION, isSelectionEmpty, type Selection } from '@/lib/match';
 import { MOVIES } from '@/lib/movies';
-import {
-  loadSelection,
-  saveSelection,
-  type KnownValues,
-} from '@/lib/storage';
+import { buildTagFrequency } from '@/lib/reasons';
+import { chooseResults } from '@/lib/results';
+import { loadSelection, saveSelection, type KnownValues } from '@/lib/storage';
 import {
   GENRES,
-  GENRE_LABELS,
   TAGS,
+  type CountryCode,
   type Genre,
+  type Industry,
+  type LanguageCode,
   type Tag,
 } from '@/lib/taxonomy';
 import type { Movie } from '@/types/movie';
-
-const RESULT_LIMIT = 20;
 
 const KNOWN: KnownValues = {
   movieIds: new Set(MOVIES.map((m) => m.id)),
@@ -37,37 +38,31 @@ const KNOWN: KnownValues = {
 
 const byId = new Map(MOVIES.map((m) => [m.id, m]));
 
+/** Corpus-wide, so it is computed once rather than per render. */
+const FILTER_OPTIONS = filterOptions(MOVIES);
+const TAG_FREQUENCY = buildTagFrequency(MOVIES);
+
 const toggle = <T,>(list: readonly T[], value: T): T[] =>
   list.includes(value) ? list.filter((v) => v !== value) : [...list, value];
 
-const tagLabel = (tag: string) =>
-  tag.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
-
-/** One matched tag or genre, written out in words. */
-function ReasonText({ reason }: { reason: MatchReason }) {
-  const name =
-    reason.kind === 'genre'
-      ? GENRE_LABELS[reason.value as Genre]
-      : tagLabel(reason.value);
-  return (
-    <li className="font-body text-sm text-cream-muted">
-      <span className="text-cream">{name}</span>
-      {reason.kind === 'genre' && <span className="text-cream-muted"> (genre)</span>}
-      {reason.chosenDirectly ? (
-        <span> — you chose this</span>
-      ) : reason.from.length > 0 ? (
-        <span> — from {reason.from.map((f) => f.title).join(', ')}</span>
-      ) : null}
-      <span className="text-cream-muted/70">
-        {' '}
-        · {Math.round(reason.share * 100)}% of the match
-      </span>
-    </li>
-  );
-}
+/**
+ * Where the page is in the reveal.
+ *
+ *  idle      — the user has not asked yet; the results section is a prompt
+ *  revealing — the projector overlay is up
+ *  shown     — results are on screen and stay live
+ *
+ * Once shown, it stays shown: changing a filter or a pick updates the results
+ * underneath without another light show. The reveal is for asking, not for
+ * adjusting.
+ */
+type Phase = 'idle' | 'revealing' | 'shown';
 
 export default function Home() {
   const [selection, setSelection] = useState<Selection>(EMPTY_SELECTION);
+  const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
+  const [phase, setPhase] = useState<Phase>('idle');
+  const [reducedMotion, setReducedMotion] = useState(false);
   /** Saved picks are only read in the browser, so the first paint matches the
    * server's and hydration stays quiet. */
   const [restored, setRestored] = useState(false);
@@ -82,6 +77,21 @@ export default function Home() {
     saveSelection(selection);
   }, [selection, restored]);
 
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const read = () => setReducedMotion(query.matches);
+    read();
+    query.addEventListener('change', read);
+    return () => query.removeEventListener('change', read);
+  }, []);
+
+  const empty = isSelectionEmpty(selection);
+
+  // Nothing selected means nothing to reveal; drop back so the button returns.
+  useEffect(() => {
+    if (empty) setPhase('idle');
+  }, [empty]);
+
   const pickedMovies = useMemo(
     () =>
       selection.movieIds
@@ -90,9 +100,9 @@ export default function Home() {
     [selection.movieIds],
   );
 
-  const suggestions = useMemo(
-    () => suggest({ corpus: MOVIES, selection, limit: RESULT_LIMIT }),
-    [selection],
+  const results = useMemo(
+    () => chooseResults({ corpus: MOVIES, selection, filters }),
+    [selection, filters],
   );
 
   const addMovie = (movie: Movie) =>
@@ -103,12 +113,49 @@ export default function Home() {
     );
 
   const removeMovie = (id: string) =>
-    setSelection((s) => ({ ...s, movieIds: s.movieIds.filter((m) => m !== id) }));
+    setSelection((s) => ({
+      ...s,
+      movieIds: s.movieIds.filter((m) => m !== id),
+    }));
 
-  const empty = isSelectionEmpty(selection);
+  /**
+   * "Already seen it". The film joins the watched list, which both takes it
+   * out of the suggestions for good and tells the matcher something true, so
+   * the next-best suggestion moves up into the gap. The phase is untouched, so
+   * no reveal replays.
+   */
+  const markSeen = useCallback((id: string) => {
+    setSelection((s) =>
+      s.movieIds.includes(id) ? s : { ...s, movieIds: [...s.movieIds, id] },
+    );
+  }, []);
+
+  const startOver = () => {
+    setSelection(EMPTY_SELECTION);
+    setFilters(EMPTY_FILTERS);
+    setPhase('idle');
+  };
+
+  /**
+   * The one place the reveal is triggered. Skipped outright when the user has
+   * asked for reduced motion, and when there is nothing to reveal — a light
+   * show in front of an empty state would be a joke at the user's expense.
+   */
+  const askForSuggestions = () => {
+    if (reducedMotion || results.all.length === 0) {
+      setPhase('shown');
+      return;
+    }
+    setPhase('revealing');
+  };
+
+  const filtersOn = activeFilterCount(filters) > 0;
+  const showResults = phase !== 'idle';
 
   return (
     <main className="mx-auto max-w-5xl px-5 pb-28 pt-14 sm:px-8 sm:pt-20">
+      {phase === 'revealing' && <Reveal onDone={() => setPhase('shown')} />}
+
       <header className="mb-12">
         {/* The page's h1. It reads small because the search question below is
             the thing to act on, but the outline still needs a top level. */}
@@ -134,7 +181,7 @@ export default function Home() {
             id="picked-heading"
             className="font-body text-[11px] font-medium uppercase tracking-[0.24em] text-amber-marquee"
           >
-            You picked {pickedMovies.length}
+            You have watched {pickedMovies.length}
           </h2>
           <ul className="mt-3 space-y-3">
             {pickedMovies.map((movie) => (
@@ -168,18 +215,23 @@ export default function Home() {
         }
       />
 
-      <section aria-labelledby="results-heading" className="mt-16">
-        <div className="flex flex-wrap items-baseline justify-between gap-3 border-t border-cream/15 pt-8">
+      <section
+        aria-labelledby="results-heading"
+        className="mt-16 border-t border-cream/15 pt-10"
+      >
+        <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-3">
           <h2
             id="results-heading"
             className="font-display text-3xl leading-tight text-cream sm:text-4xl"
           >
-            {empty ? 'Suggestions' : `${suggestions.length} suggestions`}
+            {showResults && results.all.length > 0
+              ? 'What to watch'
+              : 'Suggestions'}
           </h2>
-          {!empty && (
+          {!empty && showResults && (
             <button
               type="button"
-              onClick={() => setSelection(EMPTY_SELECTION)}
+              onClick={startOver}
               className="font-body text-sm text-amber-marquee underline underline-offset-4 hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-marquee"
             >
               Start over
@@ -188,44 +240,86 @@ export default function Home() {
         </div>
 
         <p role="status" aria-live="polite" className="sr-only">
-          {empty
-            ? 'No suggestions yet'
-            : `${suggestions.length} suggestions, best first`}
+          {!showResults
+            ? ''
+            : results.all.length === 0
+              ? 'No suggestions match. Try loosening the filters.'
+              : `${results.all.length} suggestions, best first. Tonight's feature is ${results.feature?.movie.title}.`}
         </p>
 
         {empty ? (
-          <p className="mt-5 font-body text-base text-cream-muted">
-            Pick a film or two above, or choose a few things you like, and
-            suggestions will appear here.
+          <p className="mt-5 max-w-xl font-body text-base leading-relaxed text-cream-muted">
+            Nothing picked yet. Search for a film you have watched, or choose a
+            few things you like below, and we will find something for tonight.
           </p>
-        ) : suggestions.length === 0 ? (
-          <p className="mt-5 font-body text-base text-cream-muted">
-            Nothing else in the collection shares enough with those picks. Try
-            adding another film, or a tag or two.
-          </p>
+        ) : !showResults ? (
+          <div className="mt-6">
+            <p className="max-w-xl font-body text-base leading-relaxed text-cream-muted">
+              Ready when you are.
+            </p>
+            <button
+              type="button"
+              onClick={askForSuggestions}
+              className="mt-5 rounded-full bg-amber-marquee px-7 py-3.5 font-body text-sm font-semibold uppercase tracking-[0.16em] text-shell-base transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-marquee"
+            >
+              Show me what to watch
+            </button>
+          </div>
+        ) : results.all.length === 0 ? (
+          <div className="mt-5 max-w-xl">
+            {results.emptiedByFilters || filtersOn ? (
+              <>
+                <p className="font-body text-base leading-relaxed text-cream-muted">
+                  Nothing matches with those filters on. There{' '}
+                  {results.eligibleCount === 1 ? 'is' : 'are'}{' '}
+                  {results.eligibleCount}{' '}
+                  {results.eligibleCount === 1 ? 'film' : 'films'} left in the
+                  field, and none of them share enough with your picks.
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setFilters(EMPTY_FILTERS)}
+                  className="mt-4 rounded-md border border-cream/25 px-4 py-2 font-body text-sm text-cream transition hover:border-cream/55 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-marquee"
+                >
+                  Clear filters
+                </button>
+              </>
+            ) : (
+              <p className="font-body text-base leading-relaxed text-cream-muted">
+                Nothing else in the collection shares enough with those picks to
+                be worth suggesting. Try another film you liked, or a tag or
+                two.
+              </p>
+            )}
+          </div>
         ) : (
-          <ol className="mt-6 space-y-6">
-            {suggestions.map((s, i) => (
-              <li key={s.movie.id} className="flex flex-col gap-3 sm:flex-row sm:gap-5">
-                <div className="flex shrink-0 items-start gap-3 sm:w-20 sm:flex-col sm:items-end sm:gap-1">
-                  <span className="font-display text-2xl text-cream-muted">
-                    {i + 1}
-                  </span>
-                  <span className="font-body text-sm font-semibold text-amber-marquee">
-                    {s.score.toFixed(3)}
-                  </span>
-                </div>
-                <div className="min-w-0 flex-1">
-                  <TitleCard movie={s.movie} size="stub" headingLevel={3} />
-                  <ul className="mt-2.5 space-y-1">
-                    {s.reasons.map((r) => (
-                      <ReasonText key={`${r.kind}:${r.value}`} reason={r} />
-                    ))}
-                  </ul>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <div className="mt-8">
+            <Results
+              results={results}
+              tagFrequency={TAG_FREQUENCY}
+              onSeen={markSeen}
+              animate={!reducedMotion}
+            />
+          </div>
+        )}
+
+        {showResults && !empty && (
+          <div className="mt-14">
+            <FilterBar
+              options={FILTER_OPTIONS}
+              filters={filters}
+              onToggleIndustry={(v: Industry) =>
+                setFilters((f) => ({ ...f, industries: toggle(f.industries, v) }))
+              }
+              onToggleCountry={(v: CountryCode) =>
+                setFilters((f) => ({ ...f, countries: toggle(f.countries, v) }))
+              }
+              onToggleLanguage={(v: LanguageCode) =>
+                setFilters((f) => ({ ...f, languages: toggle(f.languages, v) }))
+              }
+              onClear={() => setFilters(EMPTY_FILTERS)}
+            />
+          </div>
         )}
       </section>
     </main>

@@ -26,12 +26,18 @@ they like, and get suggestions back.
 - `src/lib/contrast.ts` — WCAG contrast maths, shared by the check and /preview.
 - `src/lib/match.ts` — the matching engine. A pure function: no data imports,
   no storage, no DOM.
+- `src/lib/filters.ts` — industry, country and language filters. Pure.
+- `src/lib/results.ts` — what the results page shows: the quality floor, and
+  the split into a feature and the rest. Pure.
+- `src/lib/reasons.ts` — a suggestion's reasons written as a sentence. Pure.
 - `src/lib/search.ts` — title search for the autocomplete. Also pure.
 - `src/lib/storage.ts` — localStorage, with the parsing split out so it can be
   tested without a browser.
 - `src/lib/movies.ts` — the typed core corpus.
 - `src/components/TitleCard.tsx` — the poster stand-in, in three sizes.
 - `src/components/Home.tsx`, `MovieSearch.tsx`, `TastePicker.tsx` — the home
+  page.
+- `src/components/Results.tsx`, `FilterBar.tsx`, `Reveal.tsx` — the results
   page.
 - `data/movies.json` — the 150 core movies.
 - `scripts/validate-movies.ts` — data validation; run with `npm run validate`.
@@ -101,6 +107,39 @@ they like, and get suggestions back.
   tight, and without that padding `overflow: hidden` shaves the accents off
   ÒLÒTŪRÉ, ANÍKÚLÁPÓ and AMÉLIE.
 
+## Results page
+
+- The reveal plays only when the user asks for suggestions. Changing a filter
+  or a pick updates the results in place — a light show every time someone
+  toggles a chip would be punishment, not delight.
+- The reveal is capped at 1.5s end to end, measured from the click to the
+  overlay leaving the DOM, not from the animation's own duration. It is 1250ms
+  of keyframes, which measured 1.3s in the browser. The duration lives in
+  `--reveal-ms` in globals.css and `Reveal.tsx` reads it back, so the timer and
+  the keyframes cannot drift apart.
+- Any key, any click or the Skip button ends the reveal at once, and
+  `prefers-reduced-motion` means it is never mounted at all.
+- Scores are never shown. The reason sentence is the whole explanation, so it
+  has to carry its weight: the two or three rarest shared tags, written out in
+  words from `TAG_LABELS`.
+- `big-city` is never given as a reason. It earns its place in matching but
+  "because you liked Taxi Driver: a big city" tells a reader nothing. The list
+  of tags too broad to say out loud is `UNSPOKEN` in `src/lib/reasons.ts`.
+- Reasons are chosen from the contributions `suggest` returned, so what is
+  shown is always something the ranking rests on. Rarity only orders them.
+- Filters are applied through `suggest`'s `eligible` predicate, never by
+  shrinking the corpus. idf comes from the corpus, so filtering it first would
+  make a tag's rarity depend on the filters and the same two films would score
+  differently with a filter on. That is the one way this codebase can break the
+  "filters never affect the score" rule by accident.
+- A short list beats a padded one. `MIN_SCORE` and `MIN_SHARE_OF_BEST` in
+  `src/lib/results.ts` cut the tail; both were measured across thirteen
+  selections rather than guessed. If fewer than ten clear the floor, fewer are
+  shown and the page says so.
+- "Already seen it" puts the film in the watched list. That removes it for
+  good and tells the matcher something true at the same time, so the next
+  suggestion moves up into the gap. It never replays the reveal.
+
 ## Matching
 
 - `suggest()` in `src/lib/match.ts` is pure and stays pure. It takes a corpus
@@ -150,3 +189,14 @@ they like, and get suggestions back.
   Node's built-in test runner, so there is no test framework to install.
 - `npm run typecheck` and `npm run build` should both pass before a stage is
   called done.
+- Check any layout change at 390px and 1440px in a real browser, not by
+  reading it. Four separate bugs in this project — a broken word in a title, a
+  stamp running off its card, `text-cream/70` emitting no CSS at all, and a
+  stub sized for 149px of room it did not have — looked right in review and
+  were only visible rendered.
+- A clipping check must not compare `scrollHeight` with `clientHeight`.
+  `line-height` is below 1, so that is true of every title and the test passes
+  nothing. Clone the element with the line clamp lifted and compare line
+  counts.
+- `npm run lint` has never worked: there is no eslint config, and Next 16
+  removed `next lint`. `npm run typecheck` is the real check.

@@ -185,6 +185,104 @@
   }
 }
 
+@layer components {
+  /*
+   * The reveal: the lights go the rest of the way down, a projector beam
+   * sweeps the room, and the results are there when it clears.
+   *
+   * The sweep is 1250ms. Measured end to end in the browser — from the click
+   * to the overlay leaving the DOM — that lands at about 1.3s, inside the 1.5s
+   * budget with room for a slower device. The JS timer and these keyframes
+   * have to agree, so the duration lives in one custom property that
+   * Reveal.tsx reads back with getComputedStyle rather than hard-coding.
+   *
+   * Durations are the only timing here; nothing waits on an animationend
+   * event, because an interrupted or skipped reveal must still leave the page
+   * in its finished state.
+   */
+  :root {
+    --reveal-ms: 1250ms;
+  }
+
+  .reveal-scrim {
+    animation: reveal-scrim var(--reveal-ms) cubic-bezier(0.4, 0, 0.2, 1) both;
+    background-color: rgb(var(--shell-base));
+  }
+
+  /* The beam itself: a hard-edged wedge of warm light, skewed like it is
+   * coming from a projection box behind and above the viewer. */
+  .reveal-beam {
+    animation: reveal-beam var(--reveal-ms) cubic-bezier(0.35, 0, 0.3, 1) both;
+    background-image: linear-gradient(
+      100deg,
+      rgb(var(--shell-amber) / 0) 0%,
+      rgb(var(--shell-amber) / 0.05) 30%,
+      rgb(var(--shell-amber) / 0.22) 47%,
+      rgb(var(--shell-cream) / 0.3) 50%,
+      rgb(var(--shell-amber) / 0.22) 53%,
+      rgb(var(--shell-amber) / 0.05) 70%,
+      rgb(var(--shell-amber) / 0) 100%
+    );
+    filter: blur(6px);
+  }
+
+  /* Dust in the beam, so the light has something to catch. */
+  .reveal-dust {
+    animation: reveal-dust var(--reveal-ms) ease-out both;
+    background-image: var(--grain);
+    background-size: 220px 220px;
+    mix-blend-mode: screen;
+  }
+
+  .reveal-enter {
+    animation: reveal-enter 420ms cubic-bezier(0.2, 0, 0.1, 1) both;
+  }
+
+  @keyframes reveal-scrim {
+    0% { opacity: 0; }
+    18% { opacity: 0.94; }
+    72% { opacity: 0.94; }
+    100% { opacity: 0; }
+  }
+
+  @keyframes reveal-beam {
+    0% { opacity: 0; transform: translate3d(-115%, 0, 0) skewX(-12deg); }
+    14% { opacity: 1; }
+    76% { opacity: 1; }
+    100% { opacity: 0; transform: translate3d(115%, 0, 0) skewX(-12deg); }
+  }
+
+  @keyframes reveal-dust {
+    0%, 100% { opacity: 0; }
+    30%, 70% { opacity: 0.1; }
+  }
+
+  @keyframes reveal-enter {
+    from { opacity: 0; transform: translate3d(0, 10px, 0); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+/*
+ * No reveal for anyone who asked not to be moved. The overlay is never
+ * mounted for them — Reveal.tsx checks the same query — but the entrance
+ * animation on the results themselves is defined in CSS, so it is switched
+ * off here too, belt and braces.
+ */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-scrim,
+  .reveal-beam,
+  .reveal-dust,
+  .reveal-enter {
+    animation: none !important;
+  }
+
+  .reveal-enter {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* Anyone asking for more contrast gets the surface flat and unlit. */
 @media (prefers-contrast: more) {
   .titlecard::before,
