@@ -1,3 +1,198 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/*
+ * The room: warm near-black, cream text, one marquee amber.
+ *
+ * Colours are stored as space-separated RGB channels, not hex, so Tailwind's
+ * `<alpha-value>` placeholder can build `text-cream/85` and `border-cream/25`
+ * from them. A hex in a custom property silently produces no rule at all.
+ *
+ * The numbers here mirror SHELL and COMPOSITE in src/lib/design.ts, and
+ * `npm run contrast` parses this file to prove the two have not drifted.
+ */
+@layer base {
+  :root {
+    --shell-base: 20 17 15;
+    --shell-raised: 29 25 22;
+    --shell-cream: 245 239 227;
+    --shell-cream-muted: 184 174 158;
+    --shell-amber: 255 178 46;
+
+    /* Compositing, mirrored from COMPOSITE in src/lib/design.ts. */
+    --highlight-alpha: 0.07;
+    --label-alpha: 0.85;
+    --stamp-plate: 0.35;
+    --rule-alpha: 0.25;
+
+    /* Film grain: one greyscale noise field, reused everywhere. */
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  html {
+    background-color: rgb(var(--shell-base));
+    /* Lights going down: a faint warm wash from above, like a projector beam
+     * catching dust. */
+    background-image: radial-gradient(
+      120% 60% at 50% -10%,
+      rgb(var(--shell-amber) / 0.07) 0%,
+      rgb(var(--shell-amber) / 0) 60%
+    );
+    background-attachment: fixed;
+    color: rgb(var(--shell-cream));
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  /* Bebas Neue has no lowercase; make that explicit so a stray lowercase
+   * string still renders evenly rather than falling back mid-word. */
+  .font-display {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+}
+
+@layer components {
+  /*
+   * A TitleCard surface. Sets its own containment so titles size against the
+   * card's width in cqw rather than the viewport — that is what lets one
+   * component serve a 96px stub and a full-bleed feature.
+   */
+  .titlecard {
+    container-type: inline-size;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: var(--surface);
+  }
+
+  /*
+   * Grain, under the text. `multiply` means it can only darken the surface, so
+   * it can never drag text below the contrast the surface was checked at.
+   */
+  .titlecard::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: var(--grain);
+    background-size: var(--grain-scale) var(--grain-scale);
+    opacity: var(--grain-opacity);
+    mix-blend-mode: multiply;
+    pointer-events: none;
+  }
+
+  /*
+   * Highlight above, vignette below. The highlight is the only thing that
+   * lightens the surface, so its alpha is the worst case the contrast check
+   * composites against.
+   */
+  .titlecard::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image:
+      radial-gradient(
+        100% 70% at 50% -15%,
+        rgb(255 255 255 / var(--highlight-alpha)) 0%,
+        rgb(255 255 255 / 0) 55%
+      ),
+      radial-gradient(
+        130% 110% at 50% 115%,
+        rgb(0 0 0 / 0.42) 0%,
+        rgb(0 0 0 / 0) 60%
+      );
+    pointer-events: none;
+  }
+
+  .titlecard > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Secondary text on a surface. One source for the alpha the check uses. */
+  .on-surface-muted {
+    color: rgb(var(--shell-cream) / var(--label-alpha));
+  }
+
+  .rule-on-surface {
+    border-color: rgb(var(--shell-cream) / var(--rule-alpha));
+  }
+
+  /*
+   * Titles. --title-cqw is set per size and per title length, so a two-letter
+   * title fills the card and a forty-character one still fits.
+   */
+  .titlecard-title {
+    font-size: clamp(
+      var(--title-min),
+      calc(var(--title-cqw) * 1cqw),
+      var(--title-max)
+    );
+    /*
+     * Bebas Neue is all caps, so the line box can be tight — but not so tight
+     * that `overflow: hidden` shaves the accents off ÒLÒTŪRÉ, ANÍKÚLÁPÓ or
+     * AMÉLIE. The padding gives diacritics room above the cap line and the
+     * negative margin takes the space back from the layout.
+     */
+    line-height: 0.9;
+    padding-top: 0.13em;
+    margin-top: -0.1em;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: var(--title-lines);
+    overflow: hidden;
+  }
+
+  /* Perforated edge on the ticket stub. */
+  .stub-perforation {
+    background-image: radial-gradient(
+      circle at 50% 50%,
+      rgb(var(--shell-base)) 0 2.5px,
+      transparent 2.6px
+    );
+    background-size: 100% 11px;
+    background-repeat: repeat-y;
+    background-position: center;
+  }
+
+  /*
+   * "Community added", stamped like a festival mark: double rule, rotated,
+   * amber ink on a dark plate. The plate is what lets amber — a light colour —
+   * clear AA on the lighter genre surfaces.
+   */
+  .community-stamp {
+    transform: rotate(-6deg);
+    border: 1.5px solid currentColor;
+    box-shadow: inset 0 0 0 1px currentColor;
+    color: rgb(var(--shell-amber));
+    background-color: rgb(0 0 0 / var(--stamp-plate));
+    /*
+     * Rotation widens the stamp's footprint, so on a narrow card it has to be
+     * allowed to break onto a second line rather than run off the edge.
+     */
+    /* Bounded by the card, not by whatever flex item it lands in. */
+    max-width: min(100%, 64cqw);
+    text-align: center;
+    text-wrap: balance;
+  }
+}
+
+/* Anyone asking for more contrast gets the surface flat and unlit. */
+@media (prefers-contrast: more) {
+  .titlecard::before,
+  .titlecard::after {
+    display: none;
+  }
+
+  .on-surface-muted {
+    color: rgb(var(--shell-cream));
+  }
+}

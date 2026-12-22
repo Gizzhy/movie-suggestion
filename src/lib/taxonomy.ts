@@ -219,3 +219,39 @@ export const isIndustry = (v: string): v is Industry => INDUSTRY_SET.has(v);
 export const isCountryCode = (v: string): v is CountryCode => COUNTRY_SET.has(v);
 export const isLanguageCode = (v: string): v is LanguageCode =>
   LANGUAGE_SET.has(v);
+
+/**
+ * Display labels. Typed as a complete Record, so adding a genre or industry to
+ * the lists above will not compile until it has a label here.
+ */
+export const GENRE_LABELS: Record<Genre, string> = {
+  action: 'Action',
+  adventure: 'Adventure',
+  animation: 'Animation',
+  biography: 'Biography',
+  comedy: 'Comedy',
+  crime: 'Crime',
+  documentary: 'Documentary',
+  drama: 'Drama',
+  family: 'Family',
+  fantasy: 'Fantasy',
+  historical: 'Historical',
+  horror: 'Horror',
+  musical: 'Musical',
+  mystery: 'Mystery',
+  romance: 'Romance',
+  'sci-fi': 'Sci-Fi',
+  thriller: 'Thriller',
+  war: 'War',
+};
+
+export const INDUSTRY_LABELS: Record<Industry, string> = {
+  nollywood: 'Nollywood',
+  hollywood: 'Hollywood',
+  bollywood: 'Bollywood',
+  kollywood: 'Kollywood',
+  tollywood: 'Tollywood',
+  korean: 'Korean',
+  british: 'British',
+  other: 'Other',
+};

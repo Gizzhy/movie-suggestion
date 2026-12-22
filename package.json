@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "validate": "tsx scripts/validate-movies.ts"
+    "validate": "tsx scripts/validate-movies.ts",
+    "contrast": "tsx scripts/check-contrast.ts"
   },
   "dependencies": {
     "next": "^16.5.3",
