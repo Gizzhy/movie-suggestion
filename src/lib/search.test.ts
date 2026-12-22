@@ -75,8 +75,35 @@ describe('editDistance', () => {
     assert.equal(editDistance('parasite', 'paraasite', 2), 1);
   });
 
+  it('counts two swapped neighbours as one edit, not two', () => {
+    assert.equal(editDistance('paraiste', 'parasite', 2), 1);
+    assert.equal(editDistance('olotrue', 'oloture', 2), 1);
+    assert.equal(editDistance('teh', 'the', 2), 1);
+  });
+
+  it('only swaps neighbours, not letters either side of another', () => {
+    // "pasarite" swaps the "r" and the "s", but they have an "a" between
+    // them, so it is two substitutions and stays two. Transposition is
+    // cheap; rearrangement in general is not.
+    assert.equal(editDistance('pasarite', 'parasite', 3), 2);
+  });
+
+  it('restricts a swapped substring to a single edit each way', () => {
+    // Optimal string alignment, not unrestricted Damerau-Levenshtein: "ca"
+    // to "abc" is 3 because the substring may not be edited and then
+    // transposed as well. Pinned so a future rewrite has to mean it.
+    assert.equal(editDistance('ca', 'abc', 4), 3);
+  });
+
+  it('still finds a swap one edit away from exact, not zero', () => {
+    assert.ok(editDistance('paraiste', 'parasite', 0) > 0);
+  });
+
   it('bails out past the maximum rather than counting on', () => {
     assert.ok(editDistance('parasite', 'wedding', 2) > 2);
+    // The bail is a shortcut, not a different answer: two swaps need two
+    // edits, and with only one to spend they must still be refused.
+    assert.ok(editDistance('aprsaite', 'parasite', 1) > 1);
   });
 });
 
@@ -112,6 +139,7 @@ describe('searchTitles', () => {
 
   it('tolerates a small typo once the query is long enough', () => {
     assert.ok(ids('paraiste').includes('parasite-2019'), 'transposition');
+    assert.ok(ids('olotrue').includes('oloture-2019'), 'swap at seven');
     assert.ok(ids('samurrai').includes('seven-samurai-1954'), 'typo in one word');
     assert.ok(ids('interstellr').includes('interstellar-2014'), 'dropped letter');
   });
@@ -247,6 +275,60 @@ describe('searchTitles against the real corpus', () => {
 
   it('"paraiste" still finds Parasite', () => {
     assert.equal(hits('paraiste')[0].item.id, 'parasite-2019');
+  });
+
+  it('"olotrue" finds Òlòtūré, because a swap is one slip', () => {
+    // Seven characters buys one edit, and swapping the "u" and the "r" is
+    // one edit now rather than two.
+    assert.equal(hits('olotrue')[0].item.id, 'oloture-2019');
+  });
+
+  it('forgives a swap anywhere in a title word but the first letter', () => {
+    // Every single transposition of every five-to-seven letter word in the
+    // corpus. All 459 that leave the first letter alone find their film;
+    // the 124 that swap the first two are refused, which is the first-letter
+    // rule doing its job rather than a gap in this one.
+    let firstLetter = 0;
+    for (const movie of MOVIES) {
+      for (const word of normalise(movie.title).split(' ')) {
+        if (word.length < 5 || word.length > 7) continue;
+        for (let i = 0; i + 1 < word.length; i++) {
+          if (word[i] === word[i + 1]) continue;
+          const typo =
+            word.slice(0, i) + word[i + 1] + word[i] + word.slice(i + 2);
+          const found = hits(typo).some((h) =>
+            normalise(h.item.title).split(' ').includes(word),
+          );
+          if (i === 0) {
+            if (!found) firstLetter++;
+            continue;
+          }
+          assert.ok(found, `"${typo}" did not find "${word}"`);
+        }
+      }
+    }
+    assert.ok(firstLetter > 0, 'first-letter swaps should still be refused');
+  });
+
+  it('keeps a swapped query to a handful of films, not a lucky dip', () => {
+    // A guess is only useful if it is nearly unambiguous. The worst case in
+    // the corpus is two films; if a change makes this a long list, the typo
+    // tier has stopped being a correction and become a search of its own.
+    for (const movie of MOVIES) {
+      for (const word of normalise(movie.title).split(' ')) {
+        if (word.length < 5 || word.length > 7) continue;
+        for (let i = 1; i + 1 < word.length; i++) {
+          if (word[i] === word[i + 1]) continue;
+          const typo =
+            word.slice(0, i) + word[i + 1] + word[i] + word.slice(i + 2);
+          const found = hits(typo);
+          assert.ok(
+            found.length <= 4,
+            `"${typo}" returned ${found.length}: ${found.map((h) => h.item.title).join(', ')}`,
+          );
+        }
+      }
+    }
   });
 
   it('no four-letter query reaches a title it does not literally appear in', () => {

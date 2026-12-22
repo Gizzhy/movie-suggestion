@@ -11,7 +11,8 @@
  *  - Small typos still find the film, but grudgingly. Short queries get no
  *    forgiveness at all, because at four letters a single edit reaches most
  *    of the corpus: "dark" is one slip from "park", "bark", "dart" and "dare".
- *    Tolerance is earned by length.
+ *    Tolerance is earned by length, and a swap of two neighbours counts as
+ *    the one slip it is.
  *
  * Two rules keep typo matches out of the way of real ones:
  *
@@ -55,9 +56,23 @@ export function normalise(input: string): string {
 }
 
 /**
- * Levenshtein distance, abandoned once it is certain to exceed `max`. The bail
- * matters less for 154 titles than for the community corpus this will grow
- * into.
+ * Damerau-Levenshtein distance, optimal string alignment, abandoned once it is
+ * certain to exceed `max`. The bail matters less for 154 titles than for the
+ * community corpus this will grow into.
+ *
+ * Optimal string alignment is the restricted variant: a substring may be
+ * transposed once, never edited and then transposed again. "ca" to "abc" is 3
+ * here where unrestricted Damerau-Levenshtein says 2. That restriction is
+ * wanted. It is what keeps the metric close to "slips a typist made", and the
+ * alternative costs a full alphabet-sized table to buy a cheaper distance
+ * between strings no typist would confuse.
+ *
+ * Three rows rather than two, because a transposition reads from the row
+ * before last. The early bail survives the extra term: a transposition
+ * candidate is `twoBack[j - 2] + 1`, which is at least `min(row i-2) + 1`,
+ * and `min(row i-1)` never exceeds `min(row i-2) + 1`, so each row's minimum
+ * is still non-decreasing and a row that clears `max` means every later row
+ * does too.
  */
 export function editDistance(a: string, b: string, max: number): number {
   if (a === b) return 0;
@@ -65,6 +80,7 @@ export function editDistance(a: string, b: string, max: number): number {
   if (a.length === 0) return b.length;
   if (b.length === 0) return a.length;
 
+  let twoBack = new Array<number>(b.length + 1);
   let previous = Array.from({ length: b.length + 1 }, (_, i) => i);
   let current = new Array<number>(b.length + 1);
 
@@ -73,15 +89,25 @@ export function editDistance(a: string, b: string, max: number): number {
     let rowBest = current[0];
     for (let j = 1; j <= b.length; j++) {
       const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-      current[j] = Math.min(
+      let d = Math.min(
         previous[j] + 1,
         current[j - 1] + 1,
         previous[j - 1] + cost,
       );
-      if (current[j] < rowBest) rowBest = current[j];
+      // Two neighbours swapped: one edit, not two.
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        d = Math.min(d, twoBack[j - 2] + 1);
+      }
+      current[j] = d;
+      if (d < rowBest) rowBest = d;
     }
     if (rowBest > max) return max + 1;
-    [previous, current] = [current, previous];
+    // Rotate: this row becomes previous, previous becomes twoBack, and the
+    // old twoBack is scrap to write the next row into.
+    const scrap = twoBack;
+    twoBack = previous;
+    previous = current;
+    current = scrap;
   }
   return previous[b.length];
 }
@@ -97,8 +123,10 @@ export function editDistance(a: string, b: string, max: number): number {
  * how many mistakes this person is likely to have made, and a long title is
  * no reason to assume more of them.
  *
- * Note that Levenshtein counts a transposition as two edits, so swapping two
- * letters — "paraiste" for "parasite" — needs the eight-character tier.
+ * Two swapped neighbours count as one slip, not two, so "olotrue" for
+ * "Òlòtūré" is forgiven at seven characters. Swapping is the typo a fast
+ * typist makes most, and charging two edits for it meant the five-to-seven
+ * tier forgave every mistake but the commonest one.
  */
 export function tolerance(queryLength: number): number {
   if (queryLength <= 4) return 0;

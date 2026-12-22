@@ -195,9 +195,19 @@ they like, and get suggestions back.
   else to offer.
 - Ranking: exact title, then titles starting with the query, then titles with
   a word starting with it, then titles containing it anywhere.
-- Levenshtein counts a transposition as two edits, so "paraiste" for
-  "parasite" needs the eight-character tier. That is why the tiers are where
-  they are rather than one step lower.
+- Distance is Damerau-Levenshtein, optimal string alignment: two swapped
+  neighbours are one slip, not two. Swapping is the commonest typo there is,
+  and on plain Levenshtein it cost two edits, so the five-to-seven tier
+  forgave every mistake except the one people actually make.
+- Optimal string alignment is the restricted variant — a substring may be
+  transposed once, not edited and then transposed as well. Keep it that way.
+  Unrestricted Damerau-Levenshtein costs an alphabet-sized table to buy
+  shorter distances between strings no typist would confuse.
+- The first-letter rule is what the swap rule is paid for with: swapping the
+  first two letters changes the first letter, so it is the one transposition
+  not forgiven. Across the corpus that is 124 of 583 possible swaps, and it
+  is the deliberate trade, not a gap. Every one of the other 459 finds its
+  film.
 - The last row of the autocomplete is always an invitation to add the film,
   from two characters up. It is a real ARIA option — arrowed to, announced,
   chosen with Enter — because an escape hatch only a mouse can reach is not
