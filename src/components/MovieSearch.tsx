@@ -82,6 +82,31 @@ export default function MovieSearch({
   const active =
     optionCount === 0 ? 0 : Math.min(activeRaw, optionCount - 1);
 
+  /**
+   * Adopt anything typed before React attached.
+   *
+   * The page is server-rendered, so the input is real and focusable long
+   * before the bundle arrives. Someone on a slow connection can type a whole
+   * title into it while this component does not yet exist. React then
+   * hydrates, sees a controlled input whose value should be the empty string,
+   * and sets it back — silently throwing their text away.
+   *
+   * This effect runs after hydration but before that reset lands, so the DOM
+   * still holds what they typed. Reading it here and feeding it into state is
+   * what makes the reset a no-op instead of a loss.
+   *
+   * It must stay an effect rather than a `useState` initialiser: the
+   * initialiser also runs on the server, where there is no input to read, and
+   * a non-empty first render would not match the server's HTML.
+   */
+  useEffect(() => {
+    const typedBeforeHydration = inputRef.current?.value ?? '';
+    if (!typedBeforeHydration) return;
+    setQuery(typedBeforeHydration);
+    setOpen(true);
+    setActive(0);
+  }, []);
+
   // A click anywhere else closes the list.
   useEffect(() => {
     if (!open) return;

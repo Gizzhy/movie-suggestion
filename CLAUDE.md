@@ -212,6 +212,17 @@ they like, and get suggestions back.
   from two characters up. It is a real ARIA option — arrowed to, announced,
   chosen with Enter — because an escape hatch only a mouse can reach is not
   one. It is never the option highlighted first while there are matches.
+- The page is server-rendered, so the search input is real and focusable
+  before the bundle arrives. Anything typed into it in that window is adopted
+  on mount: React hydrates a controlled input back to the empty string and
+  would otherwise throw the text away silently. The mount effect runs after
+  hydration but before that reset lands, so the DOM still holds what was
+  typed. It cannot move into a `useState` initialiser — that also runs on the
+  server, where there is no input to read.
+- To test that window you have to create it. Hydration beats a typist even at
+  20x CPU throttling, because the bundle is small; delay `**/_next/static/**`
+  in the browser harness and assert no listbox exists at the moment of typing,
+  or the test passes without proving anything.
 - That row is `position: sticky` at the bottom of the scroll area, and the
   list has no padding-bottom. A sticky child stops at the padding box, so a
   padding-bottom would leave a strip under it with scrolled titles showing
