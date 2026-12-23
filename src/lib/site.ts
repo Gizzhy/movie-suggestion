@@ -61,7 +61,22 @@ export const isPending = (v: unknown): v is Pending =>
  * name and a postal address that post can actually be delivered to, which is
  * not something this file can invent.
  */
-export const IMPRESSUM = {
+export interface ImpressumFields {
+  name: string | Pending;
+  street: string | Pending;
+  city: string | Pending;
+  country: string | Pending;
+  responsible: string | Pending;
+  email: string;
+}
+
+/*
+ * Typed as `string | Pending` on purpose rather than inferred. Once every
+ * field is filled in, an inferred type would be all strings, and the
+ * `isPending` checks below would stop compiling just as they stopped being
+ * needed — which is a confusing way to be told the job is done.
+ */
+export const IMPRESSUM: ImpressumFields = {
   /** Legal name of the person or company responsible. */
   name: PENDING('the full legal name of the person or company running the site'),
   /** Street and number. A PO box does not satisfy §5 DDG. */
@@ -79,13 +94,16 @@ export const IMPRESSUM = {
     'the person answerable for the content — usually the same name again',
   ),
   email: CONTACT_EMAIL,
-} as const;
+};
 
 /** Every impressum field still waiting on the operator, in page order. */
 export function pendingImpressumFields(): { field: string; hint: string }[] {
   return Object.entries(IMPRESSUM)
     .filter(([, value]) => isPending(value))
-    .map(([field, value]) => ({ field, hint: (value as Pending).hint }));
+    .map(([field, value]) => ({
+      field,
+      hint: isPending(value) ? value.hint : '',
+    }));
 }
 
 /**

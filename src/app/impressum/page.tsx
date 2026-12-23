@@ -26,11 +26,7 @@ export const metadata: Metadata = {
  */
 function Value({ of }: { of: string | Pending }) {
   if (!isPending(of)) return <>{of}</>;
-  return (
-    <span className="pending">
-      To be filled in: {(of as Pending).hint}
-    </span>
-  );
+  return <span className="pending">To be filled in: {of.hint}</span>;
 }
 
 export default function ImpressumPage() {

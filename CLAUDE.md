@@ -320,6 +320,15 @@ they like, and get suggestions back.
   downloads Bebas Neue and Inter at build time and serves them from this
   origin, which is why the privacy notice can say there is no request to
   Google Fonts.
+- `npm run thirdparty` scans `out/` after a build and fails on any host that
+  is not in its list, with a separate bare-string sweep for hosts an SDK
+  writes without a scheme — `firestore.googleapis.com` is in the bundle that
+  way, and so would a font or analytics host be. It cannot tell a fetch from
+  a link in a sentence, so link targets are listed too, each with its reason.
+  The other half of the check is a browser recording every request a real
+  page makes; the scan catches a dependency that only phones home on some
+  code path, the recording catches a host assembled at runtime. Run both
+  before a release.
 
 ## Checks
 

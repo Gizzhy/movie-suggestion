@@ -12,6 +12,7 @@
     "validate": "tsx scripts/validate-movies.ts",
     "contrast": "tsx scripts/check-contrast.ts",
     "placeholders": "tsx scripts/check-placeholders.ts",
+    "thirdparty": "tsx scripts/check-third-party.ts",
     "test": "node --import tsx --test src/**/*.test.ts",
     "matches": "tsx scripts/preview-matches.ts",
     "benchmark": "tsx scripts/benchmark-match.ts",
