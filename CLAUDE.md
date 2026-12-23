@@ -43,6 +43,8 @@ they like, and get suggestions back.
 - `firestore.rules` — generated. `scripts/generate-rules.ts` writes it.
 - `scripts/rules.test.ts` — the rules, tested against the emulator.
 - `FIREBASE.md` — setting up the project, deploying rules, approving films.
+- `RELEASE.md` — what has to be true before a deploy, and what to watch
+  afterwards.
 - `src/components/TitleCard.tsx` — the poster stand-in, in three sizes.
 - `src/components/Home.tsx`, `MovieSearch.tsx`, `TastePicker.tsx` — the home
   page.
