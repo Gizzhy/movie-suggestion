@@ -78,21 +78,19 @@ export interface ImpressumFields {
  */
 export const IMPRESSUM: ImpressumFields = {
   /** Legal name of the person or company responsible. */
-  name: PENDING('the full legal name of the person or company running the site'),
+  name: "Gideon Abayomi Akinlotan",
   /** Street and number. A PO box does not satisfy §5 DDG. */
-  street: PENDING('street and house number — a PO box is not enough'),
+  street: "Behringstr. 140",
   /** Postcode and town. */
-  city: PENDING('postcode and town'),
+  city: "Hamburg",
   /** Country, written out. */
-  country: PENDING('country'),
+  country: "Germany",
   /**
    * The person answerable for the content. Usually the same as `name`; it is
    * a separate field because it is a separate legal requirement (§18 (2)
    * MStV) and the two can differ.
    */
-  responsible: PENDING(
-    'the person answerable for the content — usually the same name again',
-  ),
+  responsible: "Gideon Abayomi Akinlotan",
   email: CONTACT_EMAIL,
 };
 
