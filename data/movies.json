@@ -6312,6 +6312,34 @@
     "status": "approved"
   },
   {
+    "id": "edge-of-tomorrow-2014",
+    "title": "Edge of Tomorrow",
+    "year": 2014,
+    "director": "Doug Liman",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "time-loop",
+      "war-zone",
+      "survival",
+      "second-chances",
+      "tense",
+      "dystopia"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "ex-machina-2014",
     "title": "Ex Machina",
     "year": 2014,
