@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import AddMovieForm from '@/components/AddMovieForm';
 import FilterBar from '@/components/FilterBar';
@@ -175,6 +175,14 @@ export default function Home() {
   const empty = isSelectionEmpty(visible);
 
   /**
+   * The suggest button, so the skip link can put focus on it.
+   *
+   * It is only rendered while there is something to suggest from and nothing
+   * suggested yet, which is exactly when the skip link is rendered too.
+   */
+  const suggestRef = useRef<HTMLButtonElement>(null);
+
+  /**
    * Nothing selected means nothing to reveal, so the page is back at its
    * prompt. Derived rather than reset in an effect: as state it could be
    * briefly out of step with the selection it describes, and the button and
@@ -242,6 +250,28 @@ export default function Home() {
     setRequestedPhase('revealing');
   };
 
+  /**
+   * Past the taste picker in one press.
+   *
+   * The picker has a chip for every genre and every tag, so the button below
+   * it is 64 tab stops from the search box: long enough that a keyboard user
+   * who only wanted to name two films has to tab through the whole of an
+   * alternative way of answering the same question.
+   *
+   * The anchor's `href` is a real fragment, so this works before React has
+   * hydrated as well — the same window the search box is already careful
+   * about. Once it has, this takes over to make the landing deterministic:
+   * `focus` alone scrolls the button just barely into view, which leaves it
+   * against the bottom edge of a phone screen.
+   */
+  const skipToSuggestions = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    const button = suggestRef.current;
+    if (!button) return;
+    event.preventDefault();
+    button.focus({ preventScroll: true });
+    button.scrollIntoView({ block: 'center' });
+  };
+
   const filtersOn = activeFilterCount(filters) > 0;
   const showResults = phase !== 'idle';
 
@@ -305,6 +335,28 @@ export default function Home() {
         </section>
       )}
 
+      {/*
+       * Skip link. Absolutely positioned at all times, so it takes no space
+       * and shifts nothing whether it is showing or not; invisible and
+       * unclickable until it has focus, so it is a keyboard affordance only.
+       * `opacity: 0` keeps it focusable, which `display: none` and
+       * `visibility: hidden` would not.
+       *
+       * It sits in the taste picker's top margin when it appears, not over
+       * its heading.
+       */}
+      {!empty && !showResults && (
+        <div className="relative">
+          <a
+            href="#suggest"
+            onClick={skipToSuggestions}
+            className="pointer-events-none absolute left-0 top-3 z-20 -translate-y-2 rounded-full bg-amber-marquee px-5 py-2 font-body text-[11px] font-semibold uppercase tracking-[0.2em] text-shell-base opacity-0 transition focus:pointer-events-auto focus:translate-y-0 focus:opacity-100 focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-cream motion-reduce:transition-none"
+          >
+            Skip to suggestions
+          </a>
+        </div>
+      )}
+
       <TastePicker
         movies={corpus}
         selectedGenres={visible.genres}
@@ -361,6 +413,8 @@ export default function Home() {
             </p>
             <button
               type="button"
+              id="suggest"
+              ref={suggestRef}
               onClick={askForSuggestions}
               className="mt-5 rounded-full bg-amber-marquee px-7 py-3.5 font-body text-sm font-semibold uppercase tracking-[0.16em] text-shell-base transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-marquee"
             >

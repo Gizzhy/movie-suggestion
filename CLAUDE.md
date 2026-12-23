@@ -197,6 +197,25 @@ they like, and get suggestions back.
   are `false` for everyone, so there is no admin page and no path from a
   browser to an approved document.
 
+## Home page
+
+- The skip link past the taste picker is absolutely positioned at all times,
+  not `sr-only` toggled to static on focus. It therefore occupies no space
+  and shifts nothing whether it is showing or not, and the focused styling
+  cannot lose a utility-ordering argument with `not-sr-only`, which resets
+  position and padding. `opacity: 0` is what hides it, because it keeps the
+  link focusable where `display: none` and `visibility: hidden` would not,
+  and `pointer-events: none` is what keeps a mouse from ever hitting it.
+- It renders only while the button it targets does — something picked, and
+  nothing suggested yet. A skip link pointing at an element that is not
+  there is worse than none.
+- Its `href` is a real fragment, so it works before React has hydrated, the
+  same window `MovieSearch` is careful about. After hydration the click
+  handler takes over and focuses the button with `preventScroll`, then
+  centres it: `focus()` alone scrolls the button only just into view, which
+  on a phone leaves it against the bottom edge.
+- It took the search box to the suggest button from 65 tab stops to 2.
+
 ## Results page
 
 - The reveal plays only when the user asks for suggestions. Changing a filter
