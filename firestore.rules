@@ -55,9 +55,9 @@ service cloud.firestore {
     ]; }
 
     function languages() { return [
-      'ar', 'bn', 'da', 'de', 'en', 'es', 'fa', 'fr', 'ha', 'hi', 'ig', 'it',
-      'ja', 'kn', 'ko', 'ml', 'mr', 'pcm', 'pl', 'pt', 'ru', 'sv', 'sw',
-      'ta', 'te', 'th', 'tr', 'ur', 'wo', 'yo', 'zh', 'zu'
+      'ar', 'bin', 'bn', 'da', 'de', 'en', 'es', 'fa', 'fr', 'ha', 'hi',
+      'ig', 'it', 'ja', 'kn', 'ko', 'ml', 'mr', 'pcm', 'pl', 'pt', 'ru',
+      'sv', 'sw', 'ta', 'te', 'th', 'tr', 'ur', 'wo', 'yo', 'zh', 'zu'
     ]; }
 
     // Every key a community document may ever have. Anything else is a

@@ -186,6 +186,9 @@ export const COUNTRIES = [
 /** ISO 639-1 where a code exists, otherwise ISO 639-3 (`pcm` = Nigerian Pidgin). */
 export const LANGUAGES = [
   'ar',
+  // Edo (Bini). No ISO 639-1 code exists, so 639-3 it is — the same reason
+  // Nigerian Pidgin is `pcm`.
+  'bin',
   'bn',
   'da',
   'de',
@@ -572,6 +575,7 @@ export const COUNTRY_LABELS: Record<CountryCode, string> = {
  * the script. */
 export const LANGUAGE_LABELS: Record<LanguageCode, string> = {
   ar: 'Arabic',
+  bin: 'Edo',
   bn: 'Bengali',
   da: 'Danish',
   de: 'German',

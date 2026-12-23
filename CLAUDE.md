@@ -67,7 +67,8 @@ they like, and get suggestions back.
   fine. Never renumber or re-slug an existing id.
 - `countries` are ISO 3166-1 alpha-2 codes.
 - `languages` are ISO 639-1 where a code exists, otherwise ISO 639-3. Nigerian
-  Pidgin has no 639-1 code, so it is `pcm`.
+  Pidgin has no 639-1 code, so it is `pcm`, and Edo has none either, so it is
+  `bin`.
 - `languages` lists a film's main languages only, not every language heard in
   it. A single character speaking another language is not a main language.
 - Keep both `hi` and `ur` where a film is genuinely both.

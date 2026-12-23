@@ -10161,6 +10161,34 @@
     "status": "approved"
   },
   {
+    "id": "amaran-2024",
+    "title": "Amaran",
+    "year": 2024,
+    "director": "Rajkumar Periasamy",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "biography",
+      "war",
+      "action"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "war-zone",
+      "sacrifice",
+      "grief",
+      "war-and-its-cost",
+      "marriage-under-strain"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "challengers-2024",
     "title": "Challengers",
     "year": 2024,
@@ -11169,6 +11197,35 @@
     "status": "approved"
   },
   {
+    "id": "osamede-2025",
+    "title": "Osamede",
+    "year": 2025,
+    "director": "James Omokwe",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "bin",
+      "en"
+    ],
+    "genres": [
+      "fantasy",
+      "historical",
+      "action"
+    ],
+    "tags": [
+      "epic-scale",
+      "royal-court",
+      "supernatural-world",
+      "war-and-its-cost",
+      "sacrifice",
+      "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "oversabi-aunty-2025",
     "title": "Oversabi Aunty",
     "year": 2025,
@@ -11270,6 +11327,34 @@
       "first-love",
       "feel-good",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "saiyaara-2025",
+    "title": "Saiyaara",
+    "year": 2025,
+    "director": "Mohit Suri",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "musical",
+      "drama"
+    ],
+    "tags": [
+      "show-business",
+      "first-love",
+      "mental-health",
+      "melancholy",
+      "second-chances",
+      "tender"
     ],
     "source": "core",
     "status": "approved"
@@ -11442,6 +11527,34 @@
     "status": "approved"
   },
   {
+    "id": "avengers-doomsday-2026",
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "director": "Anthony Russo, Joe Russo",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "tags": [
+      "ensemble-cast",
+      "epic-scale",
+      "power-and-greed",
+      "dystopia",
+      "sacrifice",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "black-market-2026",
     "title": "Black Market",
     "year": 2026,
@@ -11521,6 +11634,62 @@
     "status": "approved"
   },
   {
+    "id": "dhurandhar-the-revenge-2026",
+    "title": "Dhurandhar: The Revenge",
+    "year": 2026,
+    "director": "Aditya Dhar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "tags": [
+      "undercover",
+      "secret-identity",
+      "infiltration",
+      "gang-life",
+      "revenge",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "drishyam-the-conclusion-2026",
+    "title": "Drishyam: The Conclusion",
+    "year": 2026,
+    "director": "Abhishek Pathak",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "thriller",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "courtroom",
+      "detective-investigation",
+      "family-secrets",
+      "twist-ending",
+      "justice-system",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "jagun-jagun-2-2026",
     "title": "Jagun Jagun 2",
     "year": 2026,
@@ -11544,6 +11713,287 @@
       "loyalty-tested",
       "violent",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jailer-2-2026",
+    "title": "Jailer 2",
+    "year": 2026,
+    "director": "Nelson Dilipkumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "crime"
+    ],
+    "tags": [
+      "gang-life",
+      "infiltration",
+      "kidnapping",
+      "parent-child",
+      "violent",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "michael-2026",
+    "title": "Michael",
+    "year": 2026,
+    "director": "Antoine Fuqua",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "musical",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "show-business",
+      "rags-to-riches",
+      "parent-child",
+      "sibling-bond",
+      "epic-scale"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "project-hail-mary-2026",
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "director": "Phil Lord, Christopher Miller",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "drama",
+      "adventure"
+    ],
+    "tags": [
+      "space",
+      "science-and-discovery",
+      "survival",
+      "isolation",
+      "found-family",
+      "sacrifice"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "send-help-2026",
+    "title": "Send Help",
+    "year": 2026,
+    "director": "Sam Raimi",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "comedy",
+      "thriller"
+    ],
+    "tags": [
+      "survival",
+      "workplace",
+      "darkly-funny",
+      "isolation",
+      "rivalry",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "spider-man-brand-new-day-2026",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "director": "Destin Daniel Cretton",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "tags": [
+      "secret-identity",
+      "big-city",
+      "found-family",
+      "identity",
+      "rivalry",
+      "epic-scale"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-devil-wears-prada-2-2026",
+    "title": "The Devil Wears Prada 2",
+    "year": 2026,
+    "director": "David Frankel",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "workplace",
+      "show-business",
+      "rivalry",
+      "artificial-intelligence",
+      "big-city",
+      "second-chances"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-odyssey-2026",
+    "title": "The Odyssey",
+    "year": 2026,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "adventure",
+      "fantasy",
+      "action"
+    ],
+    "tags": [
+      "epic-scale",
+      "at-sea",
+      "survival",
+      "marriage-under-strain",
+      "parent-child",
+      "revenge"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-super-mario-galaxy-movie-2026",
+    "title": "The Super Mario Galaxy Movie",
+    "year": 2026,
+    "director": "Aaron Horvath, Michael Jelenic",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "adventure",
+      "comedy"
+    ],
+    "tags": [
+      "space",
+      "whimsical",
+      "found-family",
+      "sibling-bond",
+      "feel-good",
+      "epic-scale"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "toy-story-5-2026",
+    "title": "Toy Story 5",
+    "year": 2026,
+    "director": "Andrew Stanton",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "comedy"
+    ],
+    "tags": [
+      "found-family",
+      "loyalty-tested",
+      "tender",
+      "whimsical",
+      "second-chances"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "wuthering-heights-2026",
+    "title": "Wuthering Heights",
+    "year": 2026,
+    "director": "Emerald Fennell",
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "forbidden-love",
+      "class-divide",
+      "obsession",
+      "bleak",
+      "grief",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
