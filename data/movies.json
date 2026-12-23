@@ -9850,6 +9850,33 @@
     "status": "approved"
   },
   {
+    "id": "laapataa-ladies-2023",
+    "title": "Laapataa Ladies",
+    "year": 2023,
+    "director": "Kiran Rao",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "village-life",
+      "identity",
+      "missing-person",
+      "female-friendship",
+      "tradition-vs-modernity",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "malaika-2023",
     "title": "Malaika",
     "year": 2023,
@@ -10050,6 +10077,176 @@
     "status": "approved"
   },
   {
+    "id": "alien-romulus-2024",
+    "title": "Alien: Romulus",
+    "year": 2024,
+    "director": "Fede Álvarez",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "sci-fi",
+      "thriller"
+    ],
+    "tags": [
+      "space",
+      "survival",
+      "tense",
+      "isolation",
+      "escape-plan",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "all-we-imagine-as-light-2024",
+    "title": "All We Imagine as Light",
+    "year": 2024,
+    "director": "Payal Kapadia",
+    "countries": [
+      "IN",
+      "FR"
+    ],
+    "industry": "other",
+    "languages": [
+      "ml",
+      "hi"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "female-friendship",
+      "big-city",
+      "loneliness",
+      "forbidden-love",
+      "quiet",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "challengers-2024",
+    "title": "Challengers",
+    "year": 2024,
+    "director": "Luca Guadagnino",
+    "countries": [
+      "US",
+      "IT"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "love-triangle",
+      "rivalry",
+      "sports-underdog",
+      "non-linear",
+      "obsession",
+      "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "civil-war-2024",
+    "title": "Civil War",
+    "year": 2024,
+    "director": "Alex Garland",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "war",
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "dystopia",
+      "war-zone",
+      "road-trip",
+      "bleak",
+      "war-and-its-cost",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "deadpool-and-wolverine-2024",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "director": "Shawn Levy",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "sci-fi"
+    ],
+    "tags": [
+      "darkly-funny",
+      "time-bending",
+      "rivalry",
+      "found-family",
+      "violent",
+      "redemption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dune-part-two-2024",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "adventure",
+      "action"
+    ],
+    "tags": [
+      "epic-scale",
+      "space",
+      "revenge",
+      "political-intrigue",
+      "royal-court",
+      "power-and-greed",
+      "forbidden-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "everybody-loves-jenifa-2024",
     "title": "Everybody Loves Jenifa",
     "year": 2024,
@@ -10073,6 +10270,34 @@
       "ensemble-cast",
       "self-discovery",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "exhuma-2024",
+    "title": "Exhuma",
+    "year": 2024,
+    "director": "Jang Jae-hyun",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "ghost-story",
+      "family-secrets",
+      "tense",
+      "detective-investigation",
+      "war-and-its-cost"
     ],
     "source": "core",
     "status": "approved"
@@ -10160,6 +10385,35 @@
     "status": "approved"
   },
   {
+    "id": "furiosa-a-mad-max-saga-2024",
+    "title": "Furiosa: A Mad Max Saga",
+    "year": 2024,
+    "director": "George Miller",
+    "countries": [
+      "AU",
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "tags": [
+      "dystopia",
+      "revenge",
+      "survival",
+      "epic-scale",
+      "violent",
+      "road-trip"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "house-of-gaa-2024",
     "title": "House of Ga'a",
     "year": 2024,
@@ -10183,6 +10437,90 @@
       "violent",
       "political-intrigue",
       "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "inside-out-2-2024",
+    "title": "Inside Out 2",
+    "year": 2024,
+    "director": "Kelsey Mann",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "comedy"
+    ],
+    "tags": [
+      "coming-of-age",
+      "mental-health",
+      "school-life",
+      "tender",
+      "self-discovery",
+      "found-family"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kalki-2898-ad-2024",
+    "title": "Kalki 2898 AD",
+    "year": 2024,
+    "director": "Nag Ashwin",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "fantasy"
+    ],
+    "tags": [
+      "dystopia",
+      "epic-scale",
+      "motherhood",
+      "supernatural-world",
+      "survival",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kingdom-of-the-planet-of-the-apes-2024",
+    "title": "Kingdom of the Planet of the Apes",
+    "year": 2024,
+    "director": "Wes Ball",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "adventure"
+    ],
+    "tags": [
+      "dystopia",
+      "epic-scale",
+      "power-and-greed",
+      "survival",
+      "coming-of-age",
+      "loyalty-tested"
     ],
     "source": "core",
     "status": "approved"
@@ -10217,6 +10555,62 @@
     "status": "approved"
   },
   {
+    "id": "maharaja-2024",
+    "title": "Maharaja",
+    "year": 2024,
+    "director": "Nithilan Saminathan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "thriller",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "non-linear",
+      "twist-ending",
+      "parent-child",
+      "violent",
+      "detective-investigation"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pushpa-2-the-rule-2024",
+    "title": "Pushpa 2: The Rule",
+    "year": 2024,
+    "director": "Sukumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "power-and-greed",
+      "rivalry",
+      "violent",
+      "rags-to-riches",
+      "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "queen-lateefah-2024",
     "title": "Queen Lateefah",
     "year": 2024,
@@ -10239,6 +10633,33 @@
       "secret-identity",
       "rags-to-riches",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "stree-2-2024",
+    "title": "Stree 2",
+    "year": 2024,
+    "director": "Amar Kaushik",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "horror",
+      "comedy"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "small-town-life",
+      "darkly-funny",
+      "ensemble-cast",
+      "village-life",
+      "ghost-story"
     ],
     "source": "core",
     "status": "approved"
@@ -10294,6 +10715,807 @@
       "isolation",
       "bleak",
       "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "twisters-2024",
+    "title": "Twisters",
+    "year": 2024,
+    "director": "Lee Isaac Chung",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "tags": [
+      "survival",
+      "science-and-discovery",
+      "small-town-life",
+      "grief",
+      "tense",
+      "rivalry"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "28-years-later-2025",
+    "title": "28 Years Later",
+    "year": 2025,
+    "director": "Danny Boyle",
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "outbreak",
+      "survival",
+      "coming-of-age",
+      "bleak",
+      "dystopia",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "behind-the-scenes-2025",
+    "title": "Behind the Scenes",
+    "year": 2025,
+    "director": "Funke Akindele, Tunde Olaoye",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "family-secrets",
+      "loyalty-tested",
+      "workplace",
+      "big-city",
+      "ensemble-cast",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "chhaava-2025",
+    "title": "Chhaava",
+    "year": 2025,
+    "director": "Laxman Utekar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "historical",
+      "action",
+      "war"
+    ],
+    "tags": [
+      "epic-scale",
+      "royal-court",
+      "war-and-its-cost",
+      "sacrifice",
+      "violent",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "colours-of-fire-2025",
+    "title": "Colours of Fire",
+    "year": 2025,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "fantasy",
+      "historical",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "village-life",
+      "forbidden-love",
+      "supernatural-world",
+      "sacrifice",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "f1-2025",
+    "title": "F1",
+    "year": 2025,
+    "director": "Joseph Kosinski",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "action"
+    ],
+    "tags": [
+      "sports-underdog",
+      "rivalry",
+      "second-chances",
+      "workplace",
+      "redemption",
+      "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "finding-nina-2025",
+    "title": "Finding Nina",
+    "year": 2025,
+    "director": "Famous Odion Iraoya",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ha"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "dreamlike",
+      "self-discovery",
+      "forbidden-love",
+      "show-business",
+      "melancholy",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "iyalode-2025",
+    "title": "Ìyálóde",
+    "year": 2025,
+    "director": "Adebayo Tijani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "historical",
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "royal-court",
+      "revenge",
+      "power-and-greed",
+      "epic-scale",
+      "justice-system",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kpop-demon-hunters-2025",
+    "title": "KPop Demon Hunters",
+    "year": 2025,
+    "director": "Maggie Kang, Chris Appelhans",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en",
+      "ko"
+    ],
+    "genres": [
+      "animation",
+      "fantasy",
+      "musical"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "show-business",
+      "female-friendship",
+      "secret-identity",
+      "feel-good",
+      "found-family"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "labake-olododo-2025",
+    "title": "Labake Olododo",
+    "year": 2025,
+    "director": "Biodun Stephen",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "historical",
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "village-life",
+      "justice-system",
+      "political-intrigue",
+      "violent",
+      "sacrifice"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "lisabi-a-legend-is-born-2025",
+    "title": "Lisabi: A Legend Is Born",
+    "year": 2025,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "historical",
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "village-life",
+      "power-and-greed",
+      "sacrifice",
+      "violent",
+      "royal-court"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "makemation-2025",
+    "title": "Makemation",
+    "year": 2025,
+    "director": "Michael Akinrogunde",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "family"
+    ],
+    "tags": [
+      "artificial-intelligence",
+      "science-and-discovery",
+      "poverty",
+      "school-life",
+      "hopeful",
+      "village-vs-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mickey-17-2025",
+    "title": "Mickey 17",
+    "year": 2025,
+    "director": "Bong Joon-ho",
+    "countries": [
+      "US",
+      "KR"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "space",
+      "satirical",
+      "identity",
+      "class-divide",
+      "dystopia",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mission-impossible-the-final-reckoning-2025",
+    "title": "Mission: Impossible – The Final Reckoning",
+    "year": 2025,
+    "director": "Christopher McQuarrie",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "thriller",
+      "adventure"
+    ],
+    "tags": [
+      "artificial-intelligence",
+      "escape-plan",
+      "epic-scale",
+      "tense",
+      "sacrifice",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ms-kanyin-2025",
+    "title": "Ms. Kanyin",
+    "year": 2025,
+    "director": "Jerry Ossai",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "thriller"
+    ],
+    "tags": [
+      "ghost-story",
+      "school-life",
+      "supernatural-threat",
+      "tense",
+      "coming-of-age",
+      "witchcraft-and-juju"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "oversabi-aunty-2025",
+    "title": "Oversabi Aunty",
+    "year": 2025,
+    "director": "Toyin Abraham",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "faith-and-doubt",
+      "parent-child",
+      "satirical",
+      "second-chances",
+      "family-secrets"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "owambe-thieves-2025",
+    "title": "Owambe Thieves",
+    "year": 2025,
+    "director": "Adeoluwa Owu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "poverty",
+      "motherhood",
+      "con-artists",
+      "big-city",
+      "marriage-under-strain"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "red-circle-2025",
+    "title": "Red Circle",
+    "year": 2025,
+    "director": "Akay Mason",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "detective-investigation",
+      "gang-life",
+      "corruption",
+      "class-divide",
+      "big-city",
+      "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "reel-love-2025",
+    "title": "Reel Love",
+    "year": 2025,
+    "director": "Kayode Kasum",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "show-business",
+      "con-artists",
+      "first-love",
+      "feel-good",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "sinners-2025",
+    "title": "Sinners",
+    "year": 2025,
+    "director": "Ryan Coogler",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "sibling-bond",
+      "small-town-life",
+      "violent",
+      "show-business",
+      "gang-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "suky-2025",
+    "title": "Suky",
+    "year": 2025,
+    "director": "Ola Cardoso",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "prison",
+      "sports-underdog",
+      "violent",
+      "corruption",
+      "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "superman-2025",
+    "title": "Superman",
+    "year": 2025,
+    "director": "James Gunn",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "tags": [
+      "secret-identity",
+      "hopeful",
+      "found-family",
+      "power-and-greed",
+      "epic-scale",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-herd-2025",
+    "title": "The Herd",
+    "year": 2025,
+    "director": "Daniel Etim-Effiong",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "thriller",
+      "crime"
+    ],
+    "tags": [
+      "kidnapping",
+      "wedding-chaos",
+      "survival",
+      "violent",
+      "tense",
+      "loyalty-tested"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "thunderbolts-2025",
+    "title": "Thunderbolts*",
+    "year": 2025,
+    "director": "Jake Schreier",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "tags": [
+      "ensemble-cast",
+      "mental-health",
+      "redemption",
+      "found-family",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "weapons-2025",
+    "title": "Weapons",
+    "year": 2025,
+    "director": "Zach Cregger",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "missing-person",
+      "small-town-life",
+      "school-life",
+      "supernatural-threat",
+      "tense",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "black-market-2026",
+    "title": "Black Market",
+    "year": 2026,
+    "director": "Fatimah Binta Gimsay",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "kidnapping",
+      "poverty",
+      "survival",
+      "female-friendship",
+      "tense",
+      "corruption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "call-of-my-life-2026",
+    "title": "Call of My Life",
+    "year": 2026,
+    "director": "Dammy Twitch",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "second-chances",
+      "workplace",
+      "first-love",
+      "feel-good",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "clarissa-2026",
+    "title": "Clarissa",
+    "year": 2026,
+    "director": "Arie Esiri, Chuko Esiri",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "big-city",
+      "melancholy",
+      "marriage-under-strain",
+      "second-chances",
+      "quiet",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jagun-jagun-2-2026",
+    "title": "Jagun Jagun 2",
+    "year": 2026,
+    "director": "Tope Adebayo, Adebayo Tijani, Femi Adebayo",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo"
+    ],
+    "genres": [
+      "action",
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "witchcraft-and-juju",
+      "revenge",
+      "loyalty-tested",
+      "violent",
+      "supernatural-world"
     ],
     "source": "core",
     "status": "approved"

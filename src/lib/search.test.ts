@@ -285,10 +285,17 @@ describe('searchTitles against the real corpus', () => {
 
   it('forgives a swap anywhere in a title word but the first letter', () => {
     // Every single transposition of every five-to-seven letter word in the
-    // corpus. All 459 that leave the first letter alone find their film;
-    // the 124 that swap the first two are refused, which is the first-letter
-    // rule doing its job rather than a gap in this one.
+    // corpus. The ones that swap the first two letters are refused, which is
+    // the first-letter rule doing its job rather than a gap in this one.
+    //
+    // A swap is also allowed to find nothing when some OTHER title contains
+    // the typo literally: "kalik" is a swap of "kalki", but it is also inside
+    // "Mokalik", and a literal hit withholds the whole typo tier by design.
+    // Checking that explicitly rather than excusing every miss keeps this
+    // test able to fail. At 409 films exactly one swap is pre-empted this
+    // way, and none is missed for any other reason.
     let firstLetter = 0;
+    let preempted = 0;
     for (const movie of MOVIES) {
       for (const word of normalise(movie.title).split(' ')) {
         if (word.length < 5 || word.length > 7) continue;
@@ -303,17 +310,33 @@ describe('searchTitles against the real corpus', () => {
             if (!found) firstLetter++;
             continue;
           }
-          assert.ok(found, `"${typo}" did not find "${word}"`);
+          if (found) continue;
+          const literal = MOVIES.some((other) =>
+            normalise(other.title).includes(typo),
+          );
+          assert.ok(
+            literal,
+            `"${typo}" did not find "${word}", and no title contains it literally`,
+          );
+          preempted++;
         }
       }
     }
     assert.ok(firstLetter > 0, 'first-letter swaps should still be refused');
+    assert.ok(preempted <= 3, `${preempted} swaps pre-empted by a literal hit`);
   });
 
   it('keeps a swapped query to a handful of films, not a lucky dip', () => {
-    // A guess is only useful if it is nearly unambiguous. The worst case in
-    // the corpus is two films; if a change makes this a long list, the typo
-    // tier has stopped being a correction and become a search of its own.
+    // A guess is only useful if it is nearly unambiguous. If a change makes
+    // this a long list, the typo tier has stopped being a correction and
+    // become a search of its own.
+    //
+    // The cap is 5, raised from 4 when the corpus went from 154 films to 409
+    // and measured rather than guessed: of 1309 mid-word swaps, 1070 return
+    // one film, 183 two, 46 three, 7 four and 3 five. The three fives are all
+    // "balck", which reaches Black, Black Market, The Black Book, Back to the
+    // Future and The Empire Strikes Back. It will break again the next time a
+    // title with "black" in it is added, and that is the test working.
     for (const movie of MOVIES) {
       for (const word of normalise(movie.title).split(' ')) {
         if (word.length < 5 || word.length > 7) continue;
@@ -323,7 +346,7 @@ describe('searchTitles against the real corpus', () => {
             word.slice(0, i) + word[i + 1] + word[i] + word.slice(i + 2);
           const found = hits(typo);
           assert.ok(
-            found.length <= 4,
+            found.length <= 5,
             `"${typo}" returned ${found.length}: ${found.map((h) => h.item.title).join(', ')}`,
           );
         }
