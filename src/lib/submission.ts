@@ -8,7 +8,11 @@
  */
 
 import { normalise } from '@/lib/search';
-import { SUBMISSION_LIMITS, YEAR_LOOKAHEAD } from '@/lib/community';
+import {
+  DUPLICATE_YEAR_SLACK,
+  SUBMISSION_LIMITS,
+  YEAR_LOOKAHEAD,
+} from '@/lib/community';
 import {
   isCountryCode,
   isGenre,
@@ -162,8 +166,7 @@ export function validateDraft(
   };
 }
 
-/** How many years apart two films may be and still be the same film. */
-export const DUPLICATE_YEAR_SLACK = 1;
+export { DUPLICATE_YEAR_SLACK };
 
 /**
  * Films already in the corpus that this submission is probably one of.

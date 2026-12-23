@@ -260,30 +260,138 @@ describe('readCache', () => {
 });
 
 describe('mergeCorpus', () => {
-  const core: Movie[] = [
-    { ...doc(), id: 'parasite-2019', source: 'core' } as unknown as Movie,
-  ];
-  const community: Movie[] = [
-    { ...doc(), id: 'community-x' } as unknown as Movie,
-    { ...doc(), id: 'parasite-2019' } as unknown as Movie,
-  ];
+  /** A core film. Core movies always carry a director. */
+  const coreFilm = (over: Partial<Movie> = {}): Movie =>
+    ({
+      id: 'parasite-2019',
+      title: 'Parasite',
+      year: 2019,
+      director: 'Bong Joon-ho',
+      countries: ['KR'],
+      industry: 'korean',
+      languages: ['ko'],
+      genres: ['drama'],
+      tags: ['class-divide', 'tense', 'twist-ending'],
+      source: 'core',
+      status: 'approved',
+      ...over,
+    }) as Movie;
+
+  /** A community film. Director, country, industry and language may be absent. */
+  const communityFilm = (over: Partial<Movie> = {}): Movie =>
+    ({
+      id: 'community-x',
+      title: 'A Community Film',
+      year: 2021,
+      genres: ['drama'],
+      tags: ['grief', 'quiet', 'tender'],
+      source: 'community',
+      status: 'approved',
+      ...over,
+    }) as Movie;
+
+  const core = [coreFilm()];
 
   it('puts core first and appends community', () => {
+    const { movies } = mergeCorpus(core, [communityFilm()]);
     assert.deepEqual(
-      mergeCorpus(core, community).map((m) => m.id),
+      movies.map((m) => m.id),
       ['parasite-2019', 'community-x'],
     );
   });
 
   it('lets core win an id collision', () => {
-    const merged = mergeCorpus(core, community);
-    assert.equal(merged.filter((m) => m.id === 'parasite-2019').length, 1);
-    assert.equal(merged[0].source, 'core');
+    const { movies } = mergeCorpus(core, [
+      communityFilm({ id: 'parasite-2019' }),
+    ]);
+    assert.equal(movies.filter((m) => m.id === 'parasite-2019').length, 1);
+    assert.equal(movies[0].source, 'core');
   });
 
   it('handles either side being empty', () => {
-    assert.deepEqual(mergeCorpus([], []), []);
-    assert.equal(mergeCorpus(core, []).length, 1);
-    assert.equal(mergeCorpus([], community).length, 2);
+    assert.deepEqual(mergeCorpus([], []).movies, []);
+    assert.equal(mergeCorpus(core, []).movies.length, 1);
+    assert.equal(mergeCorpus([], [communityFilm()]).movies.length, 1);
+  });
+
+  it('hides a community film the core corpus already has', () => {
+    const dupe = communityFilm({
+      title: 'Parasite',
+      year: 2019,
+      director: 'Bong Joon-ho',
+    });
+    const { movies, superseded } = mergeCorpus(core, [dupe]);
+    assert.deepEqual(
+      movies.map((m) => m.id),
+      ['parasite-2019'],
+    );
+    assert.equal(superseded.get('community-x'), 'parasite-2019');
+  });
+
+  it('hides it when the submitter did not give a director', () => {
+    // "Not sure" is stored as an absent key, and an absence is not a
+    // disagreement — it is the submitter declining to claim anything.
+    const dupe = communityFilm({ title: 'Parasite', year: 2019 });
+    const { movies, superseded } = mergeCorpus(core, [dupe]);
+    assert.deepEqual(movies.map((m) => m.id), ['parasite-2019']);
+    assert.equal(superseded.get('community-x'), 'parasite-2019');
+  });
+
+  it('keeps both when the director disagrees', () => {
+    // Films do share a title and a year. The director is the field that
+    // tells a remake from a duplicate.
+    const other = communityFilm({
+      title: 'Parasite',
+      year: 2019,
+      director: 'Someone Else',
+    });
+    const { movies, superseded } = mergeCorpus(core, [other]);
+    assert.equal(movies.length, 2);
+    assert.equal(superseded.size, 0);
+  });
+
+  it('allows a year either way, but not two', () => {
+    for (const year of [2018, 2019, 2020]) {
+      const { superseded } = mergeCorpus(core, [
+        communityFilm({ title: 'Parasite', year }),
+      ]);
+      assert.equal(superseded.size, 1, `year ${year} should be the same film`);
+    }
+    for (const year of [2017, 2021]) {
+      const { superseded } = mergeCorpus(core, [
+        communityFilm({ title: 'Parasite', year }),
+      ]);
+      assert.equal(superseded.size, 0, `year ${year} should be a different film`);
+    }
+  });
+
+  it('matches the title the way search does, not character by character', () => {
+    const accented = [
+      coreFilm({ id: 'oloture-2019', title: 'Òlòtūré', director: 'Kenneth Gyang' }),
+    ];
+    const { superseded } = mergeCorpus(accented, [
+      communityFilm({ title: '  oloture ', year: 2019, director: 'KENNETH GYANG' }),
+    ]);
+    assert.equal(superseded.get('community-x'), 'oloture-2019');
+  });
+
+  it('does not hide a different film with a similar title', () => {
+    const { superseded } = mergeCorpus(core, [
+      communityFilm({ title: 'Parasites', year: 2019 }),
+    ]);
+    assert.equal(superseded.size, 0);
+  });
+
+  it('hides each duplicate separately and keeps the rest', () => {
+    const { movies, superseded } = mergeCorpus(core, [
+      communityFilm({ id: 'community-a', title: 'Parasite', year: 2019 }),
+      communityFilm({ id: 'community-b', title: 'Something Else' }),
+    ]);
+    assert.deepEqual(
+      movies.map((m) => m.id),
+      ['parasite-2019', 'community-b'],
+    );
+    assert.equal(superseded.get('community-a'), 'parasite-2019');
+    assert.equal(superseded.has('community-b'), false);
   });
 });

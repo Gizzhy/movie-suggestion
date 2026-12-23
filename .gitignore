@@ -6,6 +6,14 @@ next-env.d.ts
 .DS_Store
 .env*.local
 
+# Ad-hoc browser checks. They have to live in the project root to resolve
+# playwright, which is installed with --no-save when one is needed and
+# removed afterwards, so without this they get swept up by `git add -A`.
+.check.mjs
+.*check*.mjs
+.dedupe.mjs
+.hyd*.mjs
+
 # Firebase: local project pointer and emulator logs
 .firebaserc
 *-debug.log

@@ -24,7 +24,12 @@ import { EMPTY_SELECTION, isSelectionEmpty, type Selection } from '@/lib/match';
 import { MOVIES } from '@/lib/movies';
 import { buildTagFrequency } from '@/lib/reasons';
 import { chooseResults } from '@/lib/results';
-import { loadSelection, saveSelection, type KnownValues } from '@/lib/storage';
+import {
+  applyAliases,
+  loadSelection,
+  saveSelection,
+  type KnownValues,
+} from '@/lib/storage';
 import {
   GENRES,
   TAGS,
@@ -40,10 +45,14 @@ import type { Movie } from '@/types/movie';
  * The core corpus is enough to run on. Community movies are merged in when
  * and if Firestore answers — the site must never be waiting on it.
  */
-const knownValues = (corpus: readonly Movie[]): KnownValues => ({
+const knownValues = (
+  corpus: readonly Movie[],
+  aliases?: ReadonlyMap<string, string>,
+): KnownValues => ({
   movieIds: new Set(corpus.map((m) => m.id)),
   genres: new Set<string>(GENRES),
   tags: new Set<string>(TAGS),
+  aliases,
 });
 
 const toggle = <T,>(list: readonly T[], value: T): T[] =>
@@ -63,7 +72,7 @@ const toggle = <T,>(list: readonly T[], value: T): T[] =>
 type Phase = 'idle' | 'revealing' | 'shown';
 
 export default function Home() {
-  const [selection, setSelection] = useState<Selection>(EMPTY_SELECTION);
+  const [rawSelection, setSelection] = useState<Selection>(EMPTY_SELECTION);
   const [community, setCommunity] = useState<Movie[]>([]);
   const [addingTitle, setAddingTitle] = useState<string | null>(null);
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
@@ -84,14 +93,10 @@ export default function Home() {
     const cached = readCachedCommunityMovies();
     /* eslint-disable-next-line react-hooks/set-state-in-effect */
     setCommunity(cached);
-    setSelection(loadSelection(knownValues(mergeCorpus(MOVIES, cached))));
+    const { movies, superseded } = mergeCorpus(MOVIES, cached);
+    setSelection(loadSelection(knownValues(movies, superseded)));
     setRestored(true);
   }, []);
-
-  useEffect(() => {
-    if (!restored) return;
-    saveSelection(selection);
-  }, [selection, restored]);
 
   /**
    * Community movies, if they arrive. A failure here is silent by design:
@@ -108,10 +113,34 @@ export default function Home() {
     };
   }, []);
 
-  const corpus = useMemo(
-    () => mergeCorpus(MOVIES, community),
-    [community],
+  const merged = useMemo(() => mergeCorpus(MOVIES, community), [community]);
+  const corpus = merged.movies;
+
+  /**
+   * The selection the page actually works from.
+   *
+   * Community films arrive from the network after the restore has run, so a
+   * pick can be superseded a moment later than `loadSelection` could know
+   * about. Correcting that here, during render, rather than writing it back
+   * into state from an effect: an effect would leave a frame in which the
+   * picked list shows a film the corpus no longer has, and this is the
+   * project's standing preference anyway.
+   *
+   * `applyAliases` hands back the same object when nothing moved, so this
+   * memo stays stable and the save below does not fire for no reason.
+   */
+  const selection = useMemo(
+    () => applyAliases(rawSelection, merged.superseded),
+    [rawSelection, merged.superseded],
   );
+
+  // Save what the page is actually working from, not the raw restore, so a
+  // superseded id is written back as the one that replaced it and does not
+  // have to be corrected again on every future visit.
+  useEffect(() => {
+    if (!restored) return;
+    saveSelection(selection);
+  }, [selection, restored]);
 
   const byId = useMemo(
     () => new Map(corpus.map((m) => [m.id, m])),

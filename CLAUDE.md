@@ -142,6 +142,23 @@ they like, and get suggestions back.
   returning films nobody has said are Nigerian.
 - Filters are applied through `suggest`'s `eligible` predicate, never by
   shrinking the corpus — see the results page rules below.
+- A community film the core corpus already holds is hidden behind the core
+  entry when merging: same normalised title, within a year either way, and a
+  director that agrees or was never given. `mergeCorpus` returns the merged
+  list and a map of what it hid, so the hiding can be accounted for rather
+  than just happening.
+- A present, different director keeps both films. Films do share a title and
+  a year — remakes especially — and the director is the field that tells them
+  apart. A missing one is not disagreement: "Not sure" is an answer the form
+  allows. The match is on the whole normalised director string, so naming one
+  of two co-directors does not count; showing a film twice is untidy, hiding
+  the wrong one loses it.
+- A saved pick on a hidden community film moves onto the core film rather
+  than being dropped. `parseSelection` follows the alias before it checks
+  whether the id is known, because a superseded id is by definition no longer
+  in the corpus — checking first would drop exactly the picks this saves.
+  `applyAliases` does the same for a selection already in hand, which is what
+  covers community films arriving from the network after the restore.
 - `firestore.rules` is generated from `src/lib/taxonomy.ts` and checked in.
   Never edit it by hand. Run `npm run rules` after any taxonomy change;
   `npm run rules:check` fails if it is stale.

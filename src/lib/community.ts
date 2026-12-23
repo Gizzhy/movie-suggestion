@@ -30,6 +30,7 @@ import {
   type LanguageCode,
   type Tag,
 } from '@/lib/taxonomy';
+import { normalise } from '@/lib/search';
 import type { Movie } from '@/types/movie';
 
 /** Community ids are `community-` plus the Firestore document id, forever. */
@@ -56,6 +57,15 @@ export const SUBMISSION_LIMITS = {
 
 /** The furthest ahead a year may be: films are announced before they screen. */
 export const YEAR_LOOKAHEAD = 1;
+
+/**
+ * How many years apart two films may be and still be the same film.
+ *
+ * It lives here rather than in submission.ts, which is where it is also
+ * used, because merging needs it too and submission.ts already imports from
+ * this file — the other direction would be a cycle.
+ */
+export const DUPLICATE_YEAR_SLACK = 1;
 
 const isPlainObject = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -450,11 +460,69 @@ export async function submitCommunityMovie(
   }
 }
 
-/** Core first, then community, with any id collision resolved to core. */
+/**
+ * Is this community film one the core corpus already has?
+ *
+ * Same normalised title, within a year either way, and a director that
+ * either agrees or was never given. The year slack is the same one the
+ * submission form warns on: a festival premiere against a general release is
+ * the commonest disagreement about a film, and two entries for one film is
+ * worse than one entry with an arguable year.
+ *
+ * A director that is present and different is enough to keep both. Films do
+ * share a title and a year — remakes especially — and the director is the
+ * one field that tells them apart. A missing director does not count as
+ * disagreement, because "Not sure" is a thing a submitter is allowed to say.
+ *
+ * The comparison is on the whole normalised string, so a submitter who named
+ * one of two co-directors does not match. That is the cautious way round:
+ * failing to hide a duplicate shows one film twice, which is untidy, while
+ * hiding the wrong film loses it entirely.
+ */
+function isSameFilm(core: Movie, community: Movie): boolean {
+  if (normalise(core.title) !== normalise(community.title)) return false;
+  if (Math.abs(core.year - community.year) > DUPLICATE_YEAR_SLACK) return false;
+  if (!community.director) return true;
+  if (!core.director) return false;
+  return normalise(core.director) === normalise(community.director);
+}
+
+export interface MergeResult {
+  /** Core first, then the community films that survived. */
+  movies: Movie[];
+  /**
+   * Community ids that were hidden, each mapped to the core id standing in
+   * for it, so a saved pick can be moved across rather than dropped.
+   */
+  superseded: ReadonlyMap<string, string>;
+}
+
+/**
+ * Core first, then community: id collisions resolved to core, and a
+ * community film the core corpus already holds hidden behind it.
+ *
+ * Hiding rather than deleting matters. The community document is still
+ * there and still approved; it is only that showing a film twice, once with
+ * a "Community added" stamp, makes the site look wrong and splits the
+ * matcher's idf between two entries for one film.
+ */
 export function mergeCorpus(
   core: readonly Movie[],
   community: readonly Movie[],
-): Movie[] {
-  const seen = new Set(core.map((m) => m.id));
-  return [...core, ...community.filter((m) => !seen.has(m.id))];
+): MergeResult {
+  const seenIds = new Set(core.map((m) => m.id));
+  const superseded = new Map<string, string>();
+  const movies: Movie[] = [...core];
+
+  for (const entry of community) {
+    if (seenIds.has(entry.id)) continue;
+    const match = core.find((c) => isSameFilm(c, entry));
+    if (match) {
+      superseded.set(entry.id, match.id);
+      continue;
+    }
+    movies.push(entry);
+  }
+
+  return { movies, superseded };
 }
