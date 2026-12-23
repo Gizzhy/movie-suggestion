@@ -166,6 +166,34 @@
     "status": "approved"
   },
   {
+    "id": "awaara-1951",
+    "title": "Awaara",
+    "year": 1951,
+    "director": "Raj Kapoor",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "crime",
+      "musical"
+    ],
+    "tags": [
+      "class-divide",
+      "poverty",
+      "parent-child",
+      "courtroom",
+      "justice-system",
+      "forbidden-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "singin-in-the-rain-1952",
     "title": "Singin' in the Rain",
     "year": 1952,
@@ -303,6 +331,34 @@
     "status": "approved"
   },
   {
+    "id": "pyaasa-1957",
+    "title": "Pyaasa",
+    "year": 1957,
+    "director": "Guru Dutt",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "musical",
+      "romance"
+    ],
+    "tags": [
+      "melancholy",
+      "poverty",
+      "class-divide",
+      "show-business",
+      "loneliness",
+      "satirical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "some-like-it-hot-1959",
     "title": "Some Like It Hot",
     "year": 1959,
@@ -388,6 +444,60 @@
     "status": "approved"
   },
   {
+    "id": "guide-1965",
+    "title": "Guide",
+    "year": 1965,
+    "director": "Vijay Anand",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "musical"
+    ],
+    "tags": [
+      "self-discovery",
+      "faith-and-doubt",
+      "forbidden-love",
+      "redemption",
+      "melancholy",
+      "second-chances"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "anand-1971",
+    "title": "Anand",
+    "year": 1971,
+    "director": "Hrishikesh Mukherjee",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "grief",
+      "hospital",
+      "tender",
+      "melancholy",
+      "hopeful",
+      "loyalty-tested"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-godfather-1972",
     "title": "The Godfather",
     "year": 1972,
@@ -411,6 +521,34 @@
       "violent",
       "epic-scale",
       "family-secrets",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "zanjeer-1973",
+    "title": "Zanjeer",
+    "year": 1973,
+    "director": "Prakash Mehra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "corruption",
+      "gang-life",
+      "justice-system",
+      "violent",
       "big-city"
     ],
     "source": "core",
@@ -614,6 +752,34 @@
     "status": "approved"
   },
   {
+    "id": "amar-akbar-anthony-1977",
+    "title": "Amar Akbar Anthony",
+    "year": 1977,
+    "director": "Manmohan Desai",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "sibling-bond",
+      "family-secrets",
+      "secret-identity",
+      "feel-good",
+      "faith-and-doubt",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "star-wars-1977",
     "title": "Star Wars",
     "year": 1977,
@@ -636,6 +802,33 @@
       "coming-of-age",
       "feel-good",
       "rags-to-riches"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "don-1978",
+    "title": "Don",
+    "year": 1978,
+    "director": "Chandra Barot",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "tags": [
+      "secret-identity",
+      "undercover",
+      "gang-life",
+      "twist-ending",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -971,6 +1164,34 @@
     "status": "approved"
   },
   {
+    "id": "mr-india-1987",
+    "title": "Mr. India",
+    "year": 1987,
+    "director": "Shekhar Kapur",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "family"
+    ],
+    "tags": [
+      "secret-identity",
+      "found-family",
+      "whimsical",
+      "power-and-greed",
+      "feel-good",
+      "science-and-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "nayakan-1987",
     "title": "Nayakan",
     "year": 1987,
@@ -1055,6 +1276,34 @@
     "status": "approved"
   },
   {
+    "id": "qayamat-se-qayamat-tak-1988",
+    "title": "Qayamat Se Qayamat Tak",
+    "year": 1988,
+    "director": "Mansoor Khan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "forbidden-love",
+      "first-love",
+      "generational-conflict",
+      "village-life",
+      "melancholy",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "dead-poets-society-1989",
     "title": "Dead Poets Society",
     "year": 1989,
@@ -1076,6 +1325,33 @@
       "tender",
       "melancholy",
       "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "maine-pyar-kiya-1989",
+    "title": "Maine Pyar Kiya",
+    "year": 1989,
+    "director": "Sooraj Barjatya",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "first-love",
+      "class-divide",
+      "generational-conflict",
+      "feel-good",
+      "tender"
     ],
     "source": "core",
     "status": "approved"
@@ -1398,6 +1674,34 @@
     "status": "approved"
   },
   {
+    "id": "hum-aapke-hain-koun-1994",
+    "title": "Hum Aapke Hain Koun..!",
+    "year": 1994,
+    "director": "Sooraj Barjatya",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "wedding-chaos",
+      "sibling-bond",
+      "feel-good",
+      "tradition-vs-modernity",
+      "sacrifice",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "pulp-fiction-1994",
     "title": "Pulp Fiction",
     "year": 1994,
@@ -1590,6 +1894,33 @@
       "justice-system",
       "tense",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rangeela-1995",
+    "title": "Rangeela",
+    "year": 1995,
+    "director": "Ram Gopal Varma",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "musical"
+    ],
+    "tags": [
+      "show-business",
+      "love-triangle",
+      "rags-to-riches",
+      "big-city",
+      "feel-good"
     ],
     "source": "core",
     "status": "approved"
@@ -1789,6 +2120,33 @@
     "status": "approved"
   },
   {
+    "id": "dil-to-pagal-hai-1997",
+    "title": "Dil To Pagal Hai",
+    "year": 1997,
+    "director": "Yash Chopra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "musical",
+      "drama"
+    ],
+    "tags": [
+      "love-triangle",
+      "show-business",
+      "first-love",
+      "feel-good",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "good-will-hunting-1997",
     "title": "Good Will Hunting",
     "year": 1997,
@@ -1839,6 +2197,34 @@
       "tender",
       "tense",
       "at-sea"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kuch-kuch-hota-hai-1998",
+    "title": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "director": "Karan Johar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "love-triangle",
+      "school-life",
+      "second-chances",
+      "first-love",
+      "parent-child",
+      "feel-good"
     ],
     "source": "core",
     "status": "approved"
@@ -1980,6 +2366,34 @@
       "loneliness",
       "violent",
       "obsession"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "hum-dil-de-chuke-sanam-1999",
+    "title": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "director": "Sanjay Leela Bhansali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "love-triangle",
+      "marriage-under-strain",
+      "forbidden-love",
+      "sacrifice",
+      "tradition-vs-modernity",
+      "road-trip"
     ],
     "source": "core",
     "status": "approved"
@@ -2213,6 +2627,61 @@
     "status": "approved"
   },
   {
+    "id": "joint-security-area-2000",
+    "title": "Joint Security Area",
+    "year": 2000,
+    "director": "Park Chan-wook",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "thriller",
+      "drama",
+      "mystery"
+    ],
+    "tags": [
+      "war-zone",
+      "detective-investigation",
+      "loyalty-tested",
+      "bleak",
+      "twist-ending",
+      "war-and-its-cost"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kaho-naa-pyaar-hai-2000",
+    "title": "Kaho Naa... Pyaar Hai",
+    "year": 2000,
+    "director": "Rakesh Roshan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "action",
+      "musical"
+    ],
+    "tags": [
+      "first-love",
+      "secret-identity",
+      "revenge",
+      "class-divide",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "memento-2000",
     "title": "Memento",
     "year": 2000,
@@ -2350,6 +2819,32 @@
       "rivalry",
       "tradition-vs-modernity",
       "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "my-sassy-girl-2001",
+    "title": "My Sassy Girl",
+    "year": 2001,
+    "director": "Kwak Jae-yong",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "first-love",
+      "grief",
+      "feel-good",
+      "tender",
+      "second-chances"
     ],
     "source": "core",
     "status": "approved"
@@ -2526,6 +3021,34 @@
     "status": "approved"
   },
   {
+    "id": "devdas-2002",
+    "title": "Devdas",
+    "year": 2002,
+    "director": "Sanjay Leela Bhansali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "forbidden-love",
+      "class-divide",
+      "bleak",
+      "melancholy",
+      "epic-scale",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "infernal-affairs-2002",
     "title": "Infernal Affairs",
     "year": 2002,
@@ -2583,6 +3106,34 @@
     "status": "approved"
   },
   {
+    "id": "a-tale-of-two-sisters-2003",
+    "title": "A Tale of Two Sisters",
+    "year": 2003,
+    "director": "Kim Jee-woon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "horror",
+      "mystery",
+      "drama"
+    ],
+    "tags": [
+      "family-secrets",
+      "sibling-bond",
+      "twist-ending",
+      "ghost-story",
+      "mental-health",
+      "slow-burn"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "finding-nemo-2003",
     "title": "Finding Nemo",
     "year": 2003,
@@ -2605,6 +3156,64 @@
       "missing-person",
       "feel-good",
       "whimsical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kal-ho-naa-ho-2003",
+    "title": "Kal Ho Naa Ho",
+    "year": 2003,
+    "director": "Nikkhil Advani",
+    "countries": [
+      "IN",
+      "US"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "love-triangle",
+      "immigrant-experience",
+      "grief",
+      "sacrifice",
+      "big-city",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "koi-mil-gaya-2003",
+    "title": "Koi... Mil Gaya",
+    "year": 2003,
+    "director": "Rakesh Roshan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "sci-fi",
+      "family",
+      "drama"
+    ],
+    "tags": [
+      "found-family",
+      "science-and-discovery",
+      "whimsical",
+      "tender",
+      "space",
+      "feel-good"
     ],
     "source": "core",
     "status": "approved"
@@ -2867,6 +3476,62 @@
     "status": "approved"
   },
   {
+    "id": "veer-zaara-2004",
+    "title": "Veer-Zaara",
+    "year": 2004,
+    "director": "Yash Chopra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "musical"
+    ],
+    "tags": [
+      "forbidden-love",
+      "sacrifice",
+      "courtroom",
+      "justice-system",
+      "epic-scale",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "black-2005",
+    "title": "Black",
+    "year": 2005,
+    "director": "Sanjay Leela Bhansali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "mental-health",
+      "school-life",
+      "tender",
+      "melancholy",
+      "second-chances",
+      "sacrifice"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "brokeback-mountain-2005",
     "title": "Brokeback Mountain",
     "year": 2005,
@@ -2920,6 +3585,33 @@
       "violent",
       "coming-of-age",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "lage-raho-munna-bhai-2006",
+    "title": "Lage Raho Munna Bhai",
+    "year": 2006,
+    "director": "Rajkumar Hirani",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "satirical",
+      "gang-life",
+      "redemption",
+      "feel-good",
+      "faith-and-doubt",
+      "second-chances"
     ],
     "source": "core",
     "status": "approved"
@@ -3014,6 +3706,34 @@
     "status": "approved"
   },
   {
+    "id": "rang-de-basanti-2006",
+    "title": "Rang De Basanti",
+    "year": 2006,
+    "director": "Rakeysh Omprakash Mehra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "political-intrigue",
+      "corruption",
+      "ensemble-cast",
+      "coming-of-age",
+      "sacrifice",
+      "justice-system"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-departed-2006",
     "title": "The Departed",
     "year": 2006,
@@ -3065,6 +3785,34 @@
       "self-discovery",
       "rivalry",
       "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-host-2006",
+    "title": "The Host",
+    "year": 2006,
+    "director": "Bong Joon-ho",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "horror",
+      "sci-fi",
+      "drama"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "parent-child",
+      "satirical",
+      "corruption",
+      "survival",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -3122,6 +3870,59 @@
       "non-linear",
       "show-business",
       "science-and-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "chak-de-india-2007",
+    "title": "Chak De! India",
+    "year": 2007,
+    "director": "Shimit Amin",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "sports-underdog",
+      "redemption",
+      "ensemble-cast",
+      "female-friendship",
+      "second-chances",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jab-we-met-2007",
+    "title": "Jab We Met",
+    "year": 2007,
+    "director": "Imtiaz Ali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "road-trip",
+      "second-chances",
+      "self-discovery",
+      "feel-good",
+      "first-love"
     ],
     "source": "core",
     "status": "approved"
@@ -3293,6 +4094,34 @@
     "status": "approved"
   },
   {
+    "id": "ghajini-2008",
+    "title": "Ghajini",
+    "year": 2008,
+    "director": "A. R. Murugadoss",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "non-linear",
+      "grief",
+      "violent",
+      "big-city",
+      "obsession"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "man-on-wire-2008",
     "title": "Man on Wire",
     "year": 2008,
@@ -3346,6 +4175,33 @@
       "first-love",
       "sibling-bond",
       "gang-life",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-chaser-2008",
+    "title": "The Chaser",
+    "year": 2008,
+    "director": "Na Hong-jin",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "thriller",
+      "crime"
+    ],
+    "tags": [
+      "serial-killer",
+      "detective-investigation",
+      "tense",
+      "violent",
+      "bleak",
       "big-city"
     ],
     "source": "core",
@@ -3412,6 +4268,62 @@
     "status": "approved"
   },
   {
+    "id": "dev-d-2009",
+    "title": "Dev.D",
+    "year": 2009,
+    "director": "Anurag Kashyap",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "musical"
+    ],
+    "tags": [
+      "obsession",
+      "bleak",
+      "self-discovery",
+      "forbidden-love",
+      "big-city",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mother-2009",
+    "title": "Mother",
+    "year": 2009,
+    "director": "Bong Joon-ho",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "thriller",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "murder-mystery",
+      "detective-investigation",
+      "small-town-life",
+      "bleak",
+      "twist-ending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-figurine-2009",
     "title": "The Figurine",
     "year": 2009,
@@ -3467,6 +4379,62 @@
       "parent-child",
       "whimsical",
       "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dabangg-2010",
+    "title": "Dabangg",
+    "year": 2010,
+    "director": "Abhinav Kashyap",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "crime"
+    ],
+    "tags": [
+      "corruption",
+      "gang-life",
+      "sibling-bond",
+      "small-town-life",
+      "feel-good",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "i-saw-the-devil-2010",
+    "title": "I Saw the Devil",
+    "year": 2010,
+    "director": "Kim Jee-woon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "thriller",
+      "horror",
+      "crime"
+    ],
+    "tags": [
+      "revenge",
+      "serial-killer",
+      "violent",
+      "bleak",
+      "obsession",
+      "grief"
     ],
     "source": "core",
     "status": "approved"
@@ -3532,6 +4500,34 @@
     "status": "approved"
   },
   {
+    "id": "my-name-is-khan-2010",
+    "title": "My Name Is Khan",
+    "year": 2010,
+    "director": "Karan Johar",
+    "countries": [
+      "IN",
+      "US"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "immigrant-experience",
+      "mental-health",
+      "faith-and-doubt",
+      "road-trip",
+      "grief",
+      "justice-system"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "tango-with-me-2010",
     "title": "Tango with Me",
     "year": 2010,
@@ -3583,6 +4579,34 @@
       "hopeful",
       "tender",
       "royal-court"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-man-from-nowhere-2010",
+    "title": "The Man from Nowhere",
+    "year": 2010,
+    "director": "Lee Jeong-beom",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "tags": [
+      "gang-life",
+      "kidnapping",
+      "revenge",
+      "violent",
+      "found-family",
+      "redemption"
     ],
     "source": "core",
     "status": "approved"
@@ -3697,6 +4721,60 @@
     "status": "approved"
   },
   {
+    "id": "rockstar-2011",
+    "title": "Rockstar",
+    "year": 2011,
+    "director": "Imtiaz Ali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "drama",
+      "musical",
+      "romance"
+    ],
+    "tags": [
+      "show-business",
+      "forbidden-love",
+      "obsession",
+      "melancholy",
+      "self-discovery",
+      "non-linear"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "silenced-2011",
+    "title": "Silenced",
+    "year": 2011,
+    "director": "Hwang Dong-hyuk",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "justice-system",
+      "school-life",
+      "corruption",
+      "bleak",
+      "courtroom"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "zindagi-na-milegi-dobara-2011",
     "title": "Zindagi Na Milegi Dobara",
     "year": 2011,
@@ -3720,6 +4798,34 @@
       "feel-good",
       "second-chances",
       "parent-child",
+      "first-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "barfi-2012",
+    "title": "Barfi!",
+    "year": 2012,
+    "director": "Anurag Basu",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "tender",
+      "love-triangle",
+      "whimsical",
+      "non-linear",
+      "mental-health",
       "first-love"
     ],
     "source": "core",
@@ -3809,6 +4915,34 @@
     "status": "approved"
   },
   {
+    "id": "masquerade-2012",
+    "title": "Masquerade",
+    "year": 2012,
+    "director": "Choo Chang-min",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "historical",
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "royal-court",
+      "secret-identity",
+      "political-intrigue",
+      "power-and-greed",
+      "infiltration",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "phone-swap-2012",
     "title": "Phone Swap",
     "year": 2012,
@@ -3861,6 +4995,61 @@
       "detective-investigation",
       "melancholy",
       "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "vicky-donor-2012",
+    "title": "Vicky Donor",
+    "year": 2012,
+    "director": "Shoojit Sircar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "marriage-under-strain",
+      "darkly-funny",
+      "tradition-vs-modernity",
+      "family-secrets",
+      "feel-good",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "bhaag-milkha-bhaag-2013",
+    "title": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "director": "Rakeysh Omprakash Mehra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "sports-underdog",
+      "war-and-its-cost",
+      "epic-scale",
+      "redemption",
+      "grief"
     ],
     "source": "core",
     "status": "approved"
@@ -3984,6 +5173,62 @@
     "status": "approved"
   },
   {
+    "id": "snowpiercer-2013",
+    "title": "Snowpiercer",
+    "year": 2013,
+    "director": "Bong Joon-ho",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "en",
+      "ko"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "dystopia",
+      "class-divide",
+      "single-location",
+      "violent",
+      "survival",
+      "twist-ending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-attorney-2013",
+    "title": "The Attorney",
+    "year": 2013,
+    "director": "Yang Woo-suk",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "courtroom",
+      "justice-system",
+      "based-on-true-story",
+      "political-intrigue",
+      "corruption",
+      "redemption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-lunchbox-2013",
     "title": "The Lunchbox",
     "year": 2013,
@@ -4010,6 +5255,34 @@
       "tender",
       "workplace",
       "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "yeh-jawaani-hai-deewani-2013",
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "director": "Ayan Mukerji",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "self-discovery",
+      "first-love",
+      "wedding-chaos",
+      "road-trip",
+      "feel-good",
+      "second-chances"
     ],
     "source": "core",
     "status": "approved"
@@ -4166,6 +5439,61 @@
     "status": "approved"
   },
   {
+    "id": "ode-to-my-father-2014",
+    "title": "Ode to My Father",
+    "year": 2014,
+    "director": "Yoon Je-kyoon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "war-and-its-cost",
+      "epic-scale",
+      "sacrifice",
+      "parent-child",
+      "non-linear",
+      "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pk-2014",
+    "title": "PK",
+    "year": 2014,
+    "director": "Rajkumar Hirani",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "sci-fi"
+    ],
+    "tags": [
+      "satirical",
+      "faith-and-doubt",
+      "fish-out-of-water",
+      "feel-good",
+      "tradition-vs-modernity",
+      "space"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "whiplash-2014",
     "title": "Whiplash",
     "year": 2014,
@@ -4196,6 +5524,34 @@
     "status": "approved"
   },
   {
+    "id": "assassination-2015",
+    "title": "Assassination",
+    "year": 2015,
+    "director": "Choi Dong-hoon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "action",
+      "historical",
+      "thriller"
+    ],
+    "tags": [
+      "political-intrigue",
+      "undercover",
+      "secret-identity",
+      "war-and-its-cost",
+      "ensemble-cast",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "baahubali-the-beginning-2015",
     "title": "Baahubali: The Beginning",
     "year": 2015,
@@ -4221,6 +5577,90 @@
       "secret-identity",
       "parent-child",
       "royal-court"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "bajirao-mastani-2015",
+    "title": "Bajirao Mastani",
+    "year": 2015,
+    "director": "Sanjay Leela Bhansali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "historical",
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "royal-court",
+      "forbidden-love",
+      "epic-scale",
+      "love-triangle",
+      "sacrifice",
+      "war-and-its-cost"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "bajrangi-bhaijaan-2015",
+    "title": "Bajrangi Bhaijaan",
+    "year": 2015,
+    "director": "Kabir Khan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "genres": [
+      "drama",
+      "adventure"
+    ],
+    "tags": [
+      "road-trip",
+      "faith-and-doubt",
+      "found-family",
+      "tender",
+      "political-intrigue",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "drishyam-2015",
+    "title": "Drishyam",
+    "year": 2015,
+    "director": "Nishikant Kamat",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "thriller",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "detective-investigation",
+      "family-secrets",
+      "twist-ending",
+      "justice-system",
+      "small-town-life",
+      "tense"
     ],
     "source": "core",
     "status": "approved"
@@ -4365,6 +5805,33 @@
       "poverty",
       "tender",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "piku-2015",
+    "title": "Piku",
+    "year": 2015,
+    "director": "Shoojit Sircar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "parent-child",
+      "road-trip",
+      "generational-conflict",
+      "tender",
+      "big-city",
+      "darkly-funny"
     ],
     "source": "core",
     "status": "approved"
@@ -4600,6 +6067,34 @@
     "status": "approved"
   },
   {
+    "id": "dear-zindagi-2016",
+    "title": "Dear Zindagi",
+    "year": 2016,
+    "director": "Gauri Shinde",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "mental-health",
+      "self-discovery",
+      "parent-child",
+      "tender",
+      "second-chances",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "green-white-green-2016",
     "title": "Green White Green",
     "year": 2016,
@@ -4684,6 +6179,35 @@
     "status": "approved"
   },
   {
+    "id": "neerja-2016",
+    "title": "Neerja",
+    "year": 2016,
+    "director": "Ram Madhvani",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "sacrifice",
+      "tense",
+      "single-location",
+      "survival",
+      "motherhood"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "pink-2016",
     "title": "Pink",
     "year": 2016,
@@ -4706,6 +6230,35 @@
       "tense",
       "class-divide",
       "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-age-of-shadows-2016",
+    "title": "The Age of Shadows",
+    "year": 2016,
+    "director": "Kim Jee-woon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko",
+      "ja"
+    ],
+    "genres": [
+      "thriller",
+      "historical",
+      "action"
+    ],
+    "tags": [
+      "undercover",
+      "infiltration",
+      "political-intrigue",
+      "loyalty-tested",
+      "tense",
+      "war-and-its-cost"
     ],
     "source": "core",
     "status": "approved"
@@ -4885,6 +6438,34 @@
     "status": "approved"
   },
   {
+    "id": "a-taxi-driver-2017",
+    "title": "A Taxi Driver",
+    "year": 2017,
+    "director": "Jang Hoon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "political-intrigue",
+      "road-trip",
+      "sacrifice",
+      "war-and-its-cost",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "baahubali-2-the-conclusion-2017",
     "title": "Baahubali 2: The Conclusion",
     "year": 2017,
@@ -5000,6 +6581,33 @@
     "status": "approved"
   },
   {
+    "id": "newton-2017",
+    "title": "Newton",
+    "year": 2017,
+    "director": "Amit V. Masurkar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "satirical",
+      "corruption",
+      "village-life",
+      "darkly-funny",
+      "political-intrigue",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-wedding-party-2-destination-dubai-2017",
     "title": "The Wedding Party 2: Destination Dubai",
     "year": 2017,
@@ -5080,6 +6688,33 @@
       "secret-identity",
       "tense",
       "con-artists"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "badhaai-ho-2018",
+    "title": "Badhaai Ho",
+    "year": 2018,
+    "director": "Amit Ravindernath Sharma",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "motherhood",
+      "generational-conflict",
+      "darkly-funny",
+      "feel-good",
+      "tradition-vs-modernity",
+      "family-secrets"
     ],
     "source": "core",
     "status": "approved"
@@ -5370,6 +7005,34 @@
     "status": "approved"
   },
   {
+    "id": "tumbbad-2018",
+    "title": "Tumbbad",
+    "year": 2018,
+    "director": "Rahi Anil Barve",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "horror",
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "supernatural-world",
+      "power-and-greed",
+      "parent-child",
+      "village-life",
+      "bleak",
+      "epic-scale"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "up-north-2018",
     "title": "Up North",
     "year": 2018,
@@ -5483,6 +7146,34 @@
       "redemption",
       "tense",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "extreme-job-2019",
+    "title": "Extreme Job",
+    "year": 2019,
+    "director": "Lee Byeong-heon",
+    "countries": [
+      "KR"
+    ],
+    "industry": "korean",
+    "languages": [
+      "ko"
+    ],
+    "genres": [
+      "comedy",
+      "action",
+      "crime"
+    ],
+    "tags": [
+      "undercover",
+      "darkly-funny",
+      "ensemble-cast",
+      "feel-good",
+      "workplace",
+      "gang-life"
     ],
     "source": "core",
     "status": "approved"
@@ -5743,6 +7434,35 @@
       "big-city",
       "ensemble-cast",
       "satirical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "uri-the-surgical-strike-2019",
+    "title": "Uri: The Surgical Strike",
+    "year": 2019,
+    "director": "Aditya Dhar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "action",
+      "war",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "war-zone",
+      "revenge",
+      "ensemble-cast",
+      "political-intrigue",
+      "tense"
     ],
     "source": "core",
     "status": "approved"
@@ -6118,6 +7838,63 @@
     "status": "approved"
   },
   {
+    "id": "sardar-udham-2021",
+    "title": "Sardar Udham",
+    "year": 2021,
+    "director": "Shoojit Sircar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "historical",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "revenge",
+      "political-intrigue",
+      "non-linear",
+      "bleak",
+      "war-and-its-cost"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "shershaah-2021",
+    "title": "Shershaah",
+    "year": 2021,
+    "director": "Vishnuvardhan",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "biography",
+      "war",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "war-zone",
+      "sacrifice",
+      "war-and-its-cost",
+      "forbidden-love",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "swallow-2021",
     "title": "Swallow",
     "year": 2021,
@@ -6295,6 +8072,34 @@
     "status": "approved"
   },
   {
+    "id": "gangubai-kathiawadi-2022",
+    "title": "Gangubai Kathiawadi",
+    "year": 2022,
+    "director": "Sanjay Leela Bhansali",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "biography",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "rags-to-riches",
+      "power-and-greed",
+      "big-city",
+      "justice-system",
+      "female-friendship"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "ijakumo-2022",
     "title": "Ijakumo",
     "year": 2022,
@@ -6383,6 +8188,33 @@
     "status": "approved"
   },
   {
+    "id": "12th-fail-2023",
+    "title": "12th Fail",
+    "year": 2023,
+    "director": "Vidhu Vinod Chopra",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "poverty",
+      "sports-underdog",
+      "hopeful",
+      "village-vs-city",
+      "second-chances"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "a-tribe-called-judah-2023",
     "title": "A Tribe Called Judah",
     "year": 2023,
@@ -6461,6 +8293,34 @@
       "escape-plan",
       "tradition-vs-modernity",
       "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "animal-2023",
+    "title": "Animal",
+    "year": 2023,
+    "director": "Sandeep Reddy Vanga",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "parent-child",
+      "violent",
+      "revenge",
+      "power-and-greed",
+      "bleak",
+      "obsession"
     ],
     "source": "core",
     "status": "approved"
@@ -6610,6 +8470,34 @@
     "status": "approved"
   },
   {
+    "id": "jawan-2023",
+    "title": "Jawan",
+    "year": 2023,
+    "director": "Atlee",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "corruption",
+      "secret-identity",
+      "parent-child",
+      "justice-system",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "malaika-2023",
     "title": "Malaika",
     "year": 2023,
@@ -6721,6 +8609,33 @@
       "rivalry",
       "bleak",
       "science-and-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pathaan-2023",
+    "title": "Pathaan",
+    "year": 2023,
+    "director": "Siddharth Anand",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "undercover",
+      "political-intrigue",
+      "revenge",
+      "epic-scale",
+      "violent",
+      "secret-identity"
     ],
     "source": "core",
     "status": "approved"
