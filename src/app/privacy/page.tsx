@@ -14,6 +14,7 @@ import { STORAGE_KEY } from '@/lib/storage';
 export const metadata: Metadata = {
   title: 'Privacy',
   description: `What ${SITE_NAME} stores, what it sends, and what it does not do.`,
+  alternates: { canonical: '/privacy/' },
 };
 
 /**

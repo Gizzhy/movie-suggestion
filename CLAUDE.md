@@ -59,7 +59,15 @@ they like, and get suggestions back.
   pool and checks the total against `benchmark-baseline.json`. Run with
   `npm run benchmark`, `-- --save` to re-baseline, `-- --sweep` for the genre
   weights.
-- `src/app/preview/page.tsx` — the design system on one page.
+- `src/app/preview/page.dev.tsx` — the design system on one page. The
+  `.dev.tsx` is load-bearing: `pageExtensions` in next.config.mjs counts
+  it as a page in `next dev` and not in `next build`, so the route simply
+  does not exist in production. Typecheck and lint still cover it.
+- `src/app/not-found.tsx` — the 404, which a static export writes to
+  `out/404.html`.
+- `src/app/icon.svg`, `apple-icon.png`, `favicon.ico`,
+  `opengraph-image.png` — picked up by Next from their filenames.
+  `scripts/make-images.mjs` renders the three raster ones.
 - `src/lib/site.ts` — the site's own facts: name, URL, host, contact, and
   the impressum details, with the unfilled ones marked `PENDING`.
 - `src/app/impressum/page.tsx`, `src/app/privacy/page.tsx` — the legal
@@ -293,6 +301,39 @@ they like, and get suggestions back.
   tags alone could not tell a physics film from a sentimental drama that
   happened to share `grief` and `hopeful` — that is why the setting and premise
   group exists.
+
+## Launch
+
+- The site is **Movies Suggestion**, at movie-suggestionss.netlify.app. The
+  name, the URL, the host and the contact address are all in
+  `src/lib/site.ts`; nothing hard-codes them.
+- Page titles come from the root layout's `title.template`, so a page sets
+  only its own half. The home page uses `title.absolute`, or it would read
+  "Movies Suggestion · Movies Suggestion".
+- **`alternates.canonical` belongs on a page, never on the layout.** Metadata
+  merges down the tree, so one canonical in the layout puts
+  `rel="canonical" href="/"` on the privacy page too and tells a crawler it
+  is a duplicate of the home page. Each page states its own, with the
+  trailing slash `trailingSlash: true` produces.
+- `/preview` is not in production. It is a tool for judging the design
+  system, not part of the site, and it is excluded by not being a page rather
+  than by being hidden — there is nothing to find by guessing the URL.
+- The share image and the raster icons are generated and committed, by
+  `node scripts/make-images.mjs`. They have to be: `output: 'export'` has no
+  runtime to draw them at. The script renders them in a real browser with the
+  real woff2 files out of `out/`, found by parsing the built CSS, so the card
+  is set in Bebas Neue and Inter rather than in something that looks close.
+  Playwright is installed for as long as that takes and removed after, like
+  every other browser check here.
+- Two traps in that script, both of which produce a plausible-looking wrong
+  file rather than an error: a page handed to the browser with `setContent`
+  has no origin and cannot fetch a font, so the card comes out set in Times;
+  and Next parses `favicon.ico` at build time and rejects an embedded PNG
+  that is not RGBA, so the 32px shot has to be taken with
+  `omitBackground: true`. The script asserts every font loaded before it
+  takes the picture.
+- Re-run `node scripts/make-images.mjs` after changing `icon.svg`, a shell
+  colour, or either typeface.
 
 ## Legal pages
 

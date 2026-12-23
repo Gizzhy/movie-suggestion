@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Movies Suggestion">
+  <!--
+    The projector, not a film reel.
+
+    The site is "a cinema just as the lights go down", so the mark is the beam
+    rather than the strip: a lens on the left and light fanning out to the
+    right. It has to survive 16px in a tab, which is why it is two shapes and
+    no detail — a sprocket-holed film strip turns to mush at that size and
+    every other site uses one anyway.
+
+    Amber is the marquee accent (--shell-amber) on the shell's near-black
+    (--shell-base). Both are checked by `npm run contrast`.
+  -->
+  <rect width="64" height="64" rx="14" fill="#14110f"/>
+  <!-- The beam, widening and fading as it crosses the room. -->
+  <path d="M20 32 L54 12 V52 Z" fill="#ffb22e" opacity="0.55"/>
+  <path d="M20 32 L54 20 V44 Z" fill="#ffb22e"/>
+  <!-- The lens. -->
+  <circle cx="16" cy="32" r="7" fill="#ffb22e"/>
+</svg>

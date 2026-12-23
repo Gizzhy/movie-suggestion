@@ -13,6 +13,9 @@ import {
 export const metadata: Metadata = {
   title: 'Impressum',
   description: `Who runs ${SITE_NAME}, and how to reach them.`,
+  alternates: { canonical: '/impressum/' },
+  // Nothing here is worth a search result, and an address in one is worse
+  // than useless. Still followed, so the links out are not orphaned.
   robots: { index: false, follow: true },
 };
 

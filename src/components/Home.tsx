@@ -41,6 +41,7 @@ import {
   type Tag,
 } from '@/lib/taxonomy';
 import type { Movie } from '@/types/movie';
+import { SITE_NAME } from '@/lib/site';
 
 /**
  * The core corpus is enough to run on. Community movies are merged in when
@@ -252,7 +253,7 @@ export default function Home() {
         {/* The page's h1. It reads small because the search question below is
             the thing to act on, but the outline still needs a top level. */}
         <h1 className="font-body text-[11px] font-medium uppercase tracking-[0.28em] text-amber-marquee">
-          Movie suggestions
+          {SITE_NAME}
         </h1>
         <p className="mt-3 max-w-xl font-body text-base leading-relaxed text-cream-muted">
           Tell us a few films you have seen, or just the kinds of film you like.
