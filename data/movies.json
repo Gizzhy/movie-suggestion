@@ -1735,6 +1735,33 @@
     "status": "approved"
   },
   {
+    "id": "violated-1996",
+    "title": "Violated",
+    "year": 1996,
+    "director": "Amaka Igwe",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "class-divide",
+      "marriage-under-strain",
+      "forbidden-love",
+      "family-secrets",
+      "tender",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "children-of-heaven-1997",
     "title": "Children of Heaven",
     "year": 1997,
@@ -3505,6 +3532,32 @@
     "status": "approved"
   },
   {
+    "id": "tango-with-me-2010",
+    "title": "Tango with Me",
+    "year": 2010,
+    "director": "Mahmood Ali-Balogun",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "marriage-under-strain",
+      "grief",
+      "faith-and-doubt",
+      "tender",
+      "second-chances",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-kings-speech-2010",
     "title": "The King's Speech",
     "year": 2010,
@@ -3730,6 +3783,59 @@
     "status": "approved"
   },
   {
+    "id": "last-flight-to-abuja-2012",
+    "title": "Last Flight to Abuja",
+    "year": 2012,
+    "director": "Obi Emelonye",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "survival",
+      "tense",
+      "ensemble-cast",
+      "based-on-true-story",
+      "non-linear"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "phone-swap-2012",
+    "title": "Phone Swap",
+    "year": 2012,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "class-divide",
+      "feel-good",
+      "village-vs-city",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "searching-for-sugar-man-2012",
     "title": "Searching for Sugar Man",
     "year": 2012,
@@ -3904,6 +4010,33 @@
       "tender",
       "workplace",
       "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "30-days-in-atlanta-2014",
+    "title": "30 Days in Atlanta",
+    "year": 2014,
+    "director": "Robert Peters",
+    "countries": [
+      "NG",
+      "US"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "feel-good",
+      "immigrant-experience",
+      "first-love",
+      "road-trip"
     ],
     "source": "core",
     "status": "approved"
@@ -4150,6 +4283,34 @@
     "status": "approved"
   },
   {
+    "id": "gbomo-gbomo-express-2015",
+    "title": "Gbomo Gbomo Express",
+    "year": 2015,
+    "director": "Walter Taylaur",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "comedy"
+    ],
+    "tags": [
+      "kidnapping",
+      "darkly-funny",
+      "gang-life",
+      "big-city",
+      "tense",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "mad-max-fury-road-2015",
     "title": "Mad Max: Fury Road",
     "year": 2015,
@@ -4351,6 +4512,33 @@
     "status": "approved"
   },
   {
+    "id": "a-trip-to-jamaica-2016",
+    "title": "A Trip to Jamaica",
+    "year": 2016,
+    "director": "Robert Peters",
+    "countries": [
+      "NG",
+      "US"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "feel-good",
+      "road-trip",
+      "first-love",
+      "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "arrival-2016",
     "title": "Arrival",
     "year": 2016,
@@ -4407,6 +4595,33 @@
       "rivalry",
       "workplace",
       "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "green-white-green-2016",
+    "title": "Green White Green",
+    "year": 2016,
+    "director": "Abba Makama",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "coming-of-age",
+      "satirical",
+      "identity",
+      "self-discovery",
+      "tradition-vs-modernity",
+      "whimsical"
     ],
     "source": "core",
     "status": "approved"
@@ -4491,6 +4706,33 @@
       "tense",
       "class-divide",
       "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-arbitration-2016",
+    "title": "The Arbitration",
+    "year": 2016,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "courtroom",
+      "justice-system",
+      "workplace",
+      "power-and-greed",
+      "ambiguous-ending",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -4616,6 +4858,33 @@
     "status": "approved"
   },
   {
+    "id": "10-days-in-sun-city-2017",
+    "title": "10 Days in Sun City",
+    "year": 2017,
+    "director": "Adze Ugah",
+    "countries": [
+      "NG",
+      "ZA"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "feel-good",
+      "road-trip",
+      "rags-to-riches",
+      "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "baahubali-2-the-conclusion-2017",
     "title": "Baahubali 2: The Conclusion",
     "year": 2017,
@@ -4670,6 +4939,34 @@
       "satirical",
       "violent",
       "isolation"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "hakkunde-2017",
+    "title": "Hakkunde",
+    "year": 2017,
+    "director": "Asurf Oluseyi",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ha"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "poverty",
+      "self-discovery",
+      "hopeful",
+      "village-vs-city",
+      "workplace",
+      "second-chances"
     ],
     "source": "core",
     "status": "approved"
@@ -4931,6 +5228,35 @@
     "status": "approved"
   },
   {
+    "id": "merry-men-the-real-yoruba-demons-2018",
+    "title": "Merry Men: The Real Yoruba Demons",
+    "year": 2018,
+    "director": "Toka McBaror",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "action",
+      "crime"
+    ],
+    "tags": [
+      "ensemble-cast",
+      "con-artists",
+      "corruption",
+      "feel-good",
+      "big-city",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "rafiki-2018",
     "title": "Rafiki",
     "year": 2018,
@@ -5016,6 +5342,62 @@
     "status": "approved"
   },
   {
+    "id": "sylvia-2018",
+    "title": "Sylvia",
+    "year": 2018,
+    "director": "Daniel Oriahi",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "obsession",
+      "forbidden-love",
+      "tense",
+      "marriage-under-strain",
+      "ambiguous-ending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "up-north-2018",
+    "title": "Up North",
+    "year": 2018,
+    "director": "Tope Oshin",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "ha"
+    ],
+    "genres": [
+      "drama",
+      "adventure"
+    ],
+    "tags": [
+      "coming-of-age",
+      "fish-out-of-water",
+      "parent-child",
+      "self-discovery",
+      "tradition-vs-modernity",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "article-15-2019",
     "title": "Article 15",
     "year": 2019,
@@ -5074,6 +5456,33 @@
       "melancholy",
       "at-sea",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "elevator-baby-2019",
+    "title": "Elevator Baby",
+    "year": 2019,
+    "director": "Akay Mason",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "class-divide",
+      "single-location",
+      "motherhood",
+      "redemption",
+      "tense",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -5164,6 +5573,34 @@
     "status": "approved"
   },
   {
+    "id": "mokalik-2019",
+    "title": "Mokalik",
+    "year": 2019,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "coming-of-age",
+      "class-divide",
+      "workplace",
+      "parent-child",
+      "quiet",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "oloture-2019",
     "title": "Òlòtūré",
     "year": 2019,
@@ -5226,6 +5663,35 @@
     "status": "approved"
   },
   {
+    "id": "sugar-rush-2019",
+    "title": "Sugar Rush",
+    "year": 2019,
+    "director": "Kayode Kasum",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "crime",
+      "action"
+    ],
+    "tags": [
+      "corruption",
+      "sibling-bond",
+      "darkly-funny",
+      "gang-life",
+      "big-city",
+      "escape-plan"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "super-deluxe-2019",
     "title": "Super Deluxe",
     "year": 2019,
@@ -5250,6 +5716,58 @@
       "ambiguous-ending",
       "tender",
       "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-bling-lagosians-2019",
+    "title": "The Bling Lagosians",
+    "year": 2019,
+    "director": "Bolanle Austen-Peters",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "class-divide",
+      "power-and-greed",
+      "family-secrets",
+      "big-city",
+      "ensemble-cast",
+      "satirical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "your-excellency-2019",
+    "title": "Your Excellency",
+    "year": 2019,
+    "director": "Funke Akindele",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tags": [
+      "satirical",
+      "corruption",
+      "power-and-greed",
+      "darkly-funny",
+      "rags-to-riches"
     ],
     "source": "core",
     "status": "approved"
@@ -5313,6 +5831,34 @@
     "status": "approved"
   },
   {
+    "id": "namaste-wahala-2020",
+    "title": "Namaste Wahala",
+    "year": 2020,
+    "director": "Hamisha Daryani Ahuja",
+    "countries": [
+      "NG",
+      "IN"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "forbidden-love",
+      "tradition-vs-modernity",
+      "feel-good",
+      "generational-conflict",
+      "wedding-chaos"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "omo-ghetto-the-saga-2020",
     "title": "Omo Ghetto: The Saga",
     "year": 2020,
@@ -5337,6 +5883,34 @@
       "darkly-funny",
       "found-family",
       "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rattlesnake-the-ahanna-story-2020",
+    "title": "Rattlesnake: The Ahanna Story",
+    "year": 2020,
+    "director": "Ramsey Nouah",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "action"
+    ],
+    "tags": [
+      "gang-life",
+      "heist",
+      "revenge",
+      "loyalty-tested",
+      "violent",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -5431,6 +6005,32 @@
     "status": "approved"
   },
   {
+    "id": "christmas-in-miami-2021",
+    "title": "Christmas in Miami",
+    "year": 2021,
+    "director": "Robert Peters",
+    "countries": [
+      "NG",
+      "US"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tags": [
+      "fish-out-of-water",
+      "feel-good",
+      "immigrant-experience",
+      "parent-child",
+      "road-trip"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "juju-stories-2021",
     "title": "Juju Stories",
     "year": 2021,
@@ -5458,6 +6058,61 @@
       "tense",
       "class-divide",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "la-femme-anjola-2021",
+    "title": "La Femme Anjola",
+    "year": 2021,
+    "director": "Mildred Okwo",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "crime",
+      "romance"
+    ],
+    "tags": [
+      "obsession",
+      "forbidden-love",
+      "twist-ending",
+      "con-artists",
+      "big-city",
+      "slow-burn"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "prophetess-2021",
+    "title": "Prophetess",
+    "year": 2021,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "faith-and-doubt",
+      "satirical",
+      "small-town-life",
+      "feel-good",
+      "sports-underdog"
     ],
     "source": "core",
     "status": "approved"
@@ -5519,6 +6174,34 @@
       "bleak",
       "royal-court",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "battle-on-buka-street-2022",
+    "title": "Battle on Buka Street",
+    "year": 2022,
+    "director": "Funke Akindele, Tobi Makinde",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "sibling-bond",
+      "rivalry",
+      "family-secrets",
+      "feel-good",
+      "motherhood",
+      "workplace"
     ],
     "source": "core",
     "status": "approved"
@@ -5607,6 +6290,34 @@
       "melancholy",
       "political-intrigue",
       "royal-court"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ijakumo-2022",
+    "title": "Ijakumo",
+    "year": 2022,
+    "director": "Adebayo Tijani, Steve Sodiya",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "revenge",
+      "faith-and-doubt",
+      "con-artists",
+      "twist-ending",
+      "corruption",
+      "big-city"
     ],
     "source": "core",
     "status": "approved"
@@ -5702,6 +6413,112 @@
     "status": "approved"
   },
   {
+    "id": "ada-omo-daddy-2023",
+    "title": "Ada Omo Daddy",
+    "year": 2023,
+    "director": "Akay Mason, Adebayo Tijani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "parent-child",
+      "family-secrets",
+      "feel-good",
+      "motherhood",
+      "wedding-chaos"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "adire-2023",
+    "title": "Adire",
+    "year": 2023,
+    "director": "Adeoluwa Owu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "second-chances",
+      "small-town-life",
+      "redemption",
+      "escape-plan",
+      "tradition-vs-modernity",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "breath-of-life-2023",
+    "title": "Breath of Life",
+    "year": 2023,
+    "director": "BB Sasore",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "faith-and-doubt",
+      "grief",
+      "redemption",
+      "second-chances",
+      "tender",
+      "generational-conflict"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dark-october-2023",
+    "title": "Dark October",
+    "year": 2023,
+    "director": "Toka McBaror",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "bleak",
+      "violent",
+      "justice-system",
+      "village-life",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "gangs-of-lagos-2023",
     "title": "Gangs of Lagos",
     "year": 2023,
@@ -5728,6 +6545,35 @@
       "coming-of-age",
       "bleak",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ijogbon-2023",
+    "title": "Ijogbon",
+    "year": 2023,
+    "director": "Kunle Afolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo",
+      "en"
+    ],
+    "genres": [
+      "adventure",
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "coming-of-age",
+      "village-life",
+      "survival",
+      "tense",
+      "power-and-greed",
+      "ensemble-cast"
     ],
     "source": "core",
     "status": "approved"
@@ -5764,6 +6610,33 @@
     "status": "approved"
   },
   {
+    "id": "malaika-2023",
+    "title": "Malaika",
+    "year": 2023,
+    "director": "Steve Olufemi Sodiya",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "fantasy",
+      "drama"
+    ],
+    "tags": [
+      "witchcraft-and-juju",
+      "family-secrets",
+      "marriage-under-strain",
+      "supernatural-world",
+      "motherhood",
+      "faith-and-doubt"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "mami-wata-2023",
     "title": "Mami Wata",
     "year": 2023,
@@ -5790,6 +6663,33 @@
       "supernatural-threat",
       "at-sea",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "mikolo-2023",
+    "title": "Mikolo",
+    "year": 2023,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "family",
+      "fantasy",
+      "adventure"
+    ],
+    "tags": [
+      "whimsical",
+      "supernatural-world",
+      "coming-of-age",
+      "found-family",
+      "feel-good"
     ],
     "source": "core",
     "status": "approved"
@@ -5851,6 +6751,282 @@
       "political-intrigue",
       "grief",
       "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "alakada-bad-and-boujee-2024",
+    "title": "Alakada: Bad and Boujee",
+    "year": 2024,
+    "director": "Adebayo Tijani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tags": [
+      "satirical",
+      "class-divide",
+      "con-artists",
+      "feel-good",
+      "identity",
+      "rags-to-riches"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "everybody-loves-jenifa-2024",
+    "title": "Everybody Loves Jenifa",
+    "year": 2024,
+    "director": "Funke Akindele, Tunde Olaoye",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "feel-good",
+      "rags-to-riches",
+      "found-family",
+      "ensemble-cast",
+      "self-discovery",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "farmers-bride-2024",
+    "title": "Farmer's Bride",
+    "year": 2024,
+    "director": "Adebayo Tijani",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "forbidden-love",
+      "marriage-under-strain",
+      "village-life",
+      "supernatural-world",
+      "melancholy",
+      "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "freedom-way-2024",
+    "title": "Freedom Way",
+    "year": 2024,
+    "director": "Afolabi Olalekan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "yo"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "corruption",
+      "justice-system",
+      "big-city",
+      "bleak",
+      "ensemble-cast",
+      "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "funmilayo-ransome-kuti-2024",
+    "title": "Funmilayo Ransome-Kuti",
+    "year": 2024,
+    "director": "Bolanle Austen-Peters",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "historical",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "justice-system",
+      "motherhood",
+      "tradition-vs-modernity",
+      "epic-scale",
+      "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "house-of-gaa-2024",
+    "title": "House of Ga'a",
+    "year": 2024,
+    "director": "Bolanle Austen-Peters",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo",
+      "en"
+    ],
+    "genres": [
+      "historical",
+      "drama"
+    ],
+    "tags": [
+      "royal-court",
+      "power-and-greed",
+      "epic-scale",
+      "violent",
+      "political-intrigue",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "lisabi-the-uprising-2024",
+    "title": "Lisabi: The Uprising",
+    "year": 2024,
+    "director": "Niyi Akinmolayan",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "yo",
+      "en"
+    ],
+    "genres": [
+      "historical",
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "epic-scale",
+      "village-life",
+      "power-and-greed",
+      "violent",
+      "sacrifice",
+      "royal-court"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "queen-lateefah-2024",
+    "title": "Queen Lateefah",
+    "year": 2024,
+    "director": "Adeoluwa Owu",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "class-divide",
+      "identity",
+      "poverty",
+      "secret-identity",
+      "rags-to-riches",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-waiter-2024",
+    "title": "The Waiter",
+    "year": 2024,
+    "director": "Toka McBaror",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "crime"
+    ],
+    "tags": [
+      "gang-life",
+      "secret-identity",
+      "darkly-funny",
+      "big-city",
+      "revenge"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-weekend-2024",
+    "title": "The Weekend",
+    "year": 2024,
+    "director": "Daniel Oriahi",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "horror",
+      "drama"
+    ],
+    "tags": [
+      "family-secrets",
+      "twist-ending",
+      "tense",
+      "isolation",
+      "bleak",
+      "violent"
     ],
     "source": "core",
     "status": "approved"
