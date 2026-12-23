@@ -2895,6 +2895,37 @@
     "status": "approved"
   },
   {
+    "id": "the-talented-mr-ripley-1999",
+    "title": "The Talented Mr. Ripley",
+    "year": 1999,
+    "director": "Anthony Minghella",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "con-artists",
+      "secret-identity",
+      "class-divide",
+      "infiltration",
+      "identity",
+      "obsession",
+      "forbidden-love",
+      "violent",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "amores-perros-2000",
     "title": "Amores Perros",
     "year": 2000,
@@ -5061,7 +5092,9 @@
       "first-love",
       "sibling-bond",
       "gang-life",
-      "big-city"
+      "big-city",
+      "class-divide",
+      "violent"
     ],
     "source": "core",
     "status": "approved"
@@ -5260,7 +5293,9 @@
       "detective-investigation",
       "small-town-life",
       "bleak",
-      "twist-ending"
+      "twist-ending",
+      "family-secrets",
+      "poverty"
     ],
     "source": "core",
     "status": "approved"
@@ -6193,7 +6228,38 @@
       "single-location",
       "violent",
       "survival",
-      "twist-ending"
+      "twist-ending",
+      "poverty"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "special-26-2013",
+    "title": "Special 26",
+    "year": 2013,
+    "director": "Neeraj Pandey",
+    "countries": [
+      "IN"
+    ],
+    "industry": "bollywood",
+    "languages": [
+      "hi"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "drama"
+    ],
+    "tags": [
+      "con-artists",
+      "heist",
+      "secret-identity",
+      "based-on-true-story",
+      "corruption",
+      "ensemble-cast",
+      "rivalry",
+      "tense"
     ],
     "source": "core",
     "status": "approved"
@@ -7822,7 +7888,9 @@
       "ambiguous-ending",
       "loneliness",
       "obsession",
-      "bleak"
+      "bleak",
+      "poverty",
+      "village-life"
     ],
     "source": "core",
     "status": "approved"
@@ -8018,7 +8086,9 @@
       "school-life",
       "bleak",
       "forbidden-love",
-      "village-life"
+      "village-life",
+      "poverty",
+      "violent"
     ],
     "source": "core",
     "status": "approved"
@@ -8158,7 +8228,9 @@
       "tender",
       "class-divide",
       "motherhood",
-      "bleak"
+      "bleak",
+      "con-artists",
+      "secret-identity"
     ],
     "source": "core",
     "status": "approved"
@@ -8386,7 +8458,8 @@
       "motherhood",
       "redemption",
       "tense",
-      "big-city"
+      "big-city",
+      "poverty"
     ],
     "source": "core",
     "status": "approved"
@@ -8499,6 +8572,37 @@
       "parent-child",
       "violent",
       "gang-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "knives-out-2019",
+    "title": "Knives Out",
+    "year": 2019,
+    "director": "Rian Johnson",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "mystery",
+      "crime",
+      "comedy"
+    ],
+    "tags": [
+      "murder-mystery",
+      "detective-investigation",
+      "family-secrets",
+      "class-divide",
+      "twist-ending",
+      "darkly-funny",
+      "power-and-greed",
+      "ensemble-cast",
+      "immigrant-experience"
     ],
     "source": "core",
     "status": "approved"
@@ -9568,6 +9672,68 @@
     "status": "approved"
   },
   {
+    "id": "the-menu-2022",
+    "title": "The Menu",
+    "year": 2022,
+    "director": "Mark Mylod",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "comedy",
+      "thriller"
+    ],
+    "tags": [
+      "class-divide",
+      "satirical",
+      "single-location",
+      "darkly-funny",
+      "power-and-greed",
+      "violent",
+      "tense",
+      "survival"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "triangle-of-sadness-2022",
+    "title": "Triangle of Sadness",
+    "year": 2022,
+    "director": "Ruben Östlund",
+    "countries": [
+      "SE",
+      "DE",
+      "FR",
+      "GB"
+    ],
+    "industry": "other",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "class-divide",
+      "satirical",
+      "darkly-funny",
+      "at-sea",
+      "survival",
+      "power-and-greed",
+      "ensemble-cast",
+      "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "12th-fail-2023",
     "title": "12th Fail",
     "year": 2023,
@@ -10043,6 +10209,38 @@
       "epic-scale",
       "violent",
       "secret-identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "saltburn-2023",
+    "title": "Saltburn",
+    "year": 2023,
+    "director": "Emerald Fennell",
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "thriller",
+      "comedy"
+    ],
+    "tags": [
+      "class-divide",
+      "con-artists",
+      "infiltration",
+      "obsession",
+      "twist-ending",
+      "darkly-funny",
+      "family-secrets",
+      "power-and-greed",
+      "violent"
     ],
     "source": "core",
     "status": "approved"
