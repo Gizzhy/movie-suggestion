@@ -1,0 +1,19 @@
+{
+  "note": "Written by `npm run benchmark -- --save`. The total is a floor: a scoring change may not lower it. See CLAUDE.md.",
+  "total": 37,
+  "best": 50,
+  "genreWeight": 0.6,
+  "corpusSize": 426,
+  "perCase": {
+    "Nollywood comedy — The Wedding Party": 5,
+    "Hollywood sci-fi — Interstellar": 5,
+    "Nollywood + Bollywood drama — Eyimofe + Masaan": 3,
+    "Bollywood crime — Gangs of Wasseypur": 3,
+    "Korean class thriller — Parasite": 1,
+    "Animation / fantasy — Spirited Away": 5,
+    "Nollywood crime — King of Boys": 3,
+    "Bollywood school comedy — 3 Idiots": 3,
+    "Classic action / village — Seven Samurai": 4,
+    "Dark thriller mix — Oldboy + Se7en": 5
+  }
+}

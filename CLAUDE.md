@@ -54,9 +54,11 @@ they like, and get suggestions back.
 - `scripts/check-contrast.ts` — contrast check; run with `npm run contrast`.
 - `scripts/preview-matches.ts` — prints rankings for fixed selections so they
   can be judged by eye; run with `npm run matches`.
-- `scripts/benchmark-match.ts` — ten selections with expected results written
-  down in advance, scored against a sweep of genre weights; run with
-  `npm run benchmark`.
+- `scripts/benchmark-match.ts` — ten selections, each with a pool of
+  acceptable answers written down in advance; scores the top five against the
+  pool and checks the total against `benchmark-baseline.json`. Run with
+  `npm run benchmark`, `-- --save` to re-baseline, `-- --sweep` for the genre
+  weights.
 - `src/app/preview/page.tsx` — the design system on one page.
 
 ## Data conventions
@@ -297,10 +299,28 @@ they like, and get suggestions back.
 - Grain is composited with `multiply` so it can only darken. That is load-
   bearing: a texture that only darkens can never drag text below the contrast it
   was checked at. Do not change it to `overlay` or `screen`.
-- `npm run benchmark` after any change to scoring or to the weights. Its
-  expected results were written before the first run and are not to be edited
-  to match the output — a benchmark tuned to its own answers measures nothing.
-  A change that drops a case to zero expected hits is wrong.
+- `npm run benchmark` after any change to scoring or to the weights. Each of
+  its ten picks carries a pool of 8-12 films a fan of that pick would be happy
+  to be offered, chosen by reading titles and plots and written down before the
+  benchmark was run. The score is how many of the top five fall in the pool:
+  5 a case, 50 in all.
+- The pool is wider than five on purpose. It is not a ranking and not an
+  exhaustive right answer, it is the set of answers that would not be a
+  mistake — so reordering two films inside a pool costs nothing and only
+  pushing one out costs anything. That is what makes the number comparable
+  from run to run.
+- The baseline is in `benchmark-baseline.json`, written by
+  `npm run benchmark -- --save`. **A change to scoring or to the weights may
+  not lower it.** If it does, the change is wrong.
+- Adding movies may lower it, and that is not automatically a failure — a new
+  film can be a better answer than the one it displaced. A drop from new data
+  needs a reviewed explanation: name the film that left a pool and the film
+  that took its place, judge whether the swap is an improvement, and only then
+  re-save the baseline. Never revert data to chase the number.
+- The pools are not to be edited to match the output. A bad case is either a
+  data gap or a scoring bug, and widening the pool hides both. Adding a film
+  to a pool is honest only when a fan really would accept it and it was
+  overlooked — never because the matcher returned it.
 - `npm test` runs the unit tests on matching, search and storage. It uses
   Node's built-in test runner, so there is no test framework to install.
 - `npm run rules:check` after any change to the taxonomy or to the submission

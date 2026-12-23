@@ -332,11 +332,12 @@ describe('searchTitles against the real corpus', () => {
     // become a search of its own.
     //
     // The cap is 5, raised from 4 when the corpus went from 154 films to 409
-    // and measured rather than guessed: of 1309 mid-word swaps, 1070 return
-    // one film, 183 two, 46 three, 7 four and 3 five. The three fives are all
-    // "balck", which reaches Black, Black Market, The Black Book, Back to the
-    // Future and The Empire Strikes Back. It will break again the next time a
-    // title with "black" in it is added, and that is the test working.
+    // and measured rather than guessed. At 426 films: of 1378 mid-word swaps,
+    // 1117 return one film, 185 two, 66 three, 7 four and 3 five. The three
+    // fives are all "balck", which reaches Black, Black Market, The Black
+    // Book, Back to the Future and The Empire Strikes Back. It will break
+    // again the next time a title with "black" in it is added, and that is
+    // the test working.
     for (const movie of MOVIES) {
       for (const word of normalise(movie.title).split(' ')) {
         if (word.length < 5 || word.length > 7) continue;
