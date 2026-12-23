@@ -153,6 +153,16 @@ they like, and get suggestions back.
   allows. The match is on the whole normalised director string, so naming one
   of two co-directors does not count; showing a film twice is untidy, hiding
   the wrong one loses it.
+- A saved movie id is never dropped for being unrecognised. The corpus is
+  not fully known when storage is read: core films are there at once,
+  community films arrive afterwards, and the cache that bridges the gap may
+  be empty, an hour stale or unreadable. An id that does not resolve is far
+  more likely to be a community film in flight than a film that no longer
+  exists, and the cost is asymmetric — keeping a dead id costs a few bytes
+  nobody sees, dropping a live one loses somebody's pick permanently, because
+  the next save writes the shortened list back. `parseSelection` keeps every
+  id; `resolvedAgainst` decides what the page may show. Genres and tags come
+  from fixed lists and are still dropped when they leave them.
 - A saved pick on a hidden community film moves onto the core film rather
   than being dropped. `parseSelection` follows the alias before it checks
   whether the id is known, because a superseded id is by definition no longer

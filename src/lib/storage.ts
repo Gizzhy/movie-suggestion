@@ -3,10 +3,23 @@
  *
  * The parsing is separated from the browser API so it can be tested without a
  * DOM, and because the interesting behaviour is all in the parsing: a stored
- * selection can outlive the data it refers to. A movie can be renamed, pulled,
- * or have its id changed before launch; a tag can leave the fixed lists. None
- * of that should greet someone with an error — the stale parts are dropped and
- * the rest is kept.
+ * selection can outlive the data it refers to.
+ *
+ * Genres and tags come from fixed lists, so one that is no longer in the list
+ * is genuinely gone and is dropped.
+ *
+ * A movie id is different, and is never dropped. The corpus is not fully
+ * known at the moment this runs: core films are there immediately, community
+ * films arrive from Firestore afterwards, and the cache that would have
+ * bridged the gap may be empty, an hour stale, or unreadable. An id that
+ * cannot be resolved right now is far more likely to be a community film
+ * that has not loaded yet than a film that no longer exists — and the cost
+ * of being wrong is asymmetric. Keeping an id that never resolves costs a
+ * few bytes nobody sees; dropping one costs somebody their pick, silently
+ * and permanently, because the next save writes the shortened list back.
+ *
+ * So unknown ids are kept in storage and hidden from the page until the
+ * corpus can account for them. See `resolvedAgainst`.
  */
 
 import { EMPTY_SELECTION, type Selection } from '@/lib/match';
@@ -15,7 +28,6 @@ import type { Genre, Tag } from '@/lib/taxonomy';
 export const STORAGE_KEY = 'moviesuggestion.selection.v1';
 
 export interface KnownValues {
-  movieIds: ReadonlySet<string>;
   genres: ReadonlySet<string>;
   tags: ReadonlySet<string>;
   /**
@@ -31,20 +43,29 @@ export interface KnownValues {
   aliases?: ReadonlyMap<string, string>;
 }
 
-const stringsIn = (
+/** Values from a fixed list: anything no longer in the list is gone. */
+const stringsIn = (value: unknown, known: ReadonlySet<string>): string[] => {
+  if (!Array.isArray(value)) return [];
+  const out: string[] = [];
+  for (const entry of value) {
+    if (typeof entry !== 'string') continue;
+    if (!known.has(entry)) continue;
+    if (out.includes(entry)) continue;
+    out.push(entry);
+  }
+  return out;
+};
+
+/** Movie ids: every string kept, aliases followed, duplicates collapsed. */
+const movieIdsIn = (
   value: unknown,
-  known: ReadonlySet<string>,
   aliases?: ReadonlyMap<string, string>,
 ): string[] => {
   if (!Array.isArray(value)) return [];
   const out: string[] = [];
   for (const entry of value) {
-    if (typeof entry !== 'string') continue;
-    // Follow the alias before the known check, not after: a superseded id is
-    // by definition not in the corpus any more, so checking first would drop
-    // exactly the picks this is meant to rescue.
+    if (typeof entry !== 'string' || entry === '') continue;
     const id = aliases?.get(entry) ?? entry;
-    if (!known.has(id)) continue;
     // A pick can arrive twice when one id is an alias of another already in
     // the list, so the dedupe has to happen after the mapping.
     if (out.includes(id)) continue;
@@ -54,8 +75,11 @@ const stringsIn = (
 };
 
 /**
- * Turn whatever was in storage into a usable selection, keeping only values
- * that still exist. Anything unrecognised is dropped silently.
+ * Turn whatever was in storage into a selection.
+ *
+ * Genres and tags are filtered to the fixed lists. Movie ids are kept
+ * whatever the corpus currently says, for the reason at the top of this
+ * file; `resolvedAgainst` is what decides which of them the page can show.
  */
 export function parseSelection(raw: unknown, known: KnownValues): Selection {
   if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) {
@@ -63,10 +87,29 @@ export function parseSelection(raw: unknown, known: KnownValues): Selection {
   }
   const record = raw as Record<string, unknown>;
   return {
-    movieIds: stringsIn(record.movieIds, known.movieIds, known.aliases),
+    movieIds: movieIdsIn(record.movieIds, known.aliases),
     genres: stringsIn(record.genres, known.genres) as Genre[],
     tags: stringsIn(record.tags, known.tags) as Tag[],
   };
+}
+
+/**
+ * The part of a selection the corpus can actually account for.
+ *
+ * This is what the page shows and what the matcher is given. The stored
+ * selection keeps the rest, so a community film that has not loaded yet is
+ * invisible for a moment rather than lost for good.
+ *
+ * Returns the same object when every id resolves, so a caller can memoise
+ * on it.
+ */
+export function resolvedAgainst(
+  selection: Selection,
+  known: ReadonlySet<string>,
+): Selection {
+  const movieIds = selection.movieIds.filter((id) => known.has(id));
+  if (movieIds.length === selection.movieIds.length) return selection;
+  return { ...selection, movieIds };
 }
 
 /** Read the saved selection. Returns an empty one if anything is amiss. */

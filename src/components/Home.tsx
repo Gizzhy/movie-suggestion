@@ -27,6 +27,7 @@ import { chooseResults } from '@/lib/results';
 import {
   applyAliases,
   loadSelection,
+  resolvedAgainst,
   saveSelection,
   type KnownValues,
 } from '@/lib/storage';
@@ -45,11 +46,7 @@ import type { Movie } from '@/types/movie';
  * The core corpus is enough to run on. Community movies are merged in when
  * and if Firestore answers — the site must never be waiting on it.
  */
-const knownValues = (
-  corpus: readonly Movie[],
-  aliases?: ReadonlyMap<string, string>,
-): KnownValues => ({
-  movieIds: new Set(corpus.map((m) => m.id)),
+const knownValues = (aliases?: ReadonlyMap<string, string>): KnownValues => ({
   genres: new Set<string>(GENRES),
   tags: new Set<string>(TAGS),
   aliases,
@@ -93,8 +90,8 @@ export default function Home() {
     const cached = readCachedCommunityMovies();
     /* eslint-disable-next-line react-hooks/set-state-in-effect */
     setCommunity(cached);
-    const { movies, superseded } = mergeCorpus(MOVIES, cached);
-    setSelection(loadSelection(knownValues(movies, superseded)));
+    const { superseded } = mergeCorpus(MOVIES, cached);
+    setSelection(loadSelection(knownValues(superseded)));
     setRestored(true);
   }, []);
 
@@ -134,9 +131,9 @@ export default function Home() {
     [rawSelection, merged.superseded],
   );
 
-  // Save what the page is actually working from, not the raw restore, so a
-  // superseded id is written back as the one that replaced it and does not
-  // have to be corrected again on every future visit.
+  // Save the whole selection, unresolved ids included. This is the one place
+  // a pick could be lost: writing only what the page can currently show would
+  // quietly delete a community film that simply had not loaded yet.
   useEffect(() => {
     if (!restored) return;
     saveSelection(selection);
@@ -145,6 +142,21 @@ export default function Home() {
   const byId = useMemo(
     () => new Map(corpus.map((m) => [m.id, m])),
     [corpus],
+  );
+
+  /**
+   * What the page shows and what the matcher is given: the picks the corpus
+   * can account for right now.
+   *
+   * Community films arrive from Firestore after the first paint, and the
+   * cache that would have bridged the gap may be empty, stale or unreadable.
+   * A pick naming one of them is hidden for that moment and reappears when
+   * the corpus grows to include it — never dropped, because `selection`
+   * above is what gets saved.
+   */
+  const visible = useMemo(
+    () => resolvedAgainst(selection, new Set(byId.keys())),
+    [selection, byId],
   );
 
   const filterOpts = useMemo(() => filterOptions(corpus), [corpus]);
@@ -159,7 +171,7 @@ export default function Home() {
     return () => query.removeEventListener('change', read);
   }, []);
 
-  const empty = isSelectionEmpty(selection);
+  const empty = isSelectionEmpty(visible);
 
   /**
    * Nothing selected means nothing to reveal, so the page is back at its
@@ -171,15 +183,15 @@ export default function Home() {
 
   const pickedMovies = useMemo(
     () =>
-      selection.movieIds
+      visible.movieIds
         .map((id) => byId.get(id))
         .filter((m): m is Movie => Boolean(m)),
-    [selection.movieIds, byId],
+    [visible.movieIds, byId],
   );
 
   const results = useMemo(
-    () => chooseResults({ corpus, selection, filters }),
-    [corpus, selection, filters],
+    () => chooseResults({ corpus, selection: visible, filters }),
+    [corpus, visible, filters],
   );
 
   const addMovie = (movie: Movie) =>
@@ -251,7 +263,7 @@ export default function Home() {
 
       <MovieSearch
         movies={corpus}
-        pickedIds={selection.movieIds}
+        pickedIds={visible.movieIds}
         onPick={addMovie}
         onAdd={setAddingTitle}
       />
@@ -294,8 +306,8 @@ export default function Home() {
 
       <TastePicker
         movies={corpus}
-        selectedGenres={selection.genres}
-        selectedTags={selection.tags}
+        selectedGenres={visible.genres}
+        selectedTags={visible.tags}
         onToggleGenre={(g: Genre) =>
           setSelection((s) => ({ ...s, genres: toggle(s.genres, g) }))
         }
