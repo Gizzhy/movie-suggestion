@@ -85,6 +85,32 @@
     "status": "approved"
   },
   {
+    "id": "brief-encounter-1945",
+    "title": "Brief Encounter",
+    "year": 1945,
+    "director": "David Lean",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "forbidden-love",
+      "marriage-under-strain",
+      "melancholy",
+      "quiet",
+      "sacrifice"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "bicycle-thieves-1948",
     "title": "Bicycle Thieves",
     "year": 1948,
@@ -444,6 +470,35 @@
     "status": "approved"
   },
   {
+    "id": "lawrence-of-arabia-1962",
+    "title": "Lawrence of Arabia",
+    "year": 1962,
+    "director": "David Lean",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "genres": [
+      "historical",
+      "adventure",
+      "war"
+    ],
+    "tags": [
+      "epic-scale",
+      "war-zone",
+      "identity",
+      "political-intrigue",
+      "war-and-its-cost",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "guide-1965",
     "title": "Guide",
     "year": 1965,
@@ -636,6 +691,33 @@
       "tense",
       "power-and-greed",
       "at-sea"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "monty-python-and-the-holy-grail-1975",
+    "title": "Monty Python and the Holy Grail",
+    "year": 1975,
+    "director": "Terry Gilliam, Terry Jones",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "adventure",
+      "fantasy"
+    ],
+    "tags": [
+      "whimsical",
+      "satirical",
+      "royal-court",
+      "ensemble-cast",
+      "darkly-funny"
     ],
     "source": "core",
     "status": "approved"
@@ -972,6 +1054,34 @@
     "status": "approved"
   },
   {
+    "id": "chariots-of-fire-1981",
+    "title": "Chariots of Fire",
+    "year": 1981,
+    "director": "Hugh Hudson",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "historical",
+      "biography"
+    ],
+    "tags": [
+      "sports-underdog",
+      "based-on-true-story",
+      "faith-and-doubt",
+      "rivalry",
+      "class-divide",
+      "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "raiders-of-the-lost-ark-1981",
     "title": "Raiders of the Lost Ark",
     "year": 1981,
@@ -1276,6 +1386,62 @@
     "status": "approved"
   },
   {
+    "id": "grave-of-the-fireflies-1988",
+    "title": "Grave of the Fireflies",
+    "year": 1988,
+    "director": "Isao Takahata",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "animation",
+      "drama",
+      "war"
+    ],
+    "tags": [
+      "war-and-its-cost",
+      "sibling-bond",
+      "bleak",
+      "grief",
+      "survival",
+      "poverty"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "my-neighbor-totoro-1988",
+    "title": "My Neighbor Totoro",
+    "year": 1988,
+    "director": "Hayao Miyazaki",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "fantasy"
+    ],
+    "tags": [
+      "whimsical",
+      "sibling-bond",
+      "supernatural-world",
+      "village-life",
+      "tender",
+      "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "qayamat-se-qayamat-tak-1988",
     "title": "Qayamat Se Qayamat Tak",
     "year": 1988,
@@ -1412,6 +1578,33 @@
     "status": "approved"
   },
   {
+    "id": "raise-the-red-lantern-1991",
+    "title": "Raise the Red Lantern",
+    "year": 1991,
+    "director": "Zhang Yimou",
+    "countries": [
+      "CN"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "tradition-vs-modernity",
+      "marriage-under-strain",
+      "power-and-greed",
+      "bleak",
+      "isolation",
+      "rivalry"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "terminator-2-judgment-day-1991",
     "title": "Terminator 2: Judgment Day",
     "year": 1991,
@@ -1495,6 +1688,35 @@
       "grief",
       "tense",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "farewell-my-concubine-1993",
+    "title": "Farewell My Concubine",
+    "year": 1993,
+    "director": "Chen Kaige",
+    "countries": [
+      "CN",
+      "HK"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "drama",
+      "historical",
+      "romance"
+    ],
+    "tags": [
+      "show-business",
+      "forbidden-love",
+      "epic-scale",
+      "war-and-its-cost",
+      "bleak",
+      "identity"
     ],
     "source": "core",
     "status": "approved"
@@ -1587,6 +1809,34 @@
     "status": "approved"
   },
   {
+    "id": "chungking-express-1994",
+    "title": "Chungking Express",
+    "year": 1994,
+    "director": "Wong Kar-wai",
+    "countries": [
+      "HK"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "loneliness",
+      "big-city",
+      "dreamlike",
+      "melancholy",
+      "second-chances",
+      "quiet"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "forrest-gump-1994",
     "title": "Forrest Gump",
     "year": 1994,
@@ -1611,6 +1861,32 @@
       "grief",
       "hopeful",
       "war-zone"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "four-weddings-and-a-funeral-1994",
+    "title": "Four Weddings and a Funeral",
+    "year": 1994,
+    "director": "Mike Newell",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "wedding-chaos",
+      "ensemble-cast",
+      "feel-good",
+      "grief",
+      "first-love"
     ],
     "source": "core",
     "status": "approved"
@@ -2173,6 +2449,61 @@
     "status": "approved"
   },
   {
+    "id": "princess-mononoke-1997",
+    "title": "Princess Mononoke",
+    "year": 1997,
+    "director": "Hayao Miyazaki",
+    "countries": [
+      "JP"
+    ],
+    "industry": "other",
+    "languages": [
+      "ja"
+    ],
+    "genres": [
+      "animation",
+      "fantasy",
+      "adventure"
+    ],
+    "tags": [
+      "supernatural-world",
+      "epic-scale",
+      "tradition-vs-modernity",
+      "village-life",
+      "violent",
+      "ambiguous-ending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-full-monty-1997",
+    "title": "The Full Monty",
+    "year": 1997,
+    "director": "Peter Cattaneo",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "poverty",
+      "workplace",
+      "found-family",
+      "small-town-life",
+      "feel-good",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "titanic-1997",
     "title": "Titanic",
     "year": 1997,
@@ -2225,6 +2556,32 @@
       "first-love",
       "parent-child",
       "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "run-lola-run-1998",
+    "title": "Run Lola Run",
+    "year": 1998,
+    "director": "Tom Tykwer",
+    "countries": [
+      "DE"
+    ],
+    "industry": "other",
+    "languages": [
+      "de"
+    ],
+    "genres": [
+      "thriller",
+      "action"
+    ],
+    "tags": [
+      "time-loop",
+      "second-chances",
+      "tense",
+      "big-city",
+      "non-linear"
     ],
     "source": "core",
     "status": "approved"
@@ -2399,6 +2756,32 @@
     "status": "approved"
   },
   {
+    "id": "notting-hill-1999",
+    "title": "Notting Hill",
+    "year": 1999,
+    "director": "Roger Michell",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "show-business",
+      "class-divide",
+      "big-city",
+      "feel-good",
+      "first-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "saworoide-1999",
     "title": "Saworoide",
     "year": 1999,
@@ -2512,6 +2895,33 @@
     "status": "approved"
   },
   {
+    "id": "amores-perros-2000",
+    "title": "Amores Perros",
+    "year": 2000,
+    "director": "Alejandro Gonzalez Inarritu",
+    "countries": [
+      "MX"
+    ],
+    "industry": "other",
+    "languages": [
+      "es"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "tags": [
+      "non-linear",
+      "class-divide",
+      "bleak",
+      "big-city",
+      "ensemble-cast",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "billy-elliot-2000",
     "title": "Billy Elliot",
     "year": 2000,
@@ -2535,6 +2945,36 @@
       "generational-conflict",
       "tender",
       "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "crouching-tiger-hidden-dragon-2000",
+    "title": "Crouching Tiger, Hidden Dragon",
+    "year": 2000,
+    "director": "Ang Lee",
+    "countries": [
+      "TW",
+      "CN",
+      "HK"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "action",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "forbidden-love",
+      "tradition-vs-modernity",
+      "epic-scale",
+      "melancholy",
+      "rivalry",
+      "sacrifice"
     ],
     "source": "core",
     "status": "approved"
@@ -2794,6 +3234,35 @@
     "status": "approved"
   },
   {
+    "id": "harry-potter-and-the-philosophers-stone-2001",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "director": "Chris Columbus",
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "fantasy",
+      "family",
+      "adventure"
+    ],
+    "tags": [
+      "school-life",
+      "supernatural-world",
+      "found-family",
+      "coming-of-age",
+      "whimsical",
+      "secret-identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "lagaan-2001",
     "title": "Lagaan",
     "year": 2001,
@@ -2963,6 +3432,89 @@
     "status": "approved"
   },
   {
+    "id": "y-tu-mama-tambien-2001",
+    "title": "Y Tu Mama Tambien",
+    "year": 2001,
+    "director": "Alfonso Cuaron",
+    "countries": [
+      "MX"
+    ],
+    "industry": "other",
+    "languages": [
+      "es"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "road-trip",
+      "coming-of-age",
+      "class-divide",
+      "first-love",
+      "self-discovery",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "28-days-later-2002",
+    "title": "28 Days Later",
+    "year": 2002,
+    "director": "Danny Boyle",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "thriller",
+      "sci-fi"
+    ],
+    "tags": [
+      "outbreak",
+      "survival",
+      "dystopia",
+      "bleak",
+      "violent",
+      "found-family"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "bend-it-like-beckham-2002",
+    "title": "Bend It Like Beckham",
+    "year": 2002,
+    "director": "Gurinder Chadha",
+    "countries": [
+      "GB",
+      "DE"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "sports-underdog",
+      "tradition-vs-modernity",
+      "generational-conflict",
+      "female-friendship",
+      "immigrant-experience",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "catch-me-if-you-can-2002",
     "title": "Catch Me If You Can",
     "year": 2002,
@@ -3044,6 +3596,35 @@
       "melancholy",
       "epic-scale",
       "tradition-vs-modernity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "hero-2002",
+    "title": "Hero",
+    "year": 2002,
+    "director": "Zhang Yimou",
+    "countries": [
+      "CN",
+      "HK"
+    ],
+    "industry": "other",
+    "languages": [
+      "zh"
+    ],
+    "genres": [
+      "action",
+      "historical",
+      "drama"
+    ],
+    "tags": [
+      "royal-court",
+      "epic-scale",
+      "sacrifice",
+      "non-linear",
+      "political-intrigue",
+      "dreamlike"
     ],
     "source": "core",
     "status": "approved"
@@ -3134,6 +3715,33 @@
     "status": "approved"
   },
   {
+    "id": "anbe-sivam-2003",
+    "title": "Anbe Sivam",
+    "year": 2003,
+    "director": "Sundar C",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "tags": [
+      "road-trip",
+      "class-divide",
+      "faith-and-doubt",
+      "tender",
+      "redemption",
+      "generational-conflict"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "finding-nemo-2003",
     "title": "Finding Nemo",
     "year": 2003,
@@ -3156,6 +3764,34 @@
       "missing-person",
       "feel-good",
       "whimsical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kaakha-kaakha-2003",
+    "title": "Kaakha Kaakha",
+    "year": 2003,
+    "director": "Gautham Vasudev Menon",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "romance"
+    ],
+    "tags": [
+      "gang-life",
+      "justice-system",
+      "violent",
+      "grief",
+      "big-city",
+      "loyalty-tested"
     ],
     "source": "core",
     "status": "approved"
@@ -3244,6 +3880,34 @@
       "quiet",
       "big-city",
       "ambiguous-ending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "love-actually-2003",
+    "title": "Love Actually",
+    "year": 2003,
+    "director": "Richard Curtis",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "ensemble-cast",
+      "feel-good",
+      "first-love",
+      "grief",
+      "big-city",
+      "marriage-under-strain"
     ],
     "source": "core",
     "status": "approved"
@@ -3366,6 +4030,61 @@
     "status": "approved"
   },
   {
+    "id": "pithamagan-2003",
+    "title": "Pithamagan",
+    "year": 2003,
+    "director": "Bala",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "isolation",
+      "found-family",
+      "bleak",
+      "redemption",
+      "village-life",
+      "loyalty-tested"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "downfall-2004",
+    "title": "Downfall",
+    "year": 2004,
+    "director": "Oliver Hirschbiegel",
+    "countries": [
+      "DE",
+      "IT"
+    ],
+    "industry": "other",
+    "languages": [
+      "de"
+    ],
+    "genres": [
+      "historical",
+      "war",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "war-zone",
+      "bleak",
+      "single-location",
+      "power-and-greed",
+      "war-and-its-cost"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "eternal-sunshine-of-the-spotless-mind-2004",
     "title": "Eternal Sunshine of the Spotless Mind",
     "year": 2004,
@@ -3390,6 +4109,34 @@
       "melancholy",
       "loneliness",
       "tender"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ghilli-2004",
+    "title": "Ghilli",
+    "year": 2004,
+    "director": "Dharani",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "action",
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "sports-underdog",
+      "kidnapping",
+      "village-vs-city",
+      "feel-good",
+      "violent",
+      "rivalry"
     ],
     "source": "core",
     "status": "approved"
@@ -3505,6 +4252,34 @@
     "status": "approved"
   },
   {
+    "id": "athadu-2005",
+    "title": "Athadu",
+    "year": 2005,
+    "director": "Trivikram Srinivas",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "thriller"
+    ],
+    "tags": [
+      "secret-identity",
+      "infiltration",
+      "found-family",
+      "feel-good",
+      "village-life",
+      "undercover"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "black-2005",
     "title": "Black",
     "year": 2005,
@@ -3585,6 +4360,33 @@
       "violent",
       "coming-of-age",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "bommarillu-2006",
+    "title": "Bommarillu",
+    "year": 2006,
+    "director": "Bhaskar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "parent-child",
+      "generational-conflict",
+      "first-love",
+      "feel-good",
+      "tradition-vs-modernity"
     ],
     "source": "core",
     "status": "approved"
@@ -3875,6 +4677,34 @@
     "status": "approved"
   },
   {
+    "id": "atonement-2007",
+    "title": "Atonement",
+    "year": 2007,
+    "director": "Joe Wright",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "war"
+    ],
+    "tags": [
+      "forbidden-love",
+      "class-divide",
+      "war-and-its-cost",
+      "melancholy",
+      "twist-ending",
+      "grief"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "chak-de-india-2007",
     "title": "Chak De! India",
     "year": 2007,
@@ -3896,6 +4726,34 @@
       "female-friendship",
       "second-chances",
       "hopeful"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "hot-fuzz-2007",
+    "title": "Hot Fuzz",
+    "year": 2007,
+    "director": "Edgar Wright",
+    "countries": [
+      "GB"
+    ],
+    "industry": "british",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "action",
+      "mystery"
+    ],
+    "tags": [
+      "darkly-funny",
+      "small-town-life",
+      "murder-mystery",
+      "satirical",
+      "violent",
+      "detective-investigation"
     ],
     "source": "core",
     "status": "approved"
@@ -4122,6 +4980,34 @@
     "status": "approved"
   },
   {
+    "id": "let-the-right-one-in-2008",
+    "title": "Let the Right One In",
+    "year": 2008,
+    "director": "Tomas Alfredson",
+    "countries": [
+      "SE"
+    ],
+    "industry": "other",
+    "languages": [
+      "sv"
+    ],
+    "genres": [
+      "horror",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "supernatural-threat",
+      "loneliness",
+      "coming-of-age",
+      "first-love",
+      "bleak",
+      "slow-burn"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "man-on-wire-2008",
     "title": "Man on Wire",
     "year": 2008,
@@ -4176,6 +5062,34 @@
       "sibling-bond",
       "gang-life",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "subramaniapuram-2008",
+    "title": "Subramaniapuram",
+    "year": 2008,
+    "director": "M. Sasikumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "gang-life",
+      "loyalty-tested",
+      "forbidden-love",
+      "bleak",
+      "village-life",
+      "violent"
     ],
     "source": "core",
     "status": "approved"
@@ -4296,6 +5210,34 @@
     "status": "approved"
   },
   {
+    "id": "magadheera-2009",
+    "title": "Magadheera",
+    "year": 2009,
+    "director": "S. S. Rajamouli",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "fantasy",
+      "romance"
+    ],
+    "tags": [
+      "epic-scale",
+      "royal-court",
+      "forbidden-love",
+      "time-bending",
+      "sacrifice",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "mother-2009",
     "title": "Mother",
     "year": 2009,
@@ -4350,6 +5292,34 @@
       "obsession",
       "tense",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-secret-in-their-eyes-2009",
+    "title": "The Secret in Their Eyes",
+    "year": 2009,
+    "director": "Juan Jose Campanella",
+    "countries": [
+      "AR"
+    ],
+    "industry": "other",
+    "languages": [
+      "es"
+    ],
+    "genres": [
+      "mystery",
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "murder-mystery",
+      "detective-investigation",
+      "obsession",
+      "justice-system",
+      "melancholy",
+      "non-linear"
     ],
     "source": "core",
     "status": "approved"
@@ -4827,6 +5797,33 @@
       "non-linear",
       "mental-health",
       "first-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "eega-2012",
+    "title": "Eega",
+    "year": 2012,
+    "director": "S. S. Rajamouli",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "fantasy",
+      "action",
+      "comedy"
+    ],
+    "tags": [
+      "revenge",
+      "whimsical",
+      "supernatural-world",
+      "power-and-greed",
+      "obsession"
     ],
     "source": "core",
     "status": "approved"
@@ -6466,6 +7463,33 @@
     "status": "approved"
   },
   {
+    "id": "arjun-reddy-2017",
+    "title": "Arjun Reddy",
+    "year": 2017,
+    "director": "Sandeep Reddy Vanga",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "obsession",
+      "mental-health",
+      "forbidden-love",
+      "bleak",
+      "school-life",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "baahubali-2-the-conclusion-2017",
     "title": "Baahubali 2: The Conclusion",
     "year": 2017,
@@ -6659,6 +7683,33 @@
       "twist-ending",
       "revenge",
       "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "96-2018",
+    "title": "96",
+    "year": 2018,
+    "director": "C. Prem Kumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tags": [
+      "first-love",
+      "melancholy",
+      "school-life",
+      "second-chances",
+      "quiet",
+      "non-linear"
     ],
     "source": "core",
     "status": "approved"
@@ -6863,6 +7914,33 @@
     "status": "approved"
   },
   {
+    "id": "mahanati-2018",
+    "title": "Mahanati",
+    "year": 2018,
+    "director": "Nag Ashwin",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "show-business",
+      "non-linear",
+      "melancholy",
+      "rags-to-riches",
+      "marriage-under-strain"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "merry-men-the-real-yoruba-demons-2018",
     "title": "Merry Men: The Real Yoruba Demons",
     "year": 2018,
@@ -6892,6 +7970,32 @@
     "status": "approved"
   },
   {
+    "id": "pariyerum-perumal-2018",
+    "title": "Pariyerum Perumal",
+    "year": 2018,
+    "director": "Mari Selvaraj",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "class-divide",
+      "justice-system",
+      "school-life",
+      "bleak",
+      "forbidden-love",
+      "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "rafiki-2018",
     "title": "Rafiki",
     "year": 2018,
@@ -6916,6 +8020,61 @@
       "identity",
       "tender",
       "class-divide"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rangasthalam-2018",
+    "title": "Rangasthalam",
+    "year": 2018,
+    "director": "Sukumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "village-life",
+      "corruption",
+      "power-and-greed",
+      "sibling-bond",
+      "revenge",
+      "violent"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ratsasan-2018",
+    "title": "Ratsasan",
+    "year": 2018,
+    "director": "Ram Kumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "thriller",
+      "crime",
+      "mystery"
+    ],
+    "tags": [
+      "serial-killer",
+      "detective-investigation",
+      "tense",
+      "school-life",
+      "murder-mystery",
+      "twist-ending"
     ],
     "source": "core",
     "status": "approved"
@@ -7061,6 +8220,33 @@
     "status": "approved"
   },
   {
+    "id": "vada-chennai-2018",
+    "title": "Vada Chennai",
+    "year": 2018,
+    "director": "Vetrimaaran",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "prison",
+      "non-linear",
+      "violent",
+      "loyalty-tested",
+      "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "article-15-2019",
     "title": "Article 15",
     "year": 2019,
@@ -7086,6 +8272,33 @@
       "bleak",
       "village-vs-city",
       "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "asuran-2019",
+    "title": "Asuran",
+    "year": 2019,
+    "director": "Vetrimaaran",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "action",
+      "drama"
+    ],
+    "tags": [
+      "class-divide",
+      "revenge",
+      "village-life",
+      "violent",
+      "parent-child",
+      "justice-system"
     ],
     "source": "core",
     "status": "approved"
@@ -7230,6 +8443,34 @@
       "marriage-under-strain",
       "hopeful",
       "rags-to-riches"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "kaithi-2019",
+    "title": "Kaithi",
+    "year": 2019,
+    "director": "Lokesh Kanagaraj",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "tags": [
+      "escape-plan",
+      "single-location",
+      "tense",
+      "parent-child",
+      "violent",
+      "gang-life"
     ],
     "source": "core",
     "status": "approved"
@@ -7493,6 +8734,34 @@
     "status": "approved"
   },
   {
+    "id": "ala-vaikunthapurramuloo-2020",
+    "title": "Ala Vaikunthapurramuloo",
+    "year": 2020,
+    "director": "Trivikram Srinivas",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "family-secrets",
+      "secret-identity",
+      "class-divide",
+      "feel-good",
+      "parent-child",
+      "rivalry"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "citation-2020",
     "title": "Citation",
     "year": 2020,
@@ -7751,6 +9020,33 @@
     "status": "approved"
   },
   {
+    "id": "jai-bhim-2021",
+    "title": "Jai Bhim",
+    "year": 2021,
+    "director": "T. J. Gnanavel",
+    "countries": [
+      "IN"
+    ],
+    "industry": "kollywood",
+    "languages": [
+      "ta"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "courtroom",
+      "justice-system",
+      "class-divide",
+      "based-on-true-story",
+      "corruption",
+      "village-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "juju-stories-2021",
     "title": "Juju Stories",
     "year": 2021,
@@ -7833,6 +9129,34 @@
       "small-town-life",
       "feel-good",
       "sports-underdog"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "pushpa-the-rise-2021",
+    "title": "Pushpa: The Rise",
+    "year": 2021,
+    "director": "Sukumar",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "rags-to-riches",
+      "gang-life",
+      "power-and-greed",
+      "village-life",
+      "violent",
+      "rivalry"
     ],
     "source": "core",
     "status": "approved"
@@ -8183,6 +9507,34 @@
       "war-and-its-cost",
       "found-family",
       "political-intrigue"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "sita-ramam-2022",
+    "title": "Sita Ramam",
+    "year": 2022,
+    "director": "Hanu Raghavapudi",
+    "countries": [
+      "IN"
+    ],
+    "industry": "tollywood",
+    "languages": [
+      "te"
+    ],
+    "genres": [
+      "romance",
+      "war",
+      "drama"
+    ],
+    "tags": [
+      "forbidden-love",
+      "war-zone",
+      "missing-person",
+      "non-linear",
+      "melancholy",
+      "sacrifice"
     ],
     "source": "core",
     "status": "approved"
