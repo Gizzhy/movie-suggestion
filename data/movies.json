@@ -1,5 +1,60 @@
 [
   {
+    "id": "gone-with-the-wind-1939",
+    "title": "Gone with the Wind",
+    "year": 1939,
+    "director": "Victor Fleming",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "historical",
+      "romance"
+    ],
+    "tags": [
+      "epic-scale",
+      "war-and-its-cost",
+      "forbidden-love",
+      "class-divide",
+      "melancholy",
+      "survival"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-wizard-of-oz-1939",
+    "title": "The Wizard of Oz",
+    "year": 1939,
+    "director": "Victor Fleming",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "fantasy",
+      "family",
+      "musical"
+    ],
+    "tags": [
+      "whimsical",
+      "self-discovery",
+      "road-trip",
+      "supernatural-world",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "casablanca-1942",
     "title": "Casablanca",
     "year": 1942,
@@ -111,6 +166,60 @@
     "status": "approved"
   },
   {
+    "id": "singin-in-the-rain-1952",
+    "title": "Singin' in the Rain",
+    "year": 1952,
+    "director": "Gene Kelly, Stanley Donen",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "musical",
+      "comedy",
+      "romance"
+    ],
+    "tags": [
+      "feel-good",
+      "show-business",
+      "whimsical",
+      "rivalry",
+      "first-love"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "rear-window-1954",
+    "title": "Rear Window",
+    "year": 1954,
+    "director": "Alfred Hitchcock",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "tense",
+      "murder-mystery",
+      "single-location",
+      "detective-investigation",
+      "slow-burn",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "seven-samurai-1954",
     "title": "Seven Samurai",
     "year": 1954,
@@ -194,6 +303,33 @@
     "status": "approved"
   },
   {
+    "id": "some-like-it-hot-1959",
+    "title": "Some Like It Hot",
+    "year": 1959,
+    "director": "Billy Wilder",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "crime",
+      "romance"
+    ],
+    "tags": [
+      "darkly-funny",
+      "secret-identity",
+      "gang-life",
+      "feel-good",
+      "infiltration"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "mughal-e-azam-1960",
     "title": "Mughal-e-Azam",
     "year": 1960,
@@ -219,6 +355,93 @@
       "tradition-vs-modernity",
       "political-intrigue",
       "royal-court"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "psycho-1960",
+    "title": "Psycho",
+    "year": 1960,
+    "director": "Alfred Hitchcock",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "thriller",
+      "mystery"
+    ],
+    "tags": [
+      "tense",
+      "twist-ending",
+      "serial-killer",
+      "murder-mystery",
+      "mental-health",
+      "single-location"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-godfather-1972",
+    "title": "The Godfather",
+    "year": 1972,
+    "director": "Francis Ford Coppola",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en",
+      "it"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "power-and-greed",
+      "loyalty-tested",
+      "violent",
+      "epic-scale",
+      "family-secrets",
+      "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-godfather-part-ii-1974",
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "director": "Francis Ford Coppola",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en",
+      "it",
+      "es"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "gang-life",
+      "power-and-greed",
+      "sibling-bond",
+      "bleak",
+      "epic-scale",
+      "immigrant-experience",
+      "loyalty-tested"
     ],
     "source": "core",
     "status": "approved"
@@ -275,6 +498,32 @@
       "tense",
       "power-and-greed",
       "at-sea"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "one-flew-over-the-cuckoos-nest-1975",
+    "title": "One Flew Over the Cuckoo's Nest",
+    "year": 1975,
+    "director": "Milos Forman",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "mental-health",
+      "hospital",
+      "escape-plan",
+      "bleak",
+      "sacrifice",
+      "ensemble-cast"
     ],
     "source": "core",
     "status": "approved"
@@ -365,6 +614,33 @@
     "status": "approved"
   },
   {
+    "id": "star-wars-1977",
+    "title": "Star Wars",
+    "year": 1977,
+    "director": "George Lucas",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "adventure",
+      "action"
+    ],
+    "tags": [
+      "space",
+      "epic-scale",
+      "coming-of-age",
+      "feel-good",
+      "rags-to-riches"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "alien-1979",
     "title": "Alien",
     "year": 1979,
@@ -387,7 +663,143 @@
       "tense",
       "single-location",
       "power-and-greed",
-      "escape-plan"
+      "escape-plan",
+      "space"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "apocalypse-now-1979",
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "director": "Francis Ford Coppola",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "war",
+      "drama"
+    ],
+    "tags": [
+      "war-and-its-cost",
+      "bleak",
+      "war-zone",
+      "dreamlike",
+      "violent",
+      "epic-scale"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "raging-bull-1980",
+    "title": "Raging Bull",
+    "year": 1980,
+    "director": "Martin Scorsese",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "violent",
+      "obsession",
+      "marriage-under-strain",
+      "bleak",
+      "sports-underdog"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-empire-strikes-back-1980",
+    "title": "The Empire Strikes Back",
+    "year": 1980,
+    "director": "Irvin Kershner",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "adventure",
+      "action"
+    ],
+    "tags": [
+      "space",
+      "epic-scale",
+      "parent-child",
+      "twist-ending",
+      "loyalty-tested"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-shining-1980",
+    "title": "The Shining",
+    "year": 1980,
+    "director": "Stanley Kubrick",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "horror",
+      "drama"
+    ],
+    "tags": [
+      "tense",
+      "isolation",
+      "mental-health",
+      "supernatural-threat",
+      "slow-burn",
+      "single-location"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "raiders-of-the-lost-ark-1981",
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "tags": [
+      "feel-good",
+      "epic-scale",
+      "supernatural-threat",
+      "rivalry",
+      "war-zone"
     ],
     "source": "core",
     "status": "approved"
@@ -423,6 +835,87 @@
     "status": "approved"
   },
   {
+    "id": "et-the-extra-terrestrial-1982",
+    "title": "E.T. the Extra-Terrestrial",
+    "year": 1982,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "family",
+      "drama"
+    ],
+    "tags": [
+      "tender",
+      "found-family",
+      "coming-of-age",
+      "hopeful",
+      "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "ghostbusters-1984",
+    "title": "Ghostbusters",
+    "year": 1984,
+    "director": "Ivan Reitman",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "action"
+    ],
+    "tags": [
+      "darkly-funny",
+      "supernatural-threat",
+      "big-city",
+      "feel-good",
+      "ensemble-cast"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-terminator-1984",
+    "title": "The Terminator",
+    "year": 1984,
+    "director": "James Cameron",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "artificial-intelligence",
+      "time-bending",
+      "tense",
+      "survival",
+      "dystopia"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "back-to-the-future-1985",
     "title": "Back to the Future",
     "year": 1985,
@@ -446,6 +939,33 @@
       "first-love",
       "whimsical",
       "time-bending"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-breakfast-club-1985",
+    "title": "The Breakfast Club",
+    "year": 1985,
+    "director": "John Hughes",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "coming-of-age",
+      "school-life",
+      "single-location",
+      "ensemble-cast",
+      "self-discovery",
+      "tender"
     ],
     "source": "core",
     "status": "approved"
@@ -509,6 +1029,58 @@
     "status": "approved"
   },
   {
+    "id": "die-hard-1988",
+    "title": "Die Hard",
+    "year": 1988,
+    "director": "John McTiernan",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "tense",
+      "single-location",
+      "survival",
+      "violent",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "dead-poets-society-1989",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "director": "Peter Weir",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "school-life",
+      "coming-of-age",
+      "generational-conflict",
+      "tender",
+      "melancholy",
+      "self-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "goodfellas-1990",
     "title": "Goodfellas",
     "year": 1990,
@@ -533,6 +1105,60 @@
       "loyalty-tested",
       "corruption",
       "power-and-greed"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "home-alone-1990",
+    "title": "Home Alone",
+    "year": 1990,
+    "director": "Chris Columbus",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "family"
+    ],
+    "tags": [
+      "feel-good",
+      "whimsical",
+      "single-location",
+      "parent-child",
+      "coming-of-age"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "terminator-2-judgment-day-1991",
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "director": "James Cameron",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "sci-fi",
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "artificial-intelligence",
+      "time-bending",
+      "sacrifice",
+      "tense",
+      "parent-child",
+      "dystopia"
     ],
     "source": "core",
     "status": "approved"
@@ -593,6 +1219,34 @@
       "grief",
       "tense",
       "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "groundhog-day-1993",
+    "title": "Groundhog Day",
+    "year": 1993,
+    "director": "Harold Ramis",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "fantasy",
+      "romance"
+    ],
+    "tags": [
+      "time-loop",
+      "second-chances",
+      "feel-good",
+      "self-discovery",
+      "small-town-life",
+      "whimsical"
     ],
     "source": "core",
     "status": "approved"
@@ -772,6 +1426,34 @@
     "status": "approved"
   },
   {
+    "id": "the-lion-king-1994",
+    "title": "The Lion King",
+    "year": 1994,
+    "director": "Roger Allers, Rob Minkoff",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "drama"
+    ],
+    "tags": [
+      "parent-child",
+      "grief",
+      "coming-of-age",
+      "royal-court",
+      "epic-scale",
+      "redemption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-shawshank-redemption-1994",
     "title": "The Shawshank Redemption",
     "year": 1994,
@@ -794,6 +1476,33 @@
       "loyalty-tested",
       "found-family",
       "corruption"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "apollo-13-1995",
+    "title": "Apollo 13",
+    "year": 1995,
+    "director": "Ron Howard",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "historical"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "space",
+      "survival",
+      "tense",
+      "science-and-discovery",
+      "ensemble-cast"
     ],
     "source": "core",
     "status": "approved"
@@ -915,6 +1624,33 @@
     "status": "approved"
   },
   {
+    "id": "toy-story-1995",
+    "title": "Toy Story",
+    "year": 1995,
+    "director": "John Lasseter",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "adventure"
+    ],
+    "tags": [
+      "whimsical",
+      "rivalry",
+      "found-family",
+      "feel-good",
+      "loyalty-tested"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "fargo-1996",
     "title": "Fargo",
     "year": 1996,
@@ -939,6 +1675,33 @@
       "violent",
       "power-and-greed",
       "bleak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "jerry-maguire-1996",
+    "title": "Jerry Maguire",
+    "year": 1996,
+    "director": "Cameron Crowe",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "workplace",
+      "second-chances",
+      "feel-good",
+      "self-discovery",
+      "parent-child"
     ],
     "source": "core",
     "status": "approved"
@@ -994,6 +1757,32 @@
       "sports-underdog",
       "hopeful",
       "parent-child"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "good-will-hunting-1997",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "director": "Gus Van Sant",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "mental-health",
+      "class-divide",
+      "self-discovery",
+      "tender",
+      "second-chances",
+      "science-and-discovery"
     ],
     "source": "core",
     "status": "approved"
@@ -1087,6 +1876,60 @@
     "status": "approved"
   },
   {
+    "id": "the-truman-show-1998",
+    "title": "The Truman Show",
+    "year": 1998,
+    "director": "Peter Weir",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "sci-fi",
+      "comedy"
+    ],
+    "tags": [
+      "satirical",
+      "show-business",
+      "identity",
+      "twist-ending",
+      "escape-plan",
+      "dystopia"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "american-beauty-1999",
+    "title": "American Beauty",
+    "year": 1999,
+    "director": "Sam Mendes",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "tags": [
+      "satirical",
+      "marriage-under-strain",
+      "small-town-life",
+      "melancholy",
+      "self-discovery",
+      "mental-health"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "fight-club-1999",
     "title": "Fight Club",
     "year": 1999,
@@ -1144,6 +1987,34 @@
     "status": "approved"
   },
   {
+    "id": "the-green-mile-1999",
+    "title": "The Green Mile",
+    "year": 1999,
+    "director": "Frank Darabont",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "fantasy",
+      "crime"
+    ],
+    "tags": [
+      "prison",
+      "supernatural-world",
+      "sacrifice",
+      "justice-system",
+      "tender",
+      "melancholy"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-matrix-1999",
     "title": "The Matrix",
     "year": 1999,
@@ -1173,6 +2044,33 @@
     "status": "approved"
   },
   {
+    "id": "the-sixth-sense-1999",
+    "title": "The Sixth Sense",
+    "year": 1999,
+    "director": "M. Night Shyamalan",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "drama",
+      "mystery"
+    ],
+    "tags": [
+      "twist-ending",
+      "ghost-story",
+      "parent-child",
+      "melancholy",
+      "supernatural-world"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "billy-elliot-2000",
     "title": "Billy Elliot",
     "year": 2000,
@@ -1196,6 +2094,33 @@
       "generational-conflict",
       "tender",
       "small-town-life"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "erin-brockovich-2000",
+    "title": "Erin Brockovich",
+    "year": 2000,
+    "director": "Steven Soderbergh",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "justice-system",
+      "workplace",
+      "motherhood",
+      "class-divide",
+      "hopeful"
     ],
     "source": "core",
     "status": "approved"
@@ -1256,6 +2181,60 @@
       "tender",
       "slow-burn",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "memento-2000",
+    "title": "Memento",
+    "year": 2000,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "thriller",
+      "mystery"
+    ],
+    "tags": [
+      "non-linear",
+      "twist-ending",
+      "revenge",
+      "identity",
+      "ambiguous-ending",
+      "detective-investigation"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "a-beautiful-mind-2001",
+    "title": "A Beautiful Mind",
+    "year": 2001,
+    "director": "Ron Howard",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "biography",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "mental-health",
+      "science-and-discovery",
+      "marriage-under-strain",
+      "tender",
+      "twist-ending"
     ],
     "source": "core",
     "status": "approved"
@@ -1349,6 +2328,60 @@
     "status": "approved"
   },
   {
+    "id": "oceans-eleven-2001",
+    "title": "Ocean's Eleven",
+    "year": 2001,
+    "director": "Steven Soderbergh",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "crime",
+      "thriller",
+      "comedy"
+    ],
+    "tags": [
+      "heist",
+      "ensemble-cast",
+      "con-artists",
+      "feel-good",
+      "rivalry"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "shrek-2001",
+    "title": "Shrek",
+    "year": 2001,
+    "director": "Andrew Adamson, Vicky Jenson",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "comedy",
+      "family"
+    ],
+    "tags": [
+      "satirical",
+      "whimsical",
+      "feel-good",
+      "identity",
+      "road-trip"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "spirited-away-2001",
     "title": "Spirited Away",
     "year": 2001,
@@ -1408,6 +2441,35 @@
     "status": "approved"
   },
   {
+    "id": "catch-me-if-you-can-2002",
+    "title": "Catch Me If You Can",
+    "year": 2002,
+    "director": "Steven Spielberg",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "genres": [
+      "biography",
+      "crime",
+      "drama"
+    ],
+    "tags": [
+      "based-on-true-story",
+      "con-artists",
+      "secret-identity",
+      "parent-child",
+      "rivalry",
+      "feel-good"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "city-of-god-2002",
     "title": "City of God",
     "year": 2002,
@@ -1462,6 +2524,90 @@
       "identity",
       "violent",
       "infiltration"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-bourne-identity-2002",
+    "title": "The Bourne Identity",
+    "year": 2002,
+    "director": "Doug Liman",
+    "countries": [
+      "US",
+      "DE"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "action",
+      "thriller"
+    ],
+    "tags": [
+      "identity",
+      "undercover",
+      "tense",
+      "escape-plan",
+      "secret-identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "finding-nemo-2003",
+    "title": "Finding Nemo",
+    "year": 2003,
+    "director": "Andrew Stanton",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "adventure"
+    ],
+    "tags": [
+      "parent-child",
+      "at-sea",
+      "missing-person",
+      "feel-good",
+      "whimsical"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "lost-in-translation-2003",
+    "title": "Lost in Translation",
+    "year": 2003,
+    "director": "Sofia Coppola",
+    "countries": [
+      "US",
+      "JP"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en",
+      "ja"
+    ],
+    "genres": [
+      "drama",
+      "romance",
+      "comedy"
+    ],
+    "tags": [
+      "loneliness",
+      "fish-out-of-water",
+      "melancholy",
+      "quiet",
+      "big-city",
+      "ambiguous-ending"
     ],
     "source": "core",
     "status": "approved"
@@ -1613,6 +2759,32 @@
     "status": "approved"
   },
   {
+    "id": "mean-girls-2004",
+    "title": "Mean Girls",
+    "year": 2004,
+    "director": "Mark Waters",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tags": [
+      "school-life",
+      "satirical",
+      "coming-of-age",
+      "female-friendship",
+      "rivalry",
+      "darkly-funny"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "shaun-of-the-dead-2004",
     "title": "Shaun of the Dead",
     "year": 2004,
@@ -1636,6 +2808,60 @@
       "whimsical",
       "small-town-life",
       "outbreak"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-incredibles-2004",
+    "title": "The Incredibles",
+    "year": 2004,
+    "director": "Brad Bird",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "action",
+      "family"
+    ],
+    "tags": [
+      "secret-identity",
+      "found-family",
+      "feel-good",
+      "ensemble-cast",
+      "workplace"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "brokeback-mountain-2005",
+    "title": "Brokeback Mountain",
+    "year": 2005,
+    "director": "Ang Lee",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "tags": [
+      "forbidden-love",
+      "melancholy",
+      "marriage-under-strain",
+      "quiet",
+      "grief",
+      "tradition-vs-modernity"
     ],
     "source": "core",
     "status": "approved"
@@ -1667,6 +2893,33 @@
       "violent",
       "coming-of-age",
       "big-city"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "little-miss-sunshine-2006",
+    "title": "Little Miss Sunshine",
+    "year": 2006,
+    "director": "Jonathan Dayton, Valerie Faris",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "road-trip",
+      "ensemble-cast",
+      "darkly-funny",
+      "found-family",
+      "feel-good",
+      "generational-conflict"
     ],
     "source": "core",
     "status": "approved"
@@ -1764,6 +3017,32 @@
     "status": "approved"
   },
   {
+    "id": "the-devil-wears-prada-2006",
+    "title": "The Devil Wears Prada",
+    "year": 2006,
+    "director": "David Frankel",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "workplace",
+      "big-city",
+      "self-discovery",
+      "rivalry",
+      "show-business"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "the-lives-of-others-2006",
     "title": "The Lives of Others",
     "year": 2006,
@@ -1787,6 +3066,62 @@
       "loneliness",
       "bleak",
       "identity"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "the-prestige-2006",
+    "title": "The Prestige",
+    "year": 2006,
+    "director": "Christopher Nolan",
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "drama",
+      "mystery",
+      "thriller"
+    ],
+    "tags": [
+      "rivalry",
+      "obsession",
+      "twist-ending",
+      "non-linear",
+      "show-business",
+      "science-and-discovery"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "juno-2007",
+    "title": "Juno",
+    "year": 2007,
+    "director": "Jason Reitman",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tags": [
+      "coming-of-age",
+      "motherhood",
+      "darkly-funny",
+      "tender",
+      "school-life",
+      "first-love"
     ],
     "source": "core",
     "status": "approved"
@@ -1816,6 +3151,31 @@
       "revenge",
       "survival",
       "tense"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
+    "id": "superbad-2007",
+    "title": "Superbad",
+    "year": 2007,
+    "director": "Greg Mottola",
+    "countries": [
+      "US"
+    ],
+    "industry": "hollywood",
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tags": [
+      "coming-of-age",
+      "school-life",
+      "darkly-funny",
+      "feel-good",
+      "first-love"
     ],
     "source": "core",
     "status": "approved"
@@ -2632,11 +3992,11 @@
       "survival",
       "epic-scale",
       "sacrifice",
-      "dystopia",
       "grief",
       "hopeful",
       "time-bending",
-      "science-and-discovery"
+      "science-and-discovery",
+      "space"
     ],
     "source": "core",
     "status": "approved"
@@ -3804,6 +5164,37 @@
     "status": "approved"
   },
   {
+    "id": "oloture-2019",
+    "title": "Òlòtūré",
+    "year": 2019,
+    "director": "Kenneth Gyang",
+    "countries": [
+      "NG"
+    ],
+    "industry": "nollywood",
+    "languages": [
+      "en",
+      "pcm"
+    ],
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "tags": [
+      "undercover",
+      "justice-system",
+      "gritty",
+      "bleak",
+      "poverty",
+      "tense",
+      "kidnapping",
+      "big-city",
+      "infiltration"
+    ],
+    "source": "core",
+    "status": "approved"
+  },
+  {
     "id": "parasite-2019",
     "title": "Parasite",
     "year": 2019,
@@ -3859,37 +5250,6 @@
       "ambiguous-ending",
       "tender",
       "small-town-life"
-    ],
-    "source": "core",
-    "status": "approved"
-  },
-  {
-    "id": "oloture-2019",
-    "title": "Òlòtūré",
-    "year": 2019,
-    "director": "Kenneth Gyang",
-    "countries": [
-      "NG"
-    ],
-    "industry": "nollywood",
-    "languages": [
-      "en",
-      "pcm"
-    ],
-    "genres": [
-      "drama",
-      "crime"
-    ],
-    "tags": [
-      "undercover",
-      "justice-system",
-      "gritty",
-      "bleak",
-      "poverty",
-      "tense",
-      "kidnapping",
-      "big-city",
-      "infiltration"
     ],
     "source": "core",
     "status": "approved"

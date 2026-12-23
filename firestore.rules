@@ -44,7 +44,8 @@ service cloud.firestore {
       'wedding-chaos', 'witchcraft-and-juju', 'artificial-intelligence',
       'at-sea', 'big-city', 'hospital', 'infiltration', 'outbreak',
       'royal-court', 'school-life', 'science-and-discovery', 'show-business',
-      'supernatural-world', 'time-bending', 'village-life', 'war-zone'
+      'space', 'supernatural-world', 'time-bending', 'village-life',
+      'war-zone'
     ]; }
 
     function countries() { return [
