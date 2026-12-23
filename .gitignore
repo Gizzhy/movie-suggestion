@@ -9,10 +9,11 @@ next-env.d.ts
 # Ad-hoc browser checks. They have to live in the project root to resolve
 # playwright, which is installed with --no-save when one is needed and
 # removed afterwards, so without this they get swept up by `git add -A`.
-.check.mjs
-.*check*.mjs
-.dedupe.mjs
-.hyd*.mjs
+#
+# Any dotfile .mjs in the root, rather than a list of names: the list went
+# stale once already and `.hydsuite.mjs` was committed by accident. Nothing
+# the project needs is a dotfile — next.config.mjs and the rest are not.
+.*.mjs
 
 # Firebase: local project pointer and emulator logs
 .firebaserc

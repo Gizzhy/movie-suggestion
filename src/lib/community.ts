@@ -358,7 +358,7 @@ export async function loadCommunityMovies(): Promise<LoadResult> {
 }
 
 async function fetchCommunityMovies(): Promise<Movie[]> {
-  const db = getDb();
+  const db = await getDb();
   if (!db) return [];
 
   try {
@@ -431,7 +431,7 @@ export type SubmitOutcome =
 export async function submitCommunityMovie(
   payload: object,
 ): Promise<SubmitOutcome> {
-  const db = getDb();
+  const db = await getDb();
   if (!db) return { ok: false, reason: 'unconfigured' };
 
   try {

@@ -334,6 +334,19 @@ they like, and get suggestions back.
   takes the picture.
 - Re-run `node scripts/make-images.mjs` after changing `icon.svg`, a shell
   colour, or either typeface.
+- Nothing from the Firebase SDK is imported at the top of
+  `src/lib/firebase.ts`. A static import of `firebase/firestore` puts 568 KiB
+  into the first chunk the home page loads, for something the page does not
+  need to render — the core corpus ships with the page. `getDb()` is async
+  for that reason and must stay async; both callers already were. Keeping it
+  lazy took the first-paint payload from 1352 KiB to 762 KiB.
+- The release checks run against the production build in `out/`, served
+  statically — not against `next dev`. A dev bundle is not the thing being
+  shipped, and the preview route exists in it.
+- A local static server sends no compression and no cache headers, so
+  Lighthouse's text-compression, cache-TTL and document-latency audits all
+  fail locally and all pass on Netlify. Read the scores, not those three
+  audits.
 
 ## Legal pages
 
