@@ -60,6 +60,14 @@ they like, and get suggestions back.
   `npm run benchmark`, `-- --save` to re-baseline, `-- --sweep` for the genre
   weights.
 - `src/app/preview/page.tsx` — the design system on one page.
+- `src/lib/site.ts` — the site's own facts: name, URL, host, contact, and
+  the impressum details, with the unfilled ones marked `PENDING`.
+- `src/app/impressum/page.tsx`, `src/app/privacy/page.tsx` — the legal
+  pages. `src/components/LegalPage.tsx` is the frame they share and
+  `src/components/Footer.tsx` the footer, which the root layout puts on
+  every page.
+- `scripts/check-placeholders.ts` — the build gate; run with
+  `npm run placeholders`, and automatically as `prebuild`.
 
 ## Data conventions
 
@@ -285,6 +293,33 @@ they like, and get suggestions back.
   tags alone could not tell a physics film from a sentimental drama that
   happened to share `grief` and `hopeful` — that is why the setting and premise
   group exists.
+
+## Legal pages
+
+- The footer is in the root layout, so every page has it — including the 404
+  and the legal pages themselves. It is not a client component and costs the
+  bundle nothing.
+- **Never invent an impressum detail.** Not a name, not a street, not a town,
+  not even a plausible-looking placeholder address. An impressum exists so a
+  reader knows exactly who is behind a site, and one naming the wrong person
+  is worse than an obviously unfinished page. Unfilled details are `PENDING`
+  in `src/lib/site.ts` and the page shows them as marked gaps.
+- A production build refuses to run while any detail is still pending. There
+  are two gates on purpose: `scripts/check-placeholders.ts` runs as `prebuild`
+  and prints every unfilled field with a hint, and `assertNothingPending()` is
+  called while the impressum page is prerendered, which catches `next build`
+  run on its own. `npm run dev` is unaffected, so the rest of the site can be
+  worked on with the gaps still showing.
+- The privacy notice describes this code and nothing else. Every claim in it
+  was read off the source, and the storage keys and the cache lifetime are
+  imported from `src/lib/storage.ts` and `src/lib/community.ts` rather than
+  retyped, so renaming a key cannot leave the page quietly wrong. If what the
+  site does with data changes, that page changes in the same commit.
+- Nothing is loaded from a third party except Firestore. No analytics, no tag
+  manager, no error reporting, no externally hosted fonts — `next/font`
+  downloads Bebas Neue and Inter at build time and serves them from this
+  origin, which is why the privacy notice can say there is no request to
+  Google Fonts.
 
 ## Checks
 

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { Bebas_Neue, Inter } from 'next/font/google';
 
+import Footer from '@/components/Footer';
+
 import './globals.css';
 
 /** Movie titles. Condensed, uppercase-only — it is the stand-in for a poster. */
@@ -30,7 +32,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
-      <body className="font-body antialiased">{children}</body>
+      {/* A column so the footer can be pushed to the bottom of a short page
+          by its own `mt-auto`, without a min-height calculation that has to
+          know how tall the footer is. */}
+      <body className="flex min-h-[100dvh] flex-col font-body antialiased">
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }

@@ -187,6 +187,128 @@
 
 @layer components {
   /*
+   * Running text: the impressum, the privacy notice and the 404.
+   *
+   * These are the only pages on the site that are mostly prose, and styling
+   * them element by element in the markup would bury what they say under
+   * class attributes. Only the tokens the contrast check already knows about
+   * are used — cream on the shell for body text, muted cream for asides,
+   * marquee amber for links — so nothing here can introduce a pair that has
+   * not been checked.
+   */
+  .legal {
+    max-width: 38rem;
+    color: rgb(var(--shell-cream));
+    font-size: 0.9375rem;
+    line-height: 1.75;
+  }
+
+  .legal h2 {
+    margin-top: 2.75rem;
+    color: rgb(var(--shell-amber));
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  .legal h3 {
+    margin-top: 1.75rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .legal h2 + *,
+  .legal h3 + * {
+    margin-top: 0.625rem;
+  }
+
+  .legal p + p,
+  .legal ul + p,
+  .legal p + ul,
+  .legal dl + p {
+    margin-top: 1rem;
+  }
+
+  .legal ul {
+    list-style: none;
+    padding-left: 1.125rem;
+  }
+
+  .legal li + li {
+    margin-top: 0.5rem;
+  }
+
+  /* An em dash rather than a bullet: the body font's bullet sits heavy
+   * against this much letter-spacing, and the dash matches the rules used
+   * elsewhere on the site. */
+  .legal li::before {
+    content: '\2014';
+    display: inline-block;
+    width: 1.125rem;
+    margin-left: -1.125rem;
+    color: rgb(var(--shell-cream-muted));
+  }
+
+  .legal dt {
+    margin-top: 0.875rem;
+    color: rgb(var(--shell-cream-muted));
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .legal dd {
+    margin-top: 0.125rem;
+  }
+
+  /* Storage keys and field names. Wraps because the keys are long and a
+   * 390px screen has no horizontal room to spare. */
+  .legal code {
+    color: rgb(var(--shell-cream-muted));
+    font-size: 0.8125rem;
+    overflow-wrap: anywhere;
+  }
+
+  .legal a {
+    border-radius: 0.125rem;
+    color: rgb(var(--shell-amber));
+    text-decoration: underline;
+    text-decoration-color: rgb(var(--shell-amber) / 0.4);
+    text-underline-offset: 3px;
+  }
+
+  .legal a:hover {
+    text-decoration-color: rgb(var(--shell-amber));
+  }
+
+  .legal a:focus-visible {
+    outline: 2px solid rgb(var(--shell-amber));
+    outline-offset: 3px;
+  }
+
+  .legal .aside {
+    color: rgb(var(--shell-cream-muted));
+  }
+
+  /*
+   * A detail the operator still has to supply. Marked so it cannot be
+   * mistaken for a real value by a reader or by whoever fills it in — the
+   * production build refuses to run while any of these is left, so this is
+   * only ever seen in development.
+   */
+  .legal .pending {
+    display: inline-block;
+    border: 1px dashed rgb(var(--shell-amber) / 0.55);
+    border-radius: 0.25rem;
+    padding: 0.0625rem 0.5rem;
+    color: rgb(var(--shell-amber));
+    font-size: 0.8125rem;
+  }
+}
+
+@layer components {
+  /*
    * The reveal: the lights go the rest of the way down, a projector beam
    * sweeps the room, and the results are there when it clears.
    *
